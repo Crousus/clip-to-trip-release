@@ -1,0 +1,15 @@
+# MongoDB ORM Dependencies for Travel Buddy
+pymongo
+motor
+python-dotenv
+sqlalchemy
+mongoengine
+
+# Existing dependencies from the analyzer
+google-cloud-storage
+google-cloud-firestore
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+vertexai
+google-generativeai

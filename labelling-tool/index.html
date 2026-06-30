@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Geocoding precision labeller</title>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body x-data="labeller" x-init="init()"
+      @keydown.window="onKey($event)">
+
+  <header>
+    <div class="title">
+      <span class="video-title-h" x-text="video?.video_title || video?.video_id || '—'"></span>
+      <span class="sampled-badge" x-show="video"
+            x-text="`${video?.sampled_count ?? 0} sampled / ${video?.places?.length ?? 0} extracted`"></span>
+    </div>
+    <div class="meta">
+      <div>
+        <span x-text="video ? `video ${video.index + 1} of ${video.total}` : 'loading…'"></span>
+        <span class="dim" x-show="state">
+          · <span x-text="state?.videos_done || 0"></span> / <span x-text="state?.videos_total || 0"></span> videos done
+          · <span x-text="state?.places_labelled || 0"></span> / <span x-text="state?.places_total_sampled || 0"></span> sampled places labelled
+        </span>
+      </div>
+      <div class="dataset-progress" x-show="state">
+        <button class="ds all"
+                :class="{ scoped: scope === 'all' }"
+                @click="setScope('all')">
+          all
+        </button>
+        <template x-for="key in datasetOrder" :key="key">
+          <button class="ds"
+                  :class="{ active: video?.dataset === key, scoped: scope === key, done: state.datasets[key].next_video_index === null }"
+                  @click="setScope(key)">
+            <span x-text="key"></span>:
+            <span x-text="state.datasets[key].videos_done"></span>/<span x-text="state.datasets[key].videos_total"></span>v
+            ·
+            <span x-text="state.datasets[key].labelled"></span>/<span x-text="state.datasets[key].total"></span>p
+          </button>
+        </template>
+      </div>
+    </div>
+  </header>
+
+  <main x-show="video">
+    <section class="video-pane">
+      <template x-if="video?.video_id && !usingLocal">
+        <iframe
+          :src="`https://www.youtube.com/embed/${video.video_id}?rel=0`"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </template>
+      <template x-if="video?.local_video_url && usingLocal">
+        <video
+          :src="video.local_video_url"
+          controls
+          preload="metadata"
+          @error="flash('local file not available (likely not uploaded to SeaweedFS)')"></video>
+      </template>
+      <div class="video-meta">
+        <div class="player-toggle">
+          <button :class="{ active: !usingLocal }" @click="usingLocal = false">YouTube</button>
+          <button :class="{ active: usingLocal }"
+                  @click="usingLocal = true"
+                  title="Local copy from SeaweedFS — use if YouTube embed shows 'unavailable'">
+            <kbd>L</kbd> local
+          </button>
+        </div>
+        <div>
+          <a x-show="!usingLocal && video?.video_url" :href="video?.video_url" target="_blank">open on YouTube ↗</a>
+          <a x-show="usingLocal && video?.local_video_url" :href="video?.local_video_url" target="_blank">open file ↗</a>
+          <span class="dim" x-show="video?.duration" x-text="` · ${video?.duration}s`"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="map-pane">
+      <template x-if="focusedPlace() && focusedPlace().lat != null">
+        <iframe
+          :src="`https://www.google.com/maps?q=${focusedPlace().lat},${focusedPlace().lng}&z=17&output=embed`"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </template>
+      <div class="map-meta">
+        <span x-show="focusedPlace()?.lat != null"
+              x-text="focusedPlace() ? `${focusedPlace().main_subject || ''} · ${focusedPlace().lat?.toFixed(5)}, ${focusedPlace().lng?.toFixed(5)}` : ''"></span>
+        <a x-show="focusedPlace()?.lat != null"
+           :href="`https://www.google.com/maps/search/?api=1&query=${focusedPlace()?.lat},${focusedPlace()?.lng}` + (focusedPlace()?.place_id && focusedPlace()?.source === 'google' ? `&query_place_id=${focusedPlace().place_id}` : '')"
+           target="_blank">open in Maps ↗</a>
+      </div>
+    </section>
+
+    <section class="places">
+      <div class="places-header">
+        <div class="bulk">
+          <button class="bulk-btn correct" @click="bulkVerdict('correct')"><kbd>1</kbd> all correct</button>
+          <button class="bulk-btn wrong"   @click="bulkVerdict('wrong')"  ><kbd>2</kbd> all wrong</button>
+          <button class="bulk-btn unsure"  @click="bulkVerdict('unsure')" ><kbd>3</kbd> all unsure</button>
+          <button class="bulk-btn partial" @click="bulkVerdict('partial')" title="generic mention mapped to a specific place"><kbd>4</kbd> all partial</button>
+        </div>
+        <div class="missing">
+          <label>
+            <kbd>M</kbd> missing places shown in video:
+            <input type="number" min="0" step="1"
+                   x-model.number.lazy="missingCount"
+                   x-ref="missingInput"
+                   @change="saveVideoMeta()"
+                   placeholder="—">
+          </label>
+        </div>
+      </div>
+
+      <div class="places-list">
+      <template x-for="(p, idx) in (video?.places || [])" :key="p._id">
+        <div class="place" :class="{ focused: focusedIdx === idx, sampled: p.sampled, nogeo: !p.has_geometry }"
+             @click="focusedIdx = idx">
+          <div class="place-head">
+            <span class="star" x-show="p.sampled" title="sampled — counts toward precision">★</span>
+            <span class="place-name" x-text="p.main_subject || '(no name)'"></span>
+            <span class="category" x-show="p.category" x-text="p.category"></span>
+            <span class="dim mono" x-show="p.lat != null" x-text="`${p.lat?.toFixed(5)},${p.lng?.toFixed(5)}`"></span>
+            <span class="dim" x-show="!p.has_geometry">(no geometry)</span>
+          </div>
+
+          <div class="place-body">
+            <div class="left">
+              <div class="row dim"><span class="label">Geocoded:</span> <span x-text="p.geocoded_address || '—'"></span></div>
+              <div class="row dim"><span class="label">Gemini loc:</span> <span x-text="p.location_text || '—'"></span></div>
+              <div class="row ocr" x-show="p.ocr_text">
+                <span class="label dim">OCR:</span>
+                <span x-text="p.ocr_text"></span>
+              </div>
+              <div class="row dim" x-show="p.detailed_description">
+                <span class="label">Description:</span>
+                <span x-text="p.detailed_description"></span>
+              </div>
+              <div class="row dim mono"
+                   x-text="`source=${p.source || '?'} · conf=${p.confidence || '?'} · place_id=${p.place_id || '—'}`"></div>
+            </div>
+
+            <div class="right">
+              <div class="verdict-row">
+                <button :class="{ active: (placeVerdict(p._id)) === 'correct' }"
+                        class="vbtn correct"
+                        @click.stop="submitPlace(p, 'correct')">correct</button>
+                <button :class="{ active: (placeVerdict(p._id)) === 'partial' }"
+                        class="vbtn partial"
+                        @click.stop="submitPlace(p, 'partial')"
+                        title="generic mention mapped to a specific place (e.g. 'eat pizza' → some specific restaurant)">partial</button>
+                <button :class="{ active: (placeVerdict(p._id)) === 'wrong' }"
+                        class="vbtn wrong"
+                        @click.stop="submitPlace(p, 'wrong')">wrong</button>
+                <button :class="{ active: (placeVerdict(p._id)) === 'unsure' }"
+                        class="vbtn unsure"
+                        @click.stop="submitPlace(p, 'unsure')">unsure</button>
+              </div>
+              <input type="text" class="note"
+                     :value="placeNote(p._id)"
+                     @input="setPlaceNote(p._id, $event.target.value)"
+                     @blur="if (placeVerdict(p._id)) submitPlace(p, placeVerdict(p._id))"
+                     @click.stop=""
+                     placeholder="note (failure mode for 'wrong'; reason for 'unsure')">
+            </div>
+          </div>
+        </div>
+      </template>
+      </div>
+    </section>
+
+    <section class="nav">
+      <button @click="nav(-1)" :disabled="!video || isAtScopeStart()">
+        <kbd>B</kbd> back
+      </button>
+      <button @click="nav(1)" :disabled="!video || isAtScopeEnd()">
+        <kbd>F</kbd> fwd
+      </button>
+      <button @click="jumpToNext()">
+        <kbd>J</kbd> jump to next un-done
+      </button>
+      <span class="spacer"></span>
+      <span class="dim" x-show="video?.done">✓ this video is done — F to advance</span>
+      <span class="help dim">
+        <strong>correct</strong>: coords match the place ·
+        <strong>partial</strong>: generic mention over-mapped to a specific place ·
+        <strong>wrong</strong>: different physical place ·
+        <strong>unsure</strong>: can't tell from the video
+      </span>
+    </section>
+  </main>
+
+  <div class="done" x-show="!video && !loading">
+    <h1>All done.</h1>
+    <p>
+      <span x-text="state?.videos_done || 0"></span> /
+      <span x-text="state?.videos_total || 0"></span> videos ·
+      <span x-text="state?.places_labelled || 0"></span> /
+      <span x-text="state?.places_total_sampled || 0"></span> sampled places labelled.
+    </p>
+    <ul>
+      <template x-for="key in datasetOrder" :key="key">
+        <li>
+          <strong x-text="key"></strong>:
+          <span x-text="state?.datasets[key].correct"></span> correct ·
+          <span x-text="state?.datasets[key].partial"></span> partial ·
+          <span x-text="state?.datasets[key].wrong"></span> wrong ·
+          <span x-text="state?.datasets[key].unsure"></span> unsure
+        </li>
+      </template>
+    </ul>
+  </div>
+
+  <div class="toast" x-show="toast" x-transition.opacity x-text="toast"></div>
+</body>
+</html>

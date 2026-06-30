@@ -1,0 +1,63 @@
+{
+    "_id": {
+      "$oid": "68f9fec9a9189f6ce218a329"
+    },
+    "source_video_id": "99qqAOxW0yQ",
+    "source_video_title": "Walking in Seoul KOREA",
+    "source_video_description": "seoul #korea #southkorea #korean #서울 #visitseoul #visitkorea #koreatravel #대한민국 #한국 #coreia #corea Korea Walk Seoul ...",
+    "source_channel_title": "Some Travel Shorts",
+    "analysis_timestamp": {
+      "$date": "2025-10-23T10:09:13.345Z"
+    },
+    "is_korea": true,
+    "is_relevant": true,
+    "is_liked": false,
+    "category": "Nightlife",
+    "food_type": "N/A",
+    "main_subject": "Exploring a back alley in Gangnam",
+    "detailed_description": "Take a stroll down a quiet back alley in Seoul's famous Gangnam district, where modern architecture meets local charm. Lined with a mix of bars, small eateries, and other businesses, this street offers a glimpse into the city's everyday life, contrasting older buildings with a striking, contemporary skyscraper in the background. It's a perfect spot for an urban explorer to discover hidden gems before the area comes alive at night.",
+    "actions": [
+      "walking",
+      "exploring"
+    ],
+    "setting": "A narrow, paved backstreet in a commercial area of Seoul, with low-rise buildings on both sides and a modern skyscraper visible at the end.",
+    "key_objects": [
+      "BAR signs",
+      "Korean street signs",
+      "Gangnam Finance Center",
+      "paved street with markings"
+    ],
+    "mood": "Quiet",
+    "group_size": 1,
+    "location_type": "Neighborhood",
+    "location": "Seoul, Gangnam-gu, Teheran-ro 4-gil",
+    "transcript": "N/A",
+    "transcript_en": "N/A",
+    "ocr_text": "SEOUL, BAR, made, MR. HEALING, 하이 소주, 필라테스 SEUM 318-1001, 코스 떡볶이, STARBUCKS, Food Libre, 30, 보행 우선",
+    "relevant_caption": true,
+    "estimated_cost": "Free",
+    "recommended_time": "Evening",
+    "accessibility": "Appears wheelchair accessible, as the street is paved and relatively flat.",
+    "local_insights": "This alley, quiet by day as seen in the video, is part of Gangnam's bustling nightlife and dining scene. It's a great example of how different areas of Seoul transform from day to night.",
+    "grounded_knowledge": "This alley is located in Gangnam, one of Seoul's most famous and affluent districts, known for its high-end shopping, entertainment, and corporate headquarters. The skyscraper visible is the Gangnam Finance Center (GFC). The area is a hub for both business during the day and a vibrant nightlife scene in the evening, with countless restaurants, bars, and clubs.",
+    "google_maps_link": "https://www.google.com/maps/@37.4990158,127.0287247,3a,75y,352.5h,99.94t/data=!3m6!1e1!3m4!1s0_3-w4s1Xf7_j089s7j51w!2e0!7i16384!8i8192?entry=ttu",
+    "website": "N/A",
+    "created_at": {
+      "$date": "2025-10-23T10:09:13.345Z"
+    },
+    "updated_at": {
+      "$date": "2025-10-23T10:09:13.345Z"
+    },
+    "location_enrichment": {
+      "original": "Seoul, Gangnam-gu, Teheran-ro 4-gil",
+      "geometry": {
+        "lat": 37.49773012417759,
+        "lng": 127.02929950278187
+      },
+      "place_id": "18324796",
+      "source": "kakao",
+      "confidence": "high",
+      "verified": true
+    },
+    "consolidated": true
+  }

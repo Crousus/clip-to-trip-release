@@ -1,0 +1,109 @@
+{
+  "verdicts": [
+    {
+      "index": 0,
+      "ctt_name": "Jeongdong-Simgok Badabuchae Trail",
+      "ta_name": "Jeongdong-Simgok Badabuchae-gil Trail",
+      "verdict": "correct",
+      "reason": "Same trail, near-identical names; '-gil' suffix is standard Korean for path/trail."
+    },
+    {
+      "index": 1,
+      "ctt_name": "탐복 (Tambok)",
+      "ta_name": "Sinchon Food&drinking Tour",
+      "verdict": "wrong",
+      "reason": "Specific restaurant matched to a generic area food tour; proximity-only, fuzzy=18."
+    },
+    {
+      "index": 2,
+      "ctt_name": "꼬숑 돈가스 (Cochon Tonkatsu)",
+      "ta_name": "Sinchon Food&drinking Tour",
+      "verdict": "wrong",
+      "reason": "Specific tonkatsu restaurant matched to a generic food tour; proximity-only, fuzzy=38."
+    },
+    {
+      "index": 3,
+      "ctt_name": "로스터리 클럽 (Roastery Club)",
+      "ta_name": "Common Ground",
+      "verdict": "wrong",
+      "reason": "Cafe matched to a different shopping complex nearby; proximity-only, fuzzy=24."
+    },
+    {
+      "index": 4,
+      "ctt_name": "The Bay 101",
+      "ta_name": "The Bay 101 Yacht Club",
+      "verdict": "correct",
+      "reason": "Same waterfront complex; 'Yacht Club' is the TA label for the same venue."
+    },
+    {
+      "index": 5,
+      "ctt_name": "Jinjuseong Fortress Night Tour",
+      "ta_name": "Jinjuseong",
+      "verdict": "partial",
+      "reason": "Night tour of the fortress vs the fortress itself; activity-of vs the landmark."
+    },
+    {
+      "index": 6,
+      "ctt_name": "Scenic Park and Garden",
+      "ta_name": "Taehwagang National Garden",
+      "verdict": "unsure",
+      "reason": "Generic CTT name; coordinates align with Taehwagang Garden but no name match."
+    },
+    {
+      "index": 7,
+      "ctt_name": "63 Square",
+      "ta_name": "63 City",
+      "verdict": "correct",
+      "reason": "63 Square is the observation/entertainment floor of 63 City building; same complex."
+    },
+    {
+      "index": 8,
+      "ctt_name": "터치더스카이 (Touch the Sky)",
+      "ta_name": "63 City",
+      "verdict": "wrong",
+      "reason": "Touch the Sky is a specific sky-pool/bar, not the 63 City building itself; category Food vs Cultural."
+    },
+    {
+      "index": 9,
+      "ctt_name": "Gyeongui Line Book Street (경의선 책거리)",
+      "ta_name": "Gyeongui Line Forest",
+      "verdict": "wrong",
+      "reason": "Book Street is a distinct cultural/commercial strip; Gyeongui Line Forest is the park."
+    },
+    {
+      "index": 10,
+      "ctt_name": "Gimnyeong Beach",
+      "ta_name": "Gimnyeong Seonsegi Beach",
+      "verdict": "correct",
+      "reason": "Same Jeju beach; TA uses full official name including 'Seonsegi' designation."
+    },
+    {
+      "index": 11,
+      "ctt_name": "Five Guys Burger",
+      "ta_name": "Culture Station Seoul 284",
+      "verdict": "wrong",
+      "reason": "Fast-food chain outlet matched to a heritage cultural venue; entirely different businesses."
+    },
+    {
+      "index": 12,
+      "ctt_name": "Gwangchigi Beach",
+      "ta_name": "Gwangchigi Beach",
+      "verdict": "correct",
+      "reason": "Identical name, same category Nature, fuzzy=100; clearly the same beach."
+    },
+    {
+      "index": 13,
+      "ctt_name": "Gwakji Gwamul Beach and Gwideok Port",
+      "ta_name": "Gwakji Gwamul Beach",
+      "verdict": "correct",
+      "reason": "CTT name includes the beach plus nearby port; TA covers the beach, which is the primary feature."
+    },
+    {
+      "index": 14,
+      "ctt_name": "Wiggle Wiggle (위글위글)",
+      "ta_name": "Myeongdong Underground Shopping Center",
+      "verdict": "wrong",
+      "reason": "Wiggle Wiggle is a specific retail brand; Underground Shopping Center is a different venue."
+    }
+  ]
+}

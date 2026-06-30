@@ -1,0 +1,5 @@
+googlemaps
+google-cloud-storage
+requests
+python-dotenv
+pymongo

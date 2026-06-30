@@ -1,0 +1,1142 @@
+{
+  "dataset": "zurich",
+  "matches": [
+    {
+      "index": 286,
+      "dataset": "zurich",
+      "ctt_name": "Bahnhofplatz and Alfred Escher Monument",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Alfred Escher Statue",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 29.3,
+      "fuzzy": 54.2,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 287,
+      "dataset": "zurich",
+      "ctt_name": "Bahnhofplatz and Zurich Hauptbahnhof",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Alfred Escher Statue",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 25.3,
+      "fuzzy": 28.6,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 288,
+      "dataset": "zurich",
+      "ctt_name": "Bahnhofstrasse",
+      "ctt_category": "Shopping",
+      "ta_name": "Bahnhofstrasse",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 21.4,
+      "fuzzy": 100.0,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 289,
+      "dataset": "zurich",
+      "ctt_name": "Bahnhofstrasse Christmas Lights",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Amtshaus",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 35.2,
+      "fuzzy": 30.8,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 290,
+      "dataset": "zurich",
+      "ctt_name": "Cherry blossoms at Binzallee",
+      "ctt_category": "Nature",
+      "ta_name": "Bali Massage",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 19.9,
+      "fuzzy": 37.8,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 291,
+      "dataset": "zurich",
+      "ctt_name": "Confiserie Sprüngli",
+      "ctt_category": "Cafe",
+      "ta_name": "Confiserie Sprungli",
+      "ta_category": "Shopping",
+      "method": "proximity",
+      "distance_m": 0.9,
+      "fuzzy": 94.7,
+      "risk_score": 3,
+      "risk_reasons": [
+        "category mismatch"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 2
+    },
+    {
+      "index": 292,
+      "dataset": "zurich",
+      "ctt_name": "Dolder Sports Ice Rink",
+      "ctt_category": "Entertainment",
+      "ta_name": "Dolder Sports",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 38.9,
+      "fuzzy": 74.3,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 293,
+      "dataset": "zurich",
+      "ctt_name": "Europaallee",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Europaallee",
+      "ta_category": "Shopping",
+      "method": "proximity",
+      "distance_m": 122.1,
+      "fuzzy": 100.0,
+      "risk_score": 3,
+      "risk_reasons": [
+        "category mismatch"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 294,
+      "dataset": "zurich",
+      "ctt_name": "Evening street scene in Zurich",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Pestalozzi-Denkmal",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 74.1,
+      "fuzzy": 22.7,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 295,
+      "dataset": "zurich",
+      "ctt_name": "Exploring Bellevueplatz",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Bellevue Square",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 1.1,
+      "fuzzy": 52.6,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 296,
+      "dataset": "zurich",
+      "ctt_name": "FIFA World Football Museum",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "FIFA Museum",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 0.0,
+      "fuzzy": 59.5,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 297,
+      "dataset": "zurich",
+      "ctt_name": "Flea Market",
+      "ctt_category": "Shopping",
+      "ta_name": "Flohmarkt Kanzlei Zurich",
+      "ta_category": "Shopping",
+      "method": "proximity",
+      "distance_m": 2.7,
+      "fuzzy": 40.0,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 298,
+      "dataset": "zurich",
+      "ctt_name": "Flussbad Oberer Letten",
+      "ctt_category": "Entertainment",
+      "ta_name": "Flussbad Oberer Letten",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 15.6,
+      "fuzzy": 100.0,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 299,
+      "dataset": "zurich",
+      "ctt_name": "Flussbad Unterer Letten (Lower Letten Pool)",
+      "ctt_category": "Entertainment",
+      "ta_name": "Swimming Pools Unter Letten",
+      "ta_category": "Entertainment",
+      "method": "proximity",
+      "distance_m": 6.9,
+      "fuzzy": 50.0,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 300,
+      "dataset": "zurich",
+      "ctt_name": "Fraumünster Church",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Munsterhof Brunnen",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 67.5,
+      "fuzzy": 44.4,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 301,
+      "dataset": "zurich",
+      "ctt_name": "Friedhof Sihlfeld",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Friedhof Sihlfeld",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 14.6,
+      "fuzzy": 100.0,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 302,
+      "dataset": "zurich",
+      "ctt_name": "Ganymede Statue and Lake Zurich",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Ganymed",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 23.7,
+      "fuzzy": 36.8,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 303,
+      "dataset": "zurich",
+      "ctt_name": "Giacometti Murals",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Stadtpolizei Zuerich - Giacometti-Halle",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 67.4,
+      "fuzzy": 49.1,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 304,
+      "dataset": "zurich",
+      "ctt_name": "Grossmünster Church",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Grossmunster",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 0.1,
+      "fuzzy": 71.0,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 305,
+      "dataset": "zurich",
+      "ctt_name": "Grossmünsterplatz",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Grossmunster",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 20.4,
+      "fuzzy": 75.9,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 306,
+      "dataset": "zurich",
+      "ctt_name": "Japanese Graphic Design Today Exhibition",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Museum fur Gestaltung Zurich: Toni-Areal",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 3.7,
+      "fuzzy": 30.8,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 307,
+      "dataset": "zurich",
+      "ctt_name": "Kunsthaus Zürich",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Kunsthaus Zurich",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 33.6,
+      "fuzzy": 93.8,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 308,
+      "dataset": "zurich",
+      "ctt_name": "Lake Zurich",
+      "ctt_category": "Nature",
+      "ta_name": "Lake Zurich",
+      "ta_category": "Other",
+      "method": "fuzzy",
+      "distance_m": 22322.6,
+      "fuzzy": 100.0,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 3
+    },
+    {
+      "index": 309,
+      "dataset": "zurich",
+      "ctt_name": "Law Library of the University of Zurich",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Bibliothek Rechtswissenschaftliches Institut",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 45.4,
+      "fuzzy": 32.9,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 310,
+      "dataset": "zurich",
+      "ctt_name": "Limmatquai",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Literaturhaus + Bibliothek + Lesesaal",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 28.2,
+      "fuzzy": 27.9,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 311,
+      "dataset": "zurich",
+      "ctt_name": "Lindenhof",
+      "ctt_category": "Nature",
+      "ta_name": "Lindenhof Hill",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 17.5,
+      "fuzzy": 78.3,
+      "risk_score": 3,
+      "risk_reasons": [
+        "category mismatch"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 312,
+      "dataset": "zurich",
+      "ctt_name": "Lindenhof hill",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Lindenhof Hill",
+      "ta_category": "Cultural Experience",
+      "method": "rematch",
+      "distance_m": 107.8,
+      "fuzzy": 100.0,
+      "risk_score": 7,
+      "risk_reasons": [
+        "very low name similarity",
+        "category mismatch"
+      ],
+      "sanitize_decision": "rescued",
+      "source_row_count": 1
+    },
+    {
+      "index": 313,
+      "dataset": "zurich",
+      "ctt_name": "Lindenhof Viewpoint",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Lindenhof Hill",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 29.7,
+      "fuzzy": 54.5,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 314,
+      "dataset": "zurich",
+      "ctt_name": "MFO Park",
+      "ctt_category": "Nature",
+      "ta_name": "MFO-Park",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 27.0,
+      "fuzzy": 93.3,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 315,
+      "dataset": "zurich",
+      "ctt_name": "Museum für Gestaltung",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Museum fur Gestaltung Zurich",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 26.8,
+      "fuzzy": 81.6,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 316,
+      "dataset": "zurich",
+      "ctt_name": "Münsterhof Fountain",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Munsterhof Brunnen",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 32.6,
+      "fuzzy": 70.3,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 317,
+      "dataset": "zurich",
+      "ctt_name": "Münsterhof Square and Fraumünster",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Zunfthaus zur Meisen",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 51.0,
+      "fuzzy": 37.7,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 318,
+      "dataset": "zurich",
+      "ctt_name": "Natural History Museum at the University",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Musee Paleontologique de Zurich",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 12.6,
+      "fuzzy": 39.3,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 319,
+      "dataset": "zurich",
+      "ctt_name": "Noble Transfer Advertisement",
+      "ctt_category": "N/A",
+      "ta_name": "Racing Unleashed Simulators - Zurich Airport",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 27.8,
+      "fuzzy": 42.9,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 320,
+      "dataset": "zurich",
+      "ctt_name": "Paradeplatz Financial District",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Paradeplatz",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 0.7,
+      "fuzzy": 53.7,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 321,
+      "dataset": "zurich",
+      "ctt_name": "Park Platzspitz",
+      "ctt_category": "Nature",
+      "ta_name": "Platzspitz",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 39.1,
+      "fuzzy": 80.0,
+      "risk_score": 3,
+      "risk_reasons": [
+        "category mismatch"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 322,
+      "dataset": "zurich",
+      "ctt_name": "Pavillon Le Corbusier",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Pavillon Le Corbusier",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 0.2,
+      "fuzzy": 100.0,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 323,
+      "dataset": "zurich",
+      "ctt_name": "Rechberggarten",
+      "ctt_category": "Nature",
+      "ta_name": "Old Town",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 90.0,
+      "fuzzy": 18.2,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 324,
+      "dataset": "zurich",
+      "ctt_name": "Relaxing and swimming at Lake Zurich",
+      "ctt_category": "Nature",
+      "ta_name": "Seebad Utoquai",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 37.2,
+      "fuzzy": 25.5,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 325,
+      "dataset": "zurich",
+      "ctt_name": "Restaurant Widder",
+      "ctt_category": "Food",
+      "ta_name": "Widder Bar",
+      "ta_category": "Nightlife",
+      "method": "proximity",
+      "distance_m": 35.3,
+      "fuzzy": 66.7,
+      "risk_score": 3,
+      "risk_reasons": [
+        "category mismatch"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 326,
+      "dataset": "zurich",
+      "ctt_name": "Sechseläutenplatz",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Sechselautenplatz",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 51.9,
+      "fuzzy": 94.1,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 327,
+      "dataset": "zurich",
+      "ctt_name": "Sihlcity",
+      "ctt_category": "Entertainment",
+      "ta_name": "Sihlcity",
+      "ta_category": "Shopping",
+      "method": "proximity",
+      "distance_m": 0.1,
+      "fuzzy": 100.0,
+      "risk_score": 3,
+      "risk_reasons": [
+        "category mismatch"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 328,
+      "dataset": "zurich",
+      "ctt_name": "St. Peter's Church",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "St. Peter's Church",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 0.5,
+      "fuzzy": 100.0,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 329,
+      "dataset": "zurich",
+      "ctt_name": "Street Musicians on Münsterbrücke",
+      "ctt_category": "Entertainment",
+      "ta_name": "Munsterbrucke",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 3.1,
+      "fuzzy": 52.2,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 330,
+      "dataset": "zurich",
+      "ctt_name": "Swiss National Museum",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Landesmuseum",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 0.2,
+      "fuzzy": 36.4,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 331,
+      "dataset": "zurich",
+      "ctt_name": "Tessinerplatz",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "FIFA Museum",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 84.8,
+      "fuzzy": 16.7,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 332,
+      "dataset": "zurich",
+      "ctt_name": "The Cabaret Voltaire",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Cabaret Voltaire",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 0.5,
+      "fuzzy": 100.0,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 333,
+      "dataset": "zurich",
+      "ctt_name": "The Circle at Zurich Airport",
+      "ctt_category": "Shopping",
+      "ta_name": "The Circle",
+      "ta_category": "Shopping",
+      "method": "proximity",
+      "distance_m": 29.1,
+      "fuzzy": 44.4,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 334,
+      "dataset": "zurich",
+      "ctt_name": "The Gates of Hell Sculpture",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Kunsthaus Zurich",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 65.9,
+      "fuzzy": 27.8,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 335,
+      "dataset": "zurich",
+      "ctt_name": "The Old Botanical Garden",
+      "ctt_category": "Nature",
+      "ta_name": "Old Botanical Garden",
+      "ta_category": "Nature",
+      "method": "rematch",
+      "distance_m": 286.4,
+      "fuzzy": 100.0,
+      "risk_score": 7,
+      "risk_reasons": [
+        "very low name similarity",
+        "category mismatch"
+      ],
+      "sanitize_decision": "rescued",
+      "source_row_count": 1
+    },
+    {
+      "index": 336,
+      "dataset": "zurich",
+      "ctt_name": "The Viadukt",
+      "ctt_category": "Shopping",
+      "ta_name": "Markthalle Im Viadukt",
+      "ta_category": "Shopping",
+      "method": "proximity",
+      "distance_m": 79.2,
+      "fuzzy": 50.0,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 337,
+      "dataset": "zurich",
+      "ctt_name": "Thermal Bath & Spa Zurich",
+      "ctt_category": "Entertainment",
+      "ta_name": "Hurlimannbad & Spa Zurich",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 0.9,
+      "fuzzy": 56.5,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 338,
+      "dataset": "zurich",
+      "ctt_name": "Train journey from Paris to Zurich",
+      "ctt_category": "N/A",
+      "ta_name": "Tourist Information",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 48.1,
+      "fuzzy": 41.5,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 339,
+      "dataset": "zurich",
+      "ctt_name": "Uetliberg Mountain",
+      "ctt_category": "Nature",
+      "ta_name": "Uetliberg",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 2.2,
+      "fuzzy": 66.7,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 340,
+      "dataset": "zurich",
+      "ctt_name": "Uetliberg Mountain",
+      "ctt_category": "Nature",
+      "ta_name": "Uetliberg Aussichtsturm",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 17.4,
+      "fuzzy": 58.5,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 2
+    },
+    {
+      "index": 341,
+      "dataset": "zurich",
+      "ctt_name": "University of Zurich main building",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Zoologisches Museum der Universitat Zurich",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 67.5,
+      "fuzzy": 54.8,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 342,
+      "dataset": "zurich",
+      "ctt_name": "VBZ Fondue Tram",
+      "ctt_category": "Food",
+      "ta_name": "Fondue Tram",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 5.2,
+      "fuzzy": 84.6,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 343,
+      "dataset": "zurich",
+      "ctt_name": "Viadukt Market",
+      "ctt_category": "Food",
+      "ta_name": "Markthalle Im Viadukt",
+      "ta_category": "Shopping",
+      "method": "proximity",
+      "distance_m": 102.3,
+      "fuzzy": 74.3,
+      "risk_score": 3,
+      "risk_reasons": [
+        "category mismatch"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 344,
+      "dataset": "zurich",
+      "ctt_name": "Women's Euro 2025 Fan Zone and Stadium Experience",
+      "ctt_category": "Entertainment",
+      "ta_name": "Letzigrund Stadion",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 10.8,
+      "fuzzy": 33.3,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 345,
+      "dataset": "zurich",
+      "ctt_name": "Zoo Zürich",
+      "ctt_category": "Entertainment",
+      "ta_name": "Zoo Zurich",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 21.1,
+      "fuzzy": 90.0,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 346,
+      "dataset": "zurich",
+      "ctt_name": "Zurich Badis (Public Baths)",
+      "ctt_category": "Entertainment",
+      "ta_name": "Seebad Enge",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 6.2,
+      "fuzzy": 16.7,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 347,
+      "dataset": "zurich",
+      "ctt_name": "Zurich City Center",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Urania Observatory",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 34.1,
+      "fuzzy": 44.4,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 348,
+      "dataset": "zurich",
+      "ctt_name": "Zurich Hauptbahnhof (Main Station) area",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Alfred Escher Statue",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 29.2,
+      "fuzzy": 38.6,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 349,
+      "dataset": "zurich",
+      "ctt_name": "Zurich Opera House",
+      "ctt_category": "Entertainment",
+      "ta_name": "Sechselautenplatz",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 32.2,
+      "fuzzy": 34.3,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 350,
+      "dataset": "zurich",
+      "ctt_name": "Zurich Street Parade",
+      "ctt_category": "Entertainment",
+      "ta_name": "Quaibrucke",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 13.0,
+      "fuzzy": 26.7,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 351,
+      "dataset": "zurich",
+      "ctt_name": "Zurich Trams and City Streets",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Burning of the Boogg",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 73.3,
+      "fuzzy": 19.0,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 352,
+      "dataset": "zurich",
+      "ctt_name": "Zürcher Wienachtsdorf at Sechseläutenplatz",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Bernhard Theater",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 20.5,
+      "fuzzy": 32.7,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 353,
+      "dataset": "zurich",
+      "ctt_name": "Züri Rollt",
+      "ctt_category": "Entertainment",
+      "ta_name": "Racing Unleashed Simulators - Zurich City",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 62.6,
+      "fuzzy": 28.6,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 354,
+      "dataset": "zurich",
+      "ctt_name": "Zürichhorn Park and Promenade",
+      "ctt_category": "Nature",
+      "ta_name": "Parkanlage Zuerihorn",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 30.1,
+      "fuzzy": 61.2,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    }
+  ]
+}

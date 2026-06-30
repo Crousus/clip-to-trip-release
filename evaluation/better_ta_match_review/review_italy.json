@@ -1,0 +1,455 @@
+{
+  "dataset_group": "italy",
+  "rows": [
+    {
+      "index": 474,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "Assigned place is Fontana di Sant'Andrea; Duomo di Sant'Andrea is adjacent, not the same or a containing area, and no better TA entry was found."
+    },
+    {
+      "index": 480,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "196755",
+      "recommended_ta_name": "Centro Storico",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Piazza Gerolomini; Centro Storico is a broader Naples historic-center area, with no exact piazza/artwork TA entry found."
+    },
+    {
+      "index": 494,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "208761",
+      "recommended_ta_name": "Brera District",
+      "recommended_verdict": "correct",
+      "reason": "Assigned place is Brera, and the candidate Brera District is the same district."
+    },
+    {
+      "index": 511,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "532798",
+      "recommended_ta_name": "Piazza del Duomo",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Piazza del Duomo in Catania, matching the current TA entry."
+    },
+    {
+      "index": 514,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "532798",
+      "recommended_ta_name": "Piazza del Duomo",
+      "recommended_verdict": "partial",
+      "reason": "Assigned address is Badia di Sant'Agata area; Piazza del Duomo is a nearby broader square/compound area, and no exact TA entry was found."
+    },
+    {
+      "index": 516,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "2350381",
+      "recommended_ta_name": "Portovenere",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Chiesa di San Pietro; Portovenere is the broader town/area, with no exact church TA entry found."
+    },
+    {
+      "index": 521,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "192285",
+      "recommended_ta_name": "Colosseum",
+      "recommended_verdict": "correct",
+      "reason": "Assigned place is Piazza del Colosseo 1, corresponding to the Colosseum; the current Roman Forum match is only part of the cluster."
+    },
+    {
+      "index": 524,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "202624",
+      "recommended_ta_name": "Piazza del Duomo",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Museo del Novecento; Piazza del Duomo is the broader adjacent square/compound area, and no museum TA entry was found."
+    },
+    {
+      "index": 529,
+      "dataset": "italy",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "Assigned place is Duomo di Torino; available Turin candidates are nearby palace/squares, not the cathedral or a containing area."
+    },
+    {
+      "index": 531,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "Assigned place is the city of Trieste; Piazza dell'Unita d'Italia is a narrower landmark, and no city-level TA match was found."
+    },
+    {
+      "index": 533,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "4564766",
+      "recommended_ta_name": "Torre Sant'Andrea",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Torre Sant'Andrea, matching the current TA entry."
+    },
+    {
+      "index": 536,
+      "dataset": "italy",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "196111",
+      "recommended_ta_name": "Centro Storico",
+      "recommended_verdict": "partial",
+      "reason": "No exact Fontana del Porcellino TA entry was found; Florence Centro Storico is a broader containing area and better than Piazza della Signoria."
+    },
+    {
+      "index": 537,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "196767",
+      "recommended_ta_name": "Ortigia",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Piazza Archimede/Fountain of Diana; Ortigia is the broader island district, with no exact fountain TA entry found."
+    },
+    {
+      "index": 539,
+      "dataset": "italy",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "Assigned place is Via dei Fori Imperiali; Roman Forum is adjacent/related but not the same or a containing TA entry."
+    },
+    {
+      "index": 540,
+      "dataset": "italy",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "190988",
+      "recommended_ta_name": "Campo De' Fiori",
+      "recommended_verdict": "partial",
+      "reason": "Assigned Maps place is the Campo de' Fiori address/square; the TA square is a broader match for the address, with no exact bakery TA entry found."
+    },
+    {
+      "index": 541,
+      "dataset": "italy",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "2210804",
+      "recommended_ta_name": "Piazza dei Miracoli",
+      "recommended_verdict": "partial",
+      "reason": "The pendulum/Camposanto item lacks an exact TA entry; Piazza dei Miracoli is the broader complex and better than Duomo di Pisa."
+    },
+    {
+      "index": 543,
+      "dataset": "italy",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "243035",
+      "recommended_ta_name": "Villa Doria Pamphilj",
+      "recommended_verdict": "correct",
+      "reason": "Although the TA name is misleading, its address and description identify the central Doria Pamphilj palace/gallery at the assigned place."
+    },
+    {
+      "index": 544,
+      "dataset": "italy",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "2630965",
+      "recommended_ta_name": "Teatro Farnese",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Biblioteca Palatina/Galleria Petitot area; Teatro Farnese is in the same Pilotta complex, but not the exact entity."
+    },
+    {
+      "index": 549,
+      "dataset": "italy",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "Assigned place is Genoa Cathedral; the local TA candidate is a nearby diocesan office/publication, not the cathedral or a containing area."
+    },
+    {
+      "index": 558,
+      "dataset": "italy",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "Assigned place is Chiesa di San Giacomo di Rialto/its clock; Rialto bridge/market/canal entries are nearby but not same or containing."
+    },
+    {
+      "index": 563,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "2290010",
+      "recommended_ta_name": "Sassi di Matera",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Matera; Sassi di Matera is a broader historic-area match for the cave-house context and better than one specific cave house."
+    },
+    {
+      "index": 571,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "9802014",
+      "recommended_ta_name": "Centro Storico di Monopoli",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Porto Antico di Monopoli; Centro Storico di Monopoli is the broader old-town area containing the port."
+    },
+    {
+      "index": 582,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "196111",
+      "recommended_ta_name": "Centro Storico",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Oltrarno; Florence Centro Storico is a broader area match and better than the narrower Palazzo Pitti."
+    },
+    {
+      "index": 584,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "196755",
+      "recommended_ta_name": "Centro Storico",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is the Ospedale delle Bambole address; Naples Centro Storico is a broader containing area and better than nearby Via San Gregorio Armeno."
+    },
+    {
+      "index": 588,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "595907",
+      "recommended_ta_name": "Piazza Castello",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Palazzo Madama; Piazza Castello is the broader square/compound area, with no exact palace TA entry found."
+    },
+    {
+      "index": 591,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "195417",
+      "recommended_ta_name": "Piazza del Plebiscito",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Palazzo Reale di Napoli; Piazza del Plebiscito is the adjacent broader civic square/compound area, with no exact palace entry found."
+    },
+    {
+      "index": 594,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "Assigned place is the city of Palermo; beach/cathedral candidates are narrower attractions, and no city-level TA match was found."
+    },
+    {
+      "index": 601,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "191096",
+      "recommended_ta_name": "Musei Capitolini",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Piazza del Campidoglio; Musei Capitolini is a strong same-square compound match, but not the exact piazza."
+    },
+    {
+      "index": 605,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "524147",
+      "recommended_ta_name": "Chiesa del Gesu Nuovo",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Piazza del Gesu Nuovo; the church is the named same-square landmark, with no exact piazza TA entry found."
+    },
+    {
+      "index": 608,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "196111",
+      "recommended_ta_name": "Centro Storico",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Piazza della Repubblica in Florence; Centro Storico is the broader containing district, with no exact square TA entry found."
+    },
+    {
+      "index": 611,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "197717",
+      "recommended_ta_name": "Spanish Steps",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Piazza di Spagna; Spanish Steps is a strong same-place compound landmark, but not exactly the piazza."
+    },
+    {
+      "index": 612,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "3451048",
+      "recommended_ta_name": "Syracuse Cathedral",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Piazza del Duomo in Ortigia; Syracuse Cathedral is the same-square landmark, with no exact piazza TA entry found."
+    },
+    {
+      "index": 620,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "246669",
+      "recommended_ta_name": "Piazza Vecchia",
+      "recommended_verdict": "correct",
+      "reason": "Assigned place is Piazza Vecchia, and the candidate Piazza Vecchia is the same square."
+    },
+    {
+      "index": 622,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "191175",
+      "recommended_ta_name": "Piazza San Marco",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Piazzetta San Marco; Piazza San Marco is the broader/contiguous square area and better than Palazzo Ducale."
+    },
+    {
+      "index": 625,
+      "dataset": "italy",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "Assigned place is Piscina S. Moise; Teatro La Fenice and Piazza San Marco are nearby but not the same or a containing TA entry."
+    },
+    {
+      "index": 631,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "191105",
+      "recommended_ta_name": "Castel Sant'Angelo",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Ponte Sant'Angelo; Castel Sant'Angelo is the adjacent compound landmark, with no exact bridge TA entry found."
+    },
+    {
+      "index": 636,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "Assigned place is the city of Ragusa; Ragusa Ibla is a narrower historic district, and no city-level TA match was found."
+    },
+    {
+      "index": 639,
+      "dataset": "italy",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "Assigned place is Arena Romana di Padova; Scrovegni Chapel is nearby/in the park but not the arena or a containing entry."
+    },
+    {
+      "index": 641,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "202624",
+      "recommended_ta_name": "Piazza del Duomo",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Palazzo Reale di Milano; Piazza del Duomo is the broader adjacent square/compound area, with no exact palace TA entry found."
+    },
+    {
+      "index": 646,
+      "dataset": "italy",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "196755",
+      "recommended_ta_name": "Centro Storico",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Piazza S. Gaetano/San Lorenzo Maggiore area; Centro Storico is a broader containing area and better than Underground Naples."
+    },
+    {
+      "index": 669,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "190123",
+      "recommended_ta_name": "Trastevere",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Bar San Calisto; Trastevere is the broader neighborhood containing it and better than the basilica."
+    },
+    {
+      "index": 682,
+      "dataset": "italy",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "Assigned address corresponds to Villa Cipressi; Villa Monastero is a nearby different villa, and no exact TA entry was found."
+    },
+    {
+      "index": 688,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "Assigned place is the town of Volterra; Palazzo Viti is a narrower attraction, and no town-level TA match was found."
+    },
+    {
+      "index": 689,
+      "dataset": "italy",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "196755",
+      "recommended_ta_name": "Centro Storico",
+      "recommended_verdict": "partial",
+      "reason": "Assigned place is Via dei Tribunali; Centro Storico is the broader Naples historic-center area, with no exact street TA entry found."
+    },
+    {
+      "index": 690,
+      "dataset": "italy",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "Assigned place is the city of Bologna; central attractions are narrower, and no TA entry for the city or porticoes was found."
+    }
+  ]
+}

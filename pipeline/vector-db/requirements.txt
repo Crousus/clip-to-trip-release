@@ -1,0 +1,8 @@
+python-dotenv
+pymongo
+chromadb
+pinecone
+google-generativeai
+geopy
+fuzzywuzzy
+python-Levenshtein

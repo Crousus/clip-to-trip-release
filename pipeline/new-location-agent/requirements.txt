@@ -1,0 +1,10 @@
+# MongoDB
+pymongo
+
+# Google Cloud Services
+google-cloud-aiplatform
+google-maps-services-python
+
+# Utilities
+python-dotenv
+requests

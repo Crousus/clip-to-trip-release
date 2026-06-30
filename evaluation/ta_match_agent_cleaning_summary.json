@@ -1,0 +1,62 @@
+{
+  "source_file": "ta_ctt_sanitized_matches_rescued.json",
+  "verdict_file": "ta_match_agent_verdicts_full.json",
+  "lenient_file": "ta_ctt_sanitized_matches_agent_lenient.json",
+  "strict_file": "ta_ctt_sanitized_matches_agent_strict.json",
+  "definition": {
+    "lenient": "drops agent wrong matches only; keeps correct, partial, and unsure",
+    "strict": "drops agent wrong and unsure matches; keeps correct and partial"
+  },
+  "unique_verdict_counts": {
+    "correct": 638,
+    "unsure": 16,
+    "wrong": 33,
+    "partial": 66
+  },
+  "source_row_verdict_counts": {
+    "correct": 664,
+    "wrong": 33,
+    "partial": 66,
+    "unsure": 17
+  },
+  "dataset_source_rows": {
+    "seoul": 168,
+    "rome": 138,
+    "zurich": 73,
+    "korea": 118,
+    "italy": 220,
+    "switzerland": 63
+  },
+  "dataset_lenient_rows": {
+    "seoul": 160,
+    "rome": 137,
+    "zurich": 64,
+    "korea": 118,
+    "italy": 209,
+    "switzerland": 59
+  },
+  "dataset_strict_rows": {
+    "seoul": 156,
+    "rome": 131,
+    "zurich": 63,
+    "korea": 118,
+    "italy": 204,
+    "switzerland": 58
+  },
+  "dataset_rows_dropped_lenient": {
+    "seoul": 8,
+    "rome": 1,
+    "zurich": 9,
+    "korea": 0,
+    "italy": 11,
+    "switzerland": 4
+  },
+  "dataset_rows_dropped_strict": {
+    "seoul": 12,
+    "rome": 7,
+    "zurich": 10,
+    "korea": 0,
+    "italy": 16,
+    "switzerland": 5
+  }
+}

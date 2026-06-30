@@ -1,0 +1,109 @@
+{
+  "verdicts": [
+    {
+      "index": 15,
+      "ctt_name": "Odusan Unification Observatory",
+      "ta_name": "Odusan Unification Tower",
+      "verdict": "correct",
+      "reason": "Same landmark; observatory and tower are interchangeable names for the same site."
+    },
+    {
+      "index": 16,
+      "ctt_name": "Gwacheon National Science Museum",
+      "ta_name": "National Gwacheon Science Museum",
+      "verdict": "correct",
+      "reason": "Same museum; word-order variant, fuzzy 100, same location."
+    },
+    {
+      "index": 17,
+      "ctt_name": "Dining at Myeongdong Kyoja",
+      "ta_name": "Myeongdong Cat Playground",
+      "verdict": "wrong",
+      "reason": "Specific restaurant vs cat-themed playground; proximity-only match, different entity type."
+    },
+    {
+      "index": 18,
+      "ctt_name": "Myeongdong Night Market Street Food",
+      "ta_name": "Myeongdong Cat Playground",
+      "verdict": "wrong",
+      "reason": "Generic street food activity vs cat playground; proximity-only, different entity type."
+    },
+    {
+      "index": 19,
+      "ctt_name": "순천미향 (Suncheon Mihyang)",
+      "ta_name": "Sanbanggulsa Temple",
+      "verdict": "wrong",
+      "reason": "Food restaurant vs Buddhist temple; proximity-only, fuzzy 25, different category."
+    },
+    {
+      "index": 20,
+      "ctt_name": "Sung Sim Dang (성심당)",
+      "ta_name": "Skyroad",
+      "verdict": "wrong",
+      "reason": "Famous bakery vs pedestrian sky-bridge; proximity-only, fuzzy 8, different entity type."
+    },
+    {
+      "index": 21,
+      "ctt_name": "Bupyeong Kkangtong Market",
+      "ta_name": "Bupyeong Kkangtong Market",
+      "verdict": "correct",
+      "reason": "Identical names, same market, fuzzy 100; Food vs Shopping category difference immaterial."
+    },
+    {
+      "index": 22,
+      "ctt_name": "Bupyeong Kkangtong Market (Igane Tteokbokki)",
+      "ta_name": "Bupyeong Kkangtong Market",
+      "verdict": "correct",
+      "reason": "Named stall inside the market; specific sub-feature of the same landmark counts as correct."
+    },
+    {
+      "index": 23,
+      "ctt_name": "Dwaeji Gukbap (Pork Soup)",
+      "ta_name": "Bupyeong Kkangtong Market",
+      "verdict": "wrong",
+      "reason": "Dish name, not a named venue; no specific stall identity to match the market."
+    },
+    {
+      "index": 24,
+      "ctt_name": "Kkangdaehu Night Market",
+      "ta_name": "Bupyeong Kkangtong Market",
+      "verdict": "partial",
+      "reason": "Kkangdaehu is the night-market section of Bupyeong Kkangtong Market; overlapping but not identical."
+    },
+    {
+      "index": 25,
+      "ctt_name": "밀양집 (Miryangjip)",
+      "ta_name": "Bupyeong Kkangtong Market",
+      "verdict": "wrong",
+      "reason": "Specific restaurant inside market matched to the market itself; different entity."
+    },
+    {
+      "index": 26,
+      "ctt_name": "Uam Historical Park",
+      "ta_name": "Uam historical Park",
+      "verdict": "correct",
+      "reason": "Identical place, case-only difference in name, fuzzy 100, 67.7 m."
+    },
+    {
+      "index": 27,
+      "ctt_name": "Saebyeol Oreum",
+      "ta_name": "Saebyeol Oreum",
+      "verdict": "correct",
+      "reason": "Identical names, same volcanic cone, fuzzy 100; 188 m within large oreum footprint."
+    },
+    {
+      "index": 28,
+      "ctt_name": "Iho Tewoo Beach",
+      "ta_name": "Iho Tewoo Beach",
+      "verdict": "correct",
+      "reason": "Identical names, same beach, fuzzy 100, 84.7 m."
+    },
+    {
+      "index": 29,
+      "ctt_name": "Exploring a bustling shopping district",
+      "ta_name": "Adidas Brand Flagship Seoul",
+      "verdict": "wrong",
+      "reason": "Generic activity description vs specific brand flagship store; proximity-only false positive."
+    }
+  ]
+}

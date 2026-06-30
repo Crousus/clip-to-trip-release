@@ -1,0 +1,522 @@
+{
+  "metadata": {
+    "generated_at": "2026-06-05T12:09:53.644952+00:00",
+    "source_pair_table": "/tmp/ta_ctt_pair_audit.json",
+    "canonical_outputs_untouched": true,
+    "note": "Derived temporary sanitation of TA-CTT matches. sanitized_matches removes obvious rejects but keeps review rows flagged; high_confidence_matches contains only decision == keep.",
+    "rules": {
+      "proximity_reject": [
+        "category mismatch and fuzzy < 60",
+        "CTT commercial category matched to attraction-like/unknown TA category and fuzzy < 70",
+        "distance >= 100 m and fuzzy < 45",
+        "category mismatch and fuzzy < 30"
+      ],
+      "fuzzy_reject": [
+        "distance > 100 km and fuzzy < 98",
+        "distance > 1 km and fuzzy < 92",
+        "category mismatch and fuzzy < 92"
+      ]
+    }
+  },
+  "datasets": {
+    "seoul": {
+      "scope": "city",
+      "total_ctt_destinations": 745,
+      "original": {
+        "tier_counts": {
+          "mainstream": 116,
+          "niche": 174,
+          "social_exclusive": 455
+        },
+        "tier_pcts": {
+          "mainstream": 15.6,
+          "niche": 23.4,
+          "social_exclusive": 61.1
+        },
+        "match_method_counts": {
+          "place_id": 0,
+          "proximity": 278,
+          "fuzzy": 24,
+          "null": 443
+        }
+      },
+      "sanitized_reject_removed": {
+        "matches_retained": 153,
+        "rejected_matches": 149,
+        "review_matches_retained": 55,
+        "high_confidence_matches_retained": 98,
+        "decision_counts": {
+          "reject": 149,
+          "keep": 98,
+          "review": 55
+        },
+        "method_decision_counts": {
+          "fuzzy:keep": 20,
+          "fuzzy:reject": 4,
+          "proximity:keep": 78,
+          "proximity:reject": 145,
+          "proximity:review": 55
+        },
+        "tier_counts_current_rank": {
+          "mainstream": 62,
+          "niche": 89,
+          "social_exclusive": 594
+        },
+        "tier_pcts_current_rank": {
+          "mainstream": 8.3,
+          "niche": 11.9,
+          "social_exclusive": 79.7
+        },
+        "tier_counts_listing_rank": {
+          "mainstream": 61,
+          "niche": 87,
+          "social_exclusive": 597
+        },
+        "tier_pcts_listing_rank": {
+          "mainstream": 8.2,
+          "niche": 11.7,
+          "social_exclusive": 80.1
+        }
+      },
+      "high_confidence_keep_only": {
+        "matches_retained": 98,
+        "tier_counts_current_rank": {
+          "mainstream": 43,
+          "niche": 54,
+          "social_exclusive": 648
+        },
+        "tier_pcts_current_rank": {
+          "mainstream": 5.8,
+          "niche": 7.2,
+          "social_exclusive": 87.0
+        },
+        "tier_counts_listing_rank": {
+          "mainstream": 42,
+          "niche": 55,
+          "social_exclusive": 648
+        },
+        "tier_pcts_listing_rank": {
+          "mainstream": 5.6,
+          "niche": 7.4,
+          "social_exclusive": 87.0
+        }
+      }
+    },
+    "rome": {
+      "scope": "city",
+      "total_ctt_destinations": 293,
+      "original": {
+        "tier_counts": {
+          "mainstream": 72,
+          "niche": 87,
+          "social_exclusive": 134
+        },
+        "tier_pcts": {
+          "mainstream": 24.6,
+          "niche": 29.7,
+          "social_exclusive": 45.7
+        },
+        "match_method_counts": {
+          "place_id": 0,
+          "proximity": 228,
+          "fuzzy": 0,
+          "null": 65
+        }
+      },
+      "llm_direct_review": {
+        "matches_retained": 135,
+        "no_match_destinations": 158,
+        "confidence_counts": {
+          "high": 115,
+          "medium": 20
+        },
+        "tier_counts_current_rank": {
+          "mainstream": 48,
+          "niche": 56,
+          "social_exclusive": 189
+        },
+        "tier_pcts_current_rank": {
+          "mainstream": 16.4,
+          "niche": 19.1,
+          "social_exclusive": 64.5
+        },
+        "raw_algorithm_replaced_match_n": 42,
+        "raw_algorithm_unmatched_rescued_n": 5,
+        "raw_algorithm_matched_rejected_n": 98
+      },
+      "sanitized_reject_removed": {
+        "matches_retained": 135,
+        "rejected_matches": 158,
+        "review_matches_retained": 20,
+        "high_confidence_matches_retained": 115,
+        "decision_counts": {
+          "llm_match": 135,
+          "llm_no_match": 158
+        },
+        "method_decision_counts": {
+          "llm_direct:llm_match": 135,
+          "llm_direct:llm_no_match": 158
+        },
+        "tier_counts_current_rank": {
+          "mainstream": 48,
+          "niche": 56,
+          "social_exclusive": 189
+        },
+        "tier_pcts_current_rank": {
+          "mainstream": 16.4,
+          "niche": 19.1,
+          "social_exclusive": 64.5
+        },
+        "tier_counts_listing_rank": {
+          "mainstream": 48,
+          "niche": 56,
+          "social_exclusive": 189
+        },
+        "tier_pcts_listing_rank": {
+          "mainstream": 16.4,
+          "niche": 19.1,
+          "social_exclusive": 64.5
+        }
+      },
+      "high_confidence_keep_only": {
+        "matches_retained": 115,
+        "tier_counts_current_rank": {
+          "mainstream": 42,
+          "niche": 52,
+          "social_exclusive": 199
+        }
+      }
+    },
+    "zurich": {
+      "scope": "city",
+      "total_ctt_destinations": 292,
+      "original": {
+        "tier_counts": {
+          "mainstream": 78,
+          "niche": 96,
+          "social_exclusive": 118
+        },
+        "tier_pcts": {
+          "mainstream": 26.7,
+          "niche": 32.9,
+          "social_exclusive": 40.4
+        },
+        "match_method_counts": {
+          "place_id": 0,
+          "proximity": 175,
+          "fuzzy": 5,
+          "null": 112
+        }
+      },
+      "sanitized_reject_removed": {
+        "matches_retained": 70,
+        "rejected_matches": 110,
+        "review_matches_retained": 49,
+        "high_confidence_matches_retained": 21,
+        "decision_counts": {
+          "reject": 110,
+          "review": 49,
+          "keep": 21
+        },
+        "method_decision_counts": {
+          "fuzzy:keep": 3,
+          "fuzzy:reject": 2,
+          "proximity:keep": 18,
+          "proximity:reject": 108,
+          "proximity:review": 49
+        },
+        "tier_counts_current_rank": {
+          "mainstream": 36,
+          "niche": 32,
+          "social_exclusive": 224
+        },
+        "tier_pcts_current_rank": {
+          "mainstream": 12.3,
+          "niche": 11.0,
+          "social_exclusive": 76.7
+        },
+        "tier_counts_listing_rank": {
+          "mainstream": 28,
+          "niche": 39,
+          "social_exclusive": 225
+        },
+        "tier_pcts_listing_rank": {
+          "mainstream": 9.6,
+          "niche": 13.4,
+          "social_exclusive": 77.1
+        }
+      },
+      "high_confidence_keep_only": {
+        "matches_retained": 21,
+        "tier_counts_current_rank": {
+          "mainstream": 15,
+          "niche": 6,
+          "social_exclusive": 271
+        },
+        "tier_pcts_current_rank": {
+          "mainstream": 5.1,
+          "niche": 2.1,
+          "social_exclusive": 92.8
+        },
+        "tier_counts_listing_rank": {
+          "mainstream": 11,
+          "niche": 10,
+          "social_exclusive": 271
+        },
+        "tier_pcts_listing_rank": {
+          "mainstream": 3.8,
+          "niche": 3.4,
+          "social_exclusive": 92.8
+        }
+      }
+    },
+    "korea": {
+      "scope": "country",
+      "total_ctt_destinations": 732,
+      "original": {
+        "tier_counts": {
+          "mainstream": 44,
+          "niche": 75,
+          "social_exclusive": 613
+        },
+        "tier_pcts": {
+          "mainstream": 6.0,
+          "niche": 10.2,
+          "social_exclusive": 83.7
+        },
+        "match_method_counts": {
+          "place_id": 0,
+          "proximity": 123,
+          "fuzzy": 30,
+          "null": 579
+        }
+      },
+      "sanitized_reject_removed": {
+        "matches_retained": 110,
+        "rejected_matches": 43,
+        "review_matches_retained": 22,
+        "high_confidence_matches_retained": 88,
+        "decision_counts": {
+          "reject": 43,
+          "review": 22,
+          "keep": 88
+        },
+        "method_decision_counts": {
+          "fuzzy:keep": 23,
+          "fuzzy:reject": 7,
+          "proximity:keep": 65,
+          "proximity:reject": 36,
+          "proximity:review": 22
+        },
+        "tier_counts_current_rank": {
+          "mainstream": 32,
+          "niche": 56,
+          "social_exclusive": 644
+        },
+        "tier_pcts_current_rank": {
+          "mainstream": 4.4,
+          "niche": 7.7,
+          "social_exclusive": 88.0
+        },
+        "tier_counts_listing_rank": {
+          "mainstream": 32,
+          "niche": 56,
+          "social_exclusive": 644
+        },
+        "tier_pcts_listing_rank": {
+          "mainstream": 4.4,
+          "niche": 7.7,
+          "social_exclusive": 88.0
+        }
+      },
+      "high_confidence_keep_only": {
+        "matches_retained": 88,
+        "tier_counts_current_rank": {
+          "mainstream": 26,
+          "niche": 45,
+          "social_exclusive": 661
+        },
+        "tier_pcts_current_rank": {
+          "mainstream": 3.6,
+          "niche": 6.1,
+          "social_exclusive": 90.3
+        },
+        "tier_counts_listing_rank": {
+          "mainstream": 26,
+          "niche": 45,
+          "social_exclusive": 661
+        },
+        "tier_pcts_listing_rank": {
+          "mainstream": 3.6,
+          "niche": 6.1,
+          "social_exclusive": 90.3
+        }
+      }
+    },
+    "italy": {
+      "scope": "country",
+      "total_ctt_destinations": 782,
+      "original": {
+        "tier_counts": {
+          "mainstream": 87,
+          "niche": 110,
+          "social_exclusive": 585
+        },
+        "tier_pcts": {
+          "mainstream": 11.1,
+          "niche": 14.1,
+          "social_exclusive": 74.8
+        },
+        "match_method_counts": {
+          "place_id": 0,
+          "proximity": 312,
+          "fuzzy": 13,
+          "null": 457
+        }
+      },
+      "sanitized_reject_removed": {
+        "matches_retained": 220,
+        "rejected_matches": 105,
+        "review_matches_retained": 87,
+        "high_confidence_matches_retained": 133,
+        "decision_counts": {
+          "reject": 105,
+          "review": 87,
+          "keep": 133
+        },
+        "method_decision_counts": {
+          "fuzzy:keep": 10,
+          "fuzzy:reject": 3,
+          "proximity:keep": 123,
+          "proximity:reject": 102,
+          "proximity:review": 87
+        },
+        "tier_counts_current_rank": {
+          "mainstream": 50,
+          "niche": 82,
+          "social_exclusive": 650
+        },
+        "tier_pcts_current_rank": {
+          "mainstream": 6.4,
+          "niche": 10.5,
+          "social_exclusive": 83.1
+        },
+        "tier_counts_listing_rank": {
+          "mainstream": 50,
+          "niche": 82,
+          "social_exclusive": 650
+        },
+        "tier_pcts_listing_rank": {
+          "mainstream": 6.4,
+          "niche": 10.5,
+          "social_exclusive": 83.1
+        }
+      },
+      "high_confidence_keep_only": {
+        "matches_retained": 133,
+        "tier_counts_current_rank": {
+          "mainstream": 35,
+          "niche": 49,
+          "social_exclusive": 698
+        },
+        "tier_pcts_current_rank": {
+          "mainstream": 4.5,
+          "niche": 6.3,
+          "social_exclusive": 89.3
+        },
+        "tier_counts_listing_rank": {
+          "mainstream": 35,
+          "niche": 49,
+          "social_exclusive": 698
+        },
+        "tier_pcts_listing_rank": {
+          "mainstream": 4.5,
+          "niche": 6.3,
+          "social_exclusive": 89.3
+        }
+      }
+    },
+    "switzerland": {
+      "scope": "country",
+      "total_ctt_destinations": 234,
+      "original": {
+        "tier_counts": {
+          "mainstream": 20,
+          "niche": 33,
+          "social_exclusive": 181
+        },
+        "tier_pcts": {
+          "mainstream": 8.5,
+          "niche": 14.1,
+          "social_exclusive": 77.4
+        },
+        "match_method_counts": {
+          "place_id": 0,
+          "proximity": 73,
+          "fuzzy": 1,
+          "null": 160
+        }
+      },
+      "sanitized_reject_removed": {
+        "matches_retained": 63,
+        "rejected_matches": 11,
+        "review_matches_retained": 45,
+        "high_confidence_matches_retained": 18,
+        "decision_counts": {
+          "reject": 11,
+          "review": 45,
+          "keep": 18
+        },
+        "method_decision_counts": {
+          "fuzzy:keep": 1,
+          "proximity:keep": 17,
+          "proximity:reject": 11,
+          "proximity:review": 45
+        },
+        "tier_counts_current_rank": {
+          "mainstream": 19,
+          "niche": 28,
+          "social_exclusive": 187
+        },
+        "tier_pcts_current_rank": {
+          "mainstream": 8.1,
+          "niche": 12.0,
+          "social_exclusive": 79.9
+        },
+        "tier_counts_listing_rank": {
+          "mainstream": 19,
+          "niche": 28,
+          "social_exclusive": 187
+        },
+        "tier_pcts_listing_rank": {
+          "mainstream": 8.1,
+          "niche": 12.0,
+          "social_exclusive": 79.9
+        }
+      },
+      "high_confidence_keep_only": {
+        "matches_retained": 18,
+        "tier_counts_current_rank": {
+          "mainstream": 6,
+          "niche": 6,
+          "social_exclusive": 222
+        },
+        "tier_pcts_current_rank": {
+          "mainstream": 2.6,
+          "niche": 2.6,
+          "social_exclusive": 94.9
+        },
+        "tier_counts_listing_rank": {
+          "mainstream": 6,
+          "niche": 6,
+          "social_exclusive": 222
+        },
+        "tier_pcts_listing_rank": {
+          "mainstream": 2.6,
+          "niche": 2.6,
+          "social_exclusive": 94.9
+        }
+      }
+    }
+  }
+}

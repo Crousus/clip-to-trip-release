@@ -1,0 +1,10 @@
+node_modules/
+static/dist/
+__pycache__/
+*.pyc
+.venv/
+
+# Manual labelling data (PII/release review pending — excluded from this repo)
+planning/geocoding_precision_labels/
+planning/geocoding_precision_video_meta/
+*.bak*

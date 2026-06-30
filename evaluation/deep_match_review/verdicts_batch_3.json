@@ -1,0 +1,109 @@
+{
+  "verdicts": [
+    {
+      "index": 45,
+      "ctt_name": "Scenic drive near Splügen",
+      "ta_name": "Splugen Pass",
+      "verdict": "correct",
+      "reason": "Scenic drive near Splügen refers to the Splügen Pass itself; 0.5m distance."
+    },
+    {
+      "index": 46,
+      "ctt_name": "Playing giant chess at Bastions Park",
+      "ta_name": "Parc Des Bastions",
+      "verdict": "correct",
+      "reason": "Giant chess is a famous feature of Parc Des Bastions; same place."
+    },
+    {
+      "index": 47,
+      "ctt_name": "Uetliberg Mountain",
+      "ta_name": "Uetliberg",
+      "verdict": "correct",
+      "reason": "Exact same location; 0.2m distance, different name form only."
+    },
+    {
+      "index": 48,
+      "ctt_name": "Exploring the Old Town (Altstadt) of Zurich",
+      "ta_name": "WOW Museum - Room for Illusions",
+      "verdict": "wrong",
+      "reason": "Generic Old Town exploration vs. a specific museum; low fuzzy 29."
+    },
+    {
+      "index": 49,
+      "ctt_name": "Relaxing in a park near Bahnhofstrasse",
+      "ta_name": "WOW Museum - Room for Illusions",
+      "verdict": "wrong",
+      "reason": "A park near Bahnhofstrasse vs. a specific museum; low fuzzy 29."
+    },
+    {
+      "index": 50,
+      "ctt_name": "Witnessing a train cross the Landwasser Viaduct",
+      "ta_name": "Landwasser Viaduct",
+      "verdict": "correct",
+      "reason": "CTT describes the viaduct experience; same location 22m, same landmark."
+    },
+    {
+      "index": 51,
+      "ctt_name": "Zermatt",
+      "ta_name": "Mountaineers' Cemetery",
+      "verdict": "wrong",
+      "reason": "Zermatt is an entire village; cemetery is one small specific site within it."
+    },
+    {
+      "index": 52,
+      "ctt_name": "Brasserie Uno",
+      "ta_name": "Mountaineers' Cemetery",
+      "verdict": "wrong",
+      "reason": "A restaurant vs. a cemetery; completely different entity types."
+    },
+    {
+      "index": 53,
+      "ctt_name": "Visiting Stockalper Palace in Brig",
+      "ta_name": "Stockalperschloss",
+      "verdict": "correct",
+      "reason": "Stockalper Palace = Stockalperschloss; same place, 15m distance."
+    },
+    {
+      "index": 54,
+      "ctt_name": "Oberhofen Castle",
+      "ta_name": "Oberhofen Castle",
+      "verdict": "correct",
+      "reason": "Identical names, fuzzy 100, 31m distance; same place."
+    },
+    {
+      "index": 55,
+      "ctt_name": "Enjoying the idyllic scenery of Lake Lungern.",
+      "ta_name": "Lake Lungern",
+      "verdict": "correct",
+      "reason": "CTT describes Lake Lungern scenery; 0.5m distance, same place."
+    },
+    {
+      "index": 56,
+      "ctt_name": "Driving a luxury car through the Swiss Alps",
+      "ta_name": "Rhone Glacier",
+      "verdict": "wrong",
+      "reason": "Generic Alps driving activity vs. specific glacier attraction; low fuzzy 28."
+    },
+    {
+      "index": 57,
+      "ctt_name": "Witnessing the confluence of the Arve and Rhône rivers",
+      "ta_name": "Pointe de la Jonction",
+      "verdict": "correct",
+      "reason": "Pointe de la Jonction IS the Arve-Rhône confluence viewpoint; 0.3m."
+    },
+    {
+      "index": 58,
+      "ctt_name": "Taking a scenic journey on the Glacier Express train",
+      "ta_name": "Oberalp Pass",
+      "verdict": "partial",
+      "reason": "Glacier Express passes through Oberalp Pass but is a train journey, not the pass."
+    },
+    {
+      "index": 59,
+      "ctt_name": "Exploring Basel, the hub of Switzerland's pharmaceutical industry.",
+      "ta_name": "Roche Towers",
+      "verdict": "partial",
+      "reason": "Coordinates land at Roche Towers but CTT intent is generic Basel pharma exploration."
+    }
+  ]
+}

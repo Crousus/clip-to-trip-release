@@ -1,0 +1,109 @@
+{
+  "verdicts": [
+    {
+      "index": 60,
+      "ctt_name": "Taking the Eat and Chill Food Tour in Geneva",
+      "ta_name": "MB&F M.A.D.Gallery",
+      "verdict": "wrong",
+      "reason": "Generic food tour vs a specific luxury watch/art gallery; category and entity mismatch."
+    },
+    {
+      "index": 61,
+      "ctt_name": "Walking across the Chapel Bridge (Kapellbrücke)",
+      "ta_name": "Kornmarkt",
+      "verdict": "wrong",
+      "reason": "Kapellbrücke is a covered bridge; Kornmarkt is the grain market square; different landmarks 137m apart."
+    },
+    {
+      "index": 62,
+      "ctt_name": "Restaurant Balances",
+      "ta_name": "Kornmarkt",
+      "verdict": "wrong",
+      "reason": "Specific restaurant vs a public market square; proximity-only match, low fuzzy."
+    },
+    {
+      "index": 63,
+      "ctt_name": "Visiting the Maison Cailler chocolate factory",
+      "ta_name": "Maison Cailler",
+      "verdict": "correct",
+      "reason": "Same place: the Cailler chocolate factory and visitor experience in Broc."
+    },
+    {
+      "index": 64,
+      "ctt_name": "Having a drink inside the Offene Kirche Elisabethen",
+      "ta_name": "Offene Kirche Elisabethen",
+      "verdict": "correct",
+      "reason": "Same building; CTT activity occurs inside the exact TA landmark."
+    },
+    {
+      "index": 65,
+      "ctt_name": "Walking along Höheweg and Höhematte Park",
+      "ta_name": "Paragliding Interlaken",
+      "verdict": "wrong",
+      "reason": "A walking promenade/park vs a paragliding activity operator; different entity types."
+    },
+    {
+      "index": 66,
+      "ctt_name": "Interlaken",
+      "ta_name": "Paragliding Interlaken",
+      "verdict": "wrong",
+      "reason": "City/destination vs a specific paragliding business; different entity types."
+    },
+    {
+      "index": 67,
+      "ctt_name": "Eating a Lebanese feast at Balila",
+      "ta_name": "Pont de Lausanne",
+      "verdict": "wrong",
+      "reason": "Specific restaurant vs a bridge; entirely different entity types, proximity-only."
+    },
+    {
+      "index": 68,
+      "ctt_name": "Gornergrat Bahn",
+      "ta_name": "Summit Ski & Snowboard School",
+      "verdict": "wrong",
+      "reason": "Mountain railway vs a ski school; different entities sharing proximity in Zermatt."
+    },
+    {
+      "index": 69,
+      "ctt_name": "Exploring Grindelwald and Grindelwald-First",
+      "ta_name": "Grindelwald-First",
+      "verdict": "correct",
+      "reason": "CTT explicitly names Grindelwald-First, which is the exact TA attraction."
+    },
+    {
+      "index": 70,
+      "ctt_name": "General travel tips for Switzerland",
+      "ta_name": "Alps2Alps Transfers",
+      "verdict": "wrong",
+      "reason": "Generic tip content vs a specific transport service operator; no real-world match."
+    },
+    {
+      "index": 71,
+      "ctt_name": "Exploring the medieval town of Saint-Ursanne",
+      "ta_name": "Cloitre de St-Ursanne",
+      "verdict": "partial",
+      "reason": "CTT refers to the whole town; TA is one specific cloister monument within it."
+    },
+    {
+      "index": 72,
+      "ctt_name": "Enjoying the panoramic view of Fribourg's Old Town",
+      "ta_name": "Musee d'art et d'histoire MAHF",
+      "verdict": "wrong",
+      "reason": "Viewpoint/walking activity vs a specific art museum; different entities."
+    },
+    {
+      "index": 73,
+      "ctt_name": "Hotel Restaurant Hirschen",
+      "ta_name": "Altitude Ski & Snowboard School",
+      "verdict": "wrong",
+      "reason": "Hotel restaurant vs a ski school; different businesses co-located in Grindelwald."
+    },
+    {
+      "index": 74,
+      "ctt_name": "Visiting the Lauterbrunnen Valley and Jungfraujoch",
+      "ta_name": "Talmuseum Lauterbrunnen",
+      "verdict": "wrong",
+      "reason": "Generic valley/mountain visit vs a specific local history museum."
+    }
+  ]
+}

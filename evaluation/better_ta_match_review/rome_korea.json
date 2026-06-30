@@ -1,0 +1,3176 @@
+{
+  "datasets": [
+    "rome",
+    "korea"
+  ],
+  "rows": [
+    {
+      "index": 159,
+      "dataset": "rome",
+      "scope": "city",
+      "agent_verdict": "partial",
+      "agent_reason": "The match points to Piazza Navona, but the CTT place is a viewpoint from the Brazilian Embassy rather than the piazza itself.",
+      "ctt_name_raw": "Admiring the view of Piazza Navona from the Brazilian Embassy",
+      "ctt_category": "Cultural Experience",
+      "assigned_maps_place": "Piazza Navona, 00186 Roma RM, Italy",
+      "assigned_maps_address": "Piazza Navona, 00186 Roma RM, Italy",
+      "assigned_maps_place_ids": [
+        "ChIJlQG8809gLxMRePqEAgf32Ug"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "69208692dbf78870330e6172",
+          "raw_ctt_subject": "Admiring the view of Piazza Navona from the Brazilian Embassy",
+          "assigned_maps_place": "Piazza Navona, 00186 Roma RM, Italy",
+          "assigned_maps_address": "Piazza Navona, 00186 Roma RM, Italy",
+          "assigned_maps_place_id": "ChIJlQG8809gLxMRePqEAgf32Ug",
+          "assigned_maps_source": "google",
+          "assigned_maps_lat": 41.8979962,
+          "assigned_maps_lng": 12.4726173
+        }
+      ],
+      "current_ta": {
+        "ta_id": "190121",
+        "name": "Piazza Navona",
+        "category": "Other",
+        "method": "llm_direct",
+        "distance_m": 108.1,
+        "fuzzy": 41.3,
+        "rank_tier": "mainstream"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "190121",
+          "name": "Piazza Navona",
+          "rank": 3,
+          "address": "00186 Rome Italy",
+          "category": "Other",
+          "distance_m": 108.1,
+          "name_score": 100.0,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d190121-Reviews-Piazza_Navona-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "24040350",
+          "name": "Eatalian Cooks",
+          "rank": 37,
+          "address": "Piazza di Pasquino nr 1 Osteria Pasquino, 00186 Rome Italy",
+          "category": "Other",
+          "distance_m": 48.1,
+          "name_score": 24.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d24040350-Reviews-Eatalian_Cooks-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "246116",
+          "name": "Museo di Roma",
+          "rank": 297,
+          "address": "Piazza di San Pantaleo 10 Piazza Navona, 2, Palazzo Braschi, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 51.9,
+          "name_score": 33.3,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d246116-Reviews-Museo_di_Roma-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "2422102",
+          "name": "Chiesa di Sant'Agnese in Agone",
+          "rank": 54,
+          "address": "Via S.Maria dell_Anima, 30/A Piazza Navona, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 94.6,
+          "name_score": 22.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d2422102-Reviews-Chiesa_di_Sant_Agnese_in_Agone-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "8857453",
+          "name": "Fontana del Moro",
+          "rank": 122,
+          "address": "Piazza Navona, 00186 Rome Italy",
+          "category": "Other",
+          "distance_m": 108.0,
+          "name_score": 28.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d8857453-Reviews-Fontana_del_Moro-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "191003",
+          "name": "Fontana dei Quattro Fiumi",
+          "rank": 27,
+          "address": "Piazza Navona, 00186 Rome Italy",
+          "category": "Other",
+          "distance_m": 113.8,
+          "name_score": 31.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d191003-Reviews-Fontana_dei_Quattro_Fiumi-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "12137756",
+          "name": "La Boutique del Limoncello",
+          "rank": 12,
+          "address": "Via Del Governo Vecchio, 94, 00186 Rome Italy",
+          "category": "Shopping",
+          "distance_m": 114.0,
+          "name_score": 18.4,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d12137756-Reviews-La_Boutique_del_Limoncello-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "246114",
+          "name": "Museo di Scultura Antica Giovanni Barracco",
+          "rank": 252,
+          "address": "Corso Vittorio Emanuele II 166, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 129.8,
+          "name_score": 25.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d246114-Reviews-Museo_di_Scultura_Antica_Giovanni_Barracco-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "9529879",
+          "name": "Fountain of Neptune",
+          "rank": 87,
+          "address": "Piazza Navona, 00186 Rome Italy",
+          "category": "Other",
+          "distance_m": 135.0,
+          "name_score": 33.3,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d9529879-Reviews-Fountain_of_Neptune-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "7158458",
+          "name": "Basilica di San Lorenzo in Damaso",
+          "rank": 565,
+          "address": "Piazza della Cancelleria Angolo corso Vittorio Emanuele II, n.187, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 146.5,
+          "name_score": 23.4,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d7158458-Reviews-Basilica_di_San_Lorenzo_in_Damaso-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "7725493",
+          "name": "Mostra di Leonardo Da Vinci",
+          "rank": 231,
+          "address": "Piazza della Cancelleria 1 Palazzo Della Cancelleria, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 149.2,
+          "name_score": 30.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d7725493-Reviews-Mostra_di_Leonardo_Da_Vinci-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "13141889",
+          "name": "Welcome To Rome",
+          "rank": 18,
+          "address": "Corso Vittorio Emanuele II 203, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 151.1,
+          "name_score": 25.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d13141889-Reviews-Welcome_To_Rome-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "5924324",
+          "name": "La Botticella",
+          "rank": 5,
+          "address": "Via Di Tor Millina, 32, 00186 Rome Italy",
+          "category": "Nightlife",
+          "distance_m": 153.1,
+          "name_score": 13.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d5924324-Reviews-La_Botticella-Rome_Lazio.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    },
+    {
+      "index": 204,
+      "dataset": "rome",
+      "scope": "city",
+      "agent_verdict": "partial",
+      "agent_reason": "The CTT place includes both the Roman Forum and Palatine Hill, while the TA match covers only the Roman Forum.",
+      "ctt_name_raw": "Exploring the Roman Forum and Palatine Hill",
+      "ctt_category": "Cultural Experience",
+      "assigned_maps_place": "Parco archeologico del Colosseo, Via della Salara Vecchia, 5/6, 00186 Roma RM, Italy",
+      "assigned_maps_address": "Parco archeologico del Colosseo, Via della Salara Vecchia, 5/6, 00186 Roma RM, Italy",
+      "assigned_maps_place_ids": [
+        "ChIJJeOXWrRhLxMRWVV0kiLDSF0"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "6914c57c74c621c6c0e42723",
+          "raw_ctt_subject": "Exploring the Roman Forum and Palatine Hill",
+          "assigned_maps_place": "Parco archeologico del Colosseo, Via della Salara Vecchia, 5/6, 00186 Roma RM, Italy",
+          "assigned_maps_address": "Parco archeologico del Colosseo, Via della Salara Vecchia, 5/6, 00186 Roma RM, Italy",
+          "assigned_maps_place_id": "ChIJJeOXWrRhLxMRWVV0kiLDSF0",
+          "assigned_maps_source": "google",
+          "assigned_maps_lat": 41.891243599999996,
+          "assigned_maps_lng": 12.486653599999999
+        }
+      ],
+      "current_ta": {
+        "ta_id": "2154770",
+        "name": "Roman Forum",
+        "category": "Cultural Experience",
+        "method": "llm_direct",
+        "distance_m": 96.9,
+        "fuzzy": 44.0,
+        "rank_tier": "mainstream"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "2154770",
+          "name": "Roman Forum",
+          "rank": 2,
+          "address": "Largo della Salara Vecchia 5/6, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 96.9,
+          "name_score": 100.0,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d2154770-Reviews-Roman_Forum-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "17639960",
+          "name": "Carpe Diem Tours Rome",
+          "rank": 34,
+          "address": "Via Cavour 58, 00184 Rome Italy",
+          "category": "Other",
+          "distance_m": 37.2,
+          "name_score": 28.1,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d17639960-Reviews-Carpe_Diem_Tours_Rome-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "246075",
+          "name": "Curia Julia",
+          "rank": 375,
+          "address": "Via Sacra 1 Roman Forum, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 92.0,
+          "name_score": 15.4,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d246075-Reviews-Curia_Julia-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "12859535",
+          "name": "Domus Tiberiana",
+          "rank": 507,
+          "address": "Via della Salara Vecchia, 5, Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 105.7,
+          "name_score": 20.7,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d12859535-Reviews-Domus_Tiberiana-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "245880",
+          "name": "Arco di Tito",
+          "rank": 94,
+          "address": "Via Sacra 1, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 161.6,
+          "name_score": 19.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d245880-Reviews-Arco_di_Tito-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "8113770",
+          "name": "Basilica Julia",
+          "rank": 586,
+          "address": "Foro Romano, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 176.5,
+          "name_score": 17.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d8113770-Reviews-Basilica_Julia-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "196836",
+          "name": "Tempio del Divo Giulio",
+          "rank": 1840,
+          "address": "Via della Salara Vecchia 5, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 176.7,
+          "name_score": 27.5,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d196836-Reviews-Tempio_del_Divo_Giulio-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "10174667",
+          "name": "Chiesa di Santa Maria Antiqua",
+          "rank": 276,
+          "address": "Via della Salata Becchia 5/6 Foro Romano, 00121 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 176.7,
+          "name_score": 25.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d10174667-Reviews-Chiesa_di_Santa_Maria_Antiqua-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "2363520",
+          "name": "Basilica Santa Francesca Romana",
+          "rank": 222,
+          "address": "Piazza di Santa Francesca Romana 4, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 198.4,
+          "name_score": 36.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d2363520-Reviews-Basilica_Santa_Francesca_Romana-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "190996",
+          "name": "Palatine Hill",
+          "rank": 7,
+          "address": "Via di S. Gregorio, 30, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 213.9,
+          "name_score": 100.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d190996-Reviews-Palatine_Hill-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "191108",
+          "name": "Basilica dei Santi Cosma e Damiano",
+          "rank": 152,
+          "address": "Via Dei Fori Imperiali 1, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 220.9,
+          "name_score": 35.1,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d191108-Reviews-Basilica_dei_Santi_Cosma_e_Damiano-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "290475",
+          "name": "Via Sacra",
+          "rank": 60,
+          "address": "Via Sacra 1, 00186 Rome Italy",
+          "category": "Other",
+          "distance_m": 229.2,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d290475-Reviews-Via_Sacra-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "5539270",
+          "name": "Foro di Cesare",
+          "rank": 38,
+          "address": "Via dei Fori Imperiali, 00100 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 239.1,
+          "name_score": 23.4,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d5539270-Reviews-Foro_di_Cesare-Rome_Lazio.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    },
+    {
+      "index": 214,
+      "dataset": "rome",
+      "scope": "city",
+      "agent_verdict": "partial",
+      "agent_reason": "A scenic viewpoint of the Colosseum is related to, but not the same as, the Colosseum itself.",
+      "ctt_name_raw": "Finding a scenic viewpoint of the Colosseum",
+      "ctt_category": "Cultural Experience",
+      "assigned_maps_place": "Ponte degli Annibaldi, Rome, Italy",
+      "assigned_maps_address": "Ponte degli Annibaldi, Rome, Italy",
+      "assigned_maps_place_ids": [
+        "ChIJC4AD0rZhLxMRAKEC5qw0uaE"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "6925c7a29934ca13c67e9bbe",
+          "raw_ctt_subject": "Finding a scenic viewpoint of the Colosseum",
+          "assigned_maps_place": "Ponte degli Annibaldi, Rome, Italy",
+          "assigned_maps_address": "Ponte degli Annibaldi, Rome, Italy",
+          "assigned_maps_place_id": "ChIJC4AD0rZhLxMRAKEC5qw0uaE",
+          "assigned_maps_source": "google",
+          "assigned_maps_lat": 41.892020599999995,
+          "assigned_maps_lng": 12.491848
+        }
+      ],
+      "current_ta": {
+        "ta_id": "192285",
+        "name": "Colosseum",
+        "category": "Cultural Experience",
+        "method": "llm_direct",
+        "distance_m": 203.8,
+        "fuzzy": 41.9,
+        "rank_tier": "mainstream"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "192285",
+          "name": "Colosseum",
+          "rank": 4,
+          "address": "Piazza del Colosseo, 1, 00184 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 203.8,
+          "name_score": 100.0,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d192285-Reviews-Colosseum-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "7912649",
+          "name": "Crown Tours",
+          "rank": 117,
+          "address": "00184 Rome Italy",
+          "category": "Other",
+          "distance_m": 34.9,
+          "name_score": 18.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d7912649-Reviews-Crown_Tours-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "246175",
+          "name": "Basilica dei Santi Silvestro e Martino ai Monti",
+          "rank": 253,
+          "address": "Via del Monte Oppio 28, 00184 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 68.2,
+          "name_score": 17.8,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d246175-Reviews-Basilica_dei_Santi_Silvestro_e_Martino_ai_Monti-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "7592702",
+          "name": "Colosseum and Vatican Tours by Italy Wonders",
+          "rank": 448,
+          "address": "Rome Italy",
+          "category": "Other",
+          "distance_m": 94.7,
+          "name_score": 34.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d7592702-Reviews-Colosseum_and_Vatican_Tours_by_Italy_Wonders-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "7298445",
+          "name": "Ludus Magnus",
+          "rank": 506,
+          "address": "Piazza del Colosseo Via Labicana, Rome Italy",
+          "category": "Other",
+          "distance_m": 149.8,
+          "name_score": 7.3,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d7298445-Reviews-Ludus_Magnus-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "12342382",
+          "name": "Piazza del Colosseo",
+          "rank": 205,
+          "address": "00184 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 154.3,
+          "name_score": 38.7,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d12342382-Reviews-Piazza_del_Colosseo-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "17672665",
+          "name": "CityWalkers by SEM SRL",
+          "rank": 264,
+          "address": "Largo Gaetana Agnesi,5 See Maps here: https://bit.ly/2Oe972t, 00184 Rome Italy",
+          "category": "Other",
+          "distance_m": 160.3,
+          "name_score": 22.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d17672665-Reviews-CityWalkers_by_SEM_SRL-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "9559380",
+          "name": "Largo Gaetana Agnesi",
+          "rank": 533,
+          "address": "Via del Colosseo Largo Gaetana Agnesi, 00184 Rome Italy",
+          "category": "Other",
+          "distance_m": 174.0,
+          "name_score": 23.1,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d9559380-Reviews-Largo_Gaetana_Agnesi-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "192275",
+          "name": "San Pietro in Vincoli",
+          "rank": 28,
+          "address": "Piazza di San Pietro in Vincoli 4/a, 00184 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 199.0,
+          "name_score": 28.1,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d192275-Reviews-San_Pietro_in_Vincoli-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "7912938",
+          "name": "Temple of Venus and Roma",
+          "rank": 266,
+          "address": "Piazza di Santa Maria Nuova 53, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 206.0,
+          "name_score": 46.4,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d7912938-Reviews-Temple_of_Venus_and_Roma-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "6704256",
+          "name": "Rione Monti",
+          "rank": 66,
+          "address": "Rome Italy",
+          "category": "Other",
+          "distance_m": 242.6,
+          "name_score": 22.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d6704256-Reviews-Rione_Monti-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "2363520",
+          "name": "Basilica Santa Francesca Romana",
+          "rank": 222,
+          "address": "Piazza di Santa Francesca Romana 4, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 248.1,
+          "name_score": 34.9,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d2363520-Reviews-Basilica_Santa_Francesca_Romana-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "191411",
+          "name": "Arch of Constantine",
+          "rank": 79,
+          "address": "Via di San Gregorio, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 266.2,
+          "name_score": 33.3,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d191411-Reviews-Arch_of_Constantine-Rome_Lazio.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    },
+    {
+      "index": 227,
+      "dataset": "rome",
+      "scope": "city",
+      "agent_verdict": "partial",
+      "agent_reason": "The CTT place is a hotel room with a view of the Trevi Fountain, not the fountain itself.",
+      "ctt_name_raw": "Staying in a hotel room with a direct view of the Trevi Fountain",
+      "ctt_category": "Accommodation",
+      "assigned_maps_place": "Hotel Fontana, Piazza di Trevi, 96, 00187 Roma RM, Italy",
+      "assigned_maps_address": "Hotel Fontana, Piazza di Trevi, 96, 00187 Roma RM, Italy",
+      "assigned_maps_place_ids": [
+        "ChIJxcIwLFNgLxMRqN8iWjUHIAs"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "69209c82dbf78870330e633b",
+          "raw_ctt_subject": "Staying in a hotel room with a direct view of the Trevi Fountain",
+          "assigned_maps_place": "Hotel Fontana, Piazza di Trevi, 96, 00187 Roma RM, Italy",
+          "assigned_maps_address": "Hotel Fontana, Piazza di Trevi, 96, 00187 Roma RM, Italy",
+          "assigned_maps_place_id": "ChIJxcIwLFNgLxMRqN8iWjUHIAs",
+          "assigned_maps_source": "google",
+          "assigned_maps_lat": 41.900643699999996,
+          "assigned_maps_lng": 12.483246099999999
+        }
+      ],
+      "current_ta": {
+        "ta_id": "190131",
+        "name": "Trevi Fountain",
+        "category": "Other",
+        "method": "llm_direct",
+        "distance_m": 27.7,
+        "fuzzy": 43.8,
+        "rank_tier": "mainstream"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "190131",
+          "name": "Trevi Fountain",
+          "rank": 9,
+          "address": "Piazza di Trevi, 00187 Rome Italy",
+          "category": "Other",
+          "distance_m": 27.7,
+          "name_score": 100.0,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d190131-Reviews-Trevi_Fountain-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "192284",
+          "name": "Piazza di Trevi",
+          "rank": 94,
+          "address": "00187 Rome Italy",
+          "category": "Other",
+          "distance_m": 30.2,
+          "name_score": 100.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d192284-Reviews-Piazza_di_Trevi-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "5617525",
+          "name": "Chiesa Rettoria Santi Vincenzo e Anastasio a fontana di Trevi",
+          "rank": 288,
+          "address": "Piazza di Trevi, 00187 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 43.3,
+          "name_score": 37.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d5617525-Reviews-Chiesa_Rettoria_Santi_Vincenzo_e_Anastasio_a_fontana_di_Trevi-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "19247927",
+          "name": "The Great Opera Arias Concert",
+          "rank": 1,
+          "address": "Via Poli 54 Palazzo Poli, 00187 Rome Italy",
+          "category": "Other",
+          "distance_m": 57.1,
+          "name_score": 23.7,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d19247927-Reviews-The_Great_Opera_Arias_Concert-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "33287060",
+          "name": "Casa Pertini Voltolina",
+          "rank": 211,
+          "address": "Palazzo Castellani, Piazza Della Fontana Di Trevi 86, Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 57.5,
+          "name_score": 27.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d33287060-Reviews-Casa_Pertini_Voltolina-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "7394078",
+          "name": "Vicus Caprarius – the City of Water",
+          "rank": 267,
+          "address": "Vicolo del Puttarello, 25, 00187 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 74.2,
+          "name_score": 33.3,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d7394078-Reviews-Vicus_Caprarius_the_City_of_Water-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "4353358",
+          "name": "Galleria Sciarra",
+          "rank": 168,
+          "address": "Via Marco Minghetti 10 Piazza dell'Oratorio, 00187 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 126.6,
+          "name_score": 17.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d4353358-Reviews-Galleria_Sciarra-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "6003083",
+          "name": "Oratorio del Santissimo Crocifisso",
+          "rank": 357,
+          "address": "Piazza dell'Oratorio, 78 Trevi, 00187 Rome Italy",
+          "category": "Other",
+          "distance_m": 143.1,
+          "name_score": 25.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d6003083-Reviews-Oratorio_del_Santissimo_Crocifisso-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "10926155",
+          "name": "Leather Craftsman",
+          "rank": 36,
+          "address": "Vicolo dei Maroniti, 27 Unico Punto Vendita, 00187 Rome Italy",
+          "category": "Shopping",
+          "distance_m": 172.1,
+          "name_score": 17.3,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d10926155-Reviews-Leather_Craftsman-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "1946642",
+          "name": "Chiesa di Santa Maria in Via",
+          "rank": 229,
+          "address": "Via del Mortaro 24, 00187 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 175.9,
+          "name_score": 30.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d1946642-Reviews-Chiesa_di_Santa_Maria_in_Via-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "8425020",
+          "name": "Palazzo Cipolla Fondazione Roma Museo",
+          "rank": 419,
+          "address": "Via del Corso 320 Palazzo Cipolla, 00186 Rome Italy",
+          "category": "Shopping",
+          "distance_m": 222.6,
+          "name_score": 38.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d8425020-Reviews-Palazzo_Cipolla_Fondazione_Roma_Museo-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "2422079",
+          "name": "Galleria Alberto Sordi",
+          "rank": 203,
+          "address": "Piazza Colonna, 00187 Rome Italy",
+          "category": "Shopping",
+          "distance_m": 223.2,
+          "name_score": 20.9,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d2422079-Reviews-Galleria_Alberto_Sordi-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "7708746",
+          "name": "San Marcello al Corso",
+          "rank": 145,
+          "address": "Piazza di San Marcello 5 Via Del Corso, 00187 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 255.4,
+          "name_score": 30.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d7708746-Reviews-San_Marcello_al_Corso-Rome_Lazio.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    },
+    {
+      "index": 234,
+      "dataset": "rome",
+      "scope": "city",
+      "agent_verdict": "partial",
+      "agent_reason": "A high vantage point viewing Piazza Venezia is related to, but not the same as, Piazza Venezia.",
+      "ctt_name_raw": "Viewing Piazza Venezia from a high vantage point",
+      "ctt_category": "Cultural Experience",
+      "assigned_maps_place": "Piazza Venezia, 00186 Roma RM, Italy",
+      "assigned_maps_address": "Piazza Venezia, 00186 Roma RM, Italy",
+      "assigned_maps_place_ids": [
+        "ChIJXcYD20xgLxMR457ucl3MKTE"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "692095e7dbf78870330e62b3",
+          "raw_ctt_subject": "Viewing Piazza Venezia from a high vantage point",
+          "assigned_maps_place": "Piazza Venezia, 00186 Roma RM, Italy",
+          "assigned_maps_address": "Piazza Venezia, 00186 Roma RM, Italy",
+          "assigned_maps_place_id": "ChIJXcYD20xgLxMR457ucl3MKTE",
+          "assigned_maps_source": "google",
+          "assigned_maps_lat": 41.8957663,
+          "assigned_maps_lng": 12.4825739
+        }
+      ],
+      "current_ta": {
+        "ta_id": "190997",
+        "name": "Piazza Venezia",
+        "category": "Other",
+        "method": "llm_direct",
+        "distance_m": 16.3,
+        "fuzzy": 46.7,
+        "rank_tier": "niche"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "190997",
+          "name": "Piazza Venezia",
+          "rank": 80,
+          "address": "00187 Rome Italy",
+          "category": "Other",
+          "distance_m": 16.3,
+          "name_score": 100.0,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d190997-Reviews-Piazza_Venezia-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "26689159",
+          "name": "Altare della Patria",
+          "rank": 228,
+          "address": "Piazza Venezia, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 0.1,
+          "name_score": 14.9,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d26689159-Reviews-Altare_della_Patria-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "2363474",
+          "name": "Roma dal Cielo   Terrazza delle Quadrighe",
+          "rank": 62,
+          "address": "Piazza Venezia, Rome Italy",
+          "category": "Other",
+          "distance_m": 59.6,
+          "name_score": 36.8,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d2363474-Reviews-Roma_dal_Cielo_Terrazza_delle_Quadrighe-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "190985",
+          "name": "Monumento a Vittorio Emanuele II",
+          "rank": 8,
+          "address": "Piazza Venezia, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 59.6,
+          "name_score": 32.5,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d190985-Reviews-Monumento_a_Vittorio_Emanuele_II-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "1487425",
+          "name": "Tomba del Milite Ignoto",
+          "rank": 147,
+          "address": "Piazza Venezia, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 59.6,
+          "name_score": 28.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d1487425-Reviews-Tomba_del_Milite_Ignoto-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "246128",
+          "name": "Museo Nazionale del Palazzo di Venezia",
+          "rank": 200,
+          "address": "Via Del Plebiscito, 118, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 80.4,
+          "name_score": 34.9,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d246128-Reviews-Museo_Nazionale_del_Palazzo_di_Venezia-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "3706119",
+          "name": "Chiesa di Santa Maria di Loreto",
+          "rank": 306,
+          "address": "Piazza della Madonna di Loreto 26, 00187 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 87.4,
+          "name_score": 30.8,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d3706119-Reviews-Chiesa_di_Santa_Maria_di_Loreto-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "8790105",
+          "name": "Palazzo Bonaparte",
+          "rank": 339,
+          "address": "Piazza Venezia 5, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 104.4,
+          "name_score": 23.5,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d8790105-Reviews-Palazzo_Bonaparte-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "12870005",
+          "name": "Palazzo Valentini",
+          "rank": 435,
+          "address": "Piazza Venezia, Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 106.3,
+          "name_score": 39.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d12870005-Reviews-Palazzo_Valentini-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "13148887",
+          "name": "Passetto di Borgo",
+          "rank": 407,
+          "address": "00193 Rome Italy",
+          "category": "Other",
+          "distance_m": 108.9,
+          "name_score": 19.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d13148887-Reviews-Passetto_di_Borgo-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "9800848",
+          "name": "Cab Roma",
+          "rank": 8,
+          "address": "00166 Rome Italy",
+          "category": "Other",
+          "distance_m": 120.8,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d9800848-Reviews-Cab_Roma-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "592384",
+          "name": "Basilica Ulpia",
+          "rank": 429,
+          "address": "Via dei Fori Imperiali, Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 121.6,
+          "name_score": 19.4,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d592384-Reviews-Basilica_Ulpia-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "10207874",
+          "name": "Fontana dell'Adriatico",
+          "rank": 455,
+          "address": "Piazza Venezia, 00186 Rome Italy",
+          "category": "Other",
+          "distance_m": 127.6,
+          "name_score": 22.9,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d10207874-Reviews-Fontana_dell_Adriatico-Rome_Lazio.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    },
+    {
+      "index": 267,
+      "dataset": "rome",
+      "scope": "city",
+      "agent_verdict": "wrong",
+      "agent_reason": "Galleria Doria Pamphilj and Villa Doria Pamphilj are different Rome attractions despite the similar names.",
+      "ctt_name_raw": "Visiting the Galleria Doria Pamphilj",
+      "ctt_category": "Cultural Experience",
+      "assigned_maps_place": "Galleria Doria Pamphilj",
+      "assigned_maps_address": "Via del Corso, 305, 00186 Roma RM, Italy",
+      "assigned_maps_place_ids": [
+        "ChIJF0obe01gLxMR0JJHtlD0kMY"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "6914b5dfbb64b2babf309ac0",
+          "raw_ctt_subject": "Visiting the Galleria Doria Pamphilj",
+          "assigned_maps_place": "Galleria Doria Pamphilj",
+          "assigned_maps_address": "Via del Corso, 305, 00186 Roma RM, Italy",
+          "assigned_maps_place_id": "ChIJF0obe01gLxMR0JJHtlD0kMY",
+          "assigned_maps_source": "google",
+          "assigned_maps_lat": 41.8979782,
+          "assigned_maps_lng": 12.481574199999999
+        }
+      ],
+      "current_ta": {
+        "ta_id": "243035",
+        "name": "Villa Doria Pamphilj",
+        "category": "Cultural Experience",
+        "method": "llm_direct",
+        "distance_m": 0.2,
+        "fuzzy": 65.4,
+        "rank_tier": "niche"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "243035",
+          "name": "Villa Doria Pamphilj",
+          "rank": 56,
+          "address": "Via del Corso 305, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 0.2,
+          "name_score": 83.7,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d243035-Reviews-Villa_Doria_Pamphilj-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "7708746",
+          "name": "San Marcello al Corso",
+          "rank": 145,
+          "address": "Piazza di San Marcello 5 Via Del Corso, 00187 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 84.8,
+          "name_score": 35.1,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d7708746-Reviews-San_Marcello_al_Corso-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "6644026",
+          "name": "Santi Apostoli",
+          "rank": 223,
+          "address": "Piazza Dei Santi Apostoli 51, 00187 Rome Italy",
+          "category": "Other",
+          "distance_m": 118.9,
+          "name_score": 28.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d6644026-Reviews-Santi_Apostoli-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "9800848",
+          "name": "Cab Roma",
+          "rank": 8,
+          "address": "00166 Rome Italy",
+          "category": "Other",
+          "distance_m": 140.1,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d9800848-Reviews-Cab_Roma-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "13148887",
+          "name": "Passetto di Borgo",
+          "rank": 407,
+          "address": "00193 Rome Italy",
+          "category": "Other",
+          "distance_m": 150.7,
+          "name_score": 30.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d13148887-Reviews-Passetto_di_Borgo-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "8790105",
+          "name": "Palazzo Bonaparte",
+          "rank": 339,
+          "address": "Piazza Venezia 5, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 155.4,
+          "name_score": 40.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d8790105-Reviews-Palazzo_Bonaparte-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "8425020",
+          "name": "Palazzo Cipolla Fondazione Roma Museo",
+          "rank": 419,
+          "address": "Via del Corso 320 Palazzo Cipolla, 00186 Rome Italy",
+          "category": "Shopping",
+          "distance_m": 170.3,
+          "name_score": 36.7,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d8425020-Reviews-Palazzo_Cipolla_Fondazione_Roma_Museo-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "6003083",
+          "name": "Oratorio del Santissimo Crocifisso",
+          "rank": 357,
+          "address": "Piazza dell'Oratorio, 78 Trevi, 00187 Rome Italy",
+          "category": "Other",
+          "distance_m": 185.0,
+          "name_score": 28.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d6003083-Reviews-Oratorio_del_Santissimo_Crocifisso-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "2523583",
+          "name": "Biblioteca Casanatense",
+          "rank": 514,
+          "address": "Via di Sant'Ignazio 52, 00186 Rome Italy",
+          "category": "Other",
+          "distance_m": 192.2,
+          "name_score": 27.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d2523583-Reviews-Biblioteca_Casanatense-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "246128",
+          "name": "Museo Nazionale del Palazzo di Venezia",
+          "rank": 200,
+          "address": "Via Del Plebiscito, 118, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 200.3,
+          "name_score": 29.5,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d246128-Reviews-Museo_Nazionale_del_Palazzo_di_Venezia-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "1487425",
+          "name": "Tomba del Milite Ignoto",
+          "rank": 147,
+          "address": "Piazza Venezia, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 203.4,
+          "name_score": 33.3,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d1487425-Reviews-Tomba_del_Milite_Ignoto-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "190985",
+          "name": "Monumento a Vittorio Emanuele II",
+          "rank": 8,
+          "address": "Piazza Venezia, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 203.4,
+          "name_score": 32.7,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d190985-Reviews-Monumento_a_Vittorio_Emanuele_II-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "2363474",
+          "name": "Roma dal Cielo   Terrazza delle Quadrighe",
+          "rank": 62,
+          "address": "Piazza Venezia, Rome Italy",
+          "category": "Other",
+          "distance_m": 203.4,
+          "name_score": 29.3,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d2363474-Reviews-Roma_dal_Cielo_Terrazza_delle_Quadrighe-Rome_Lazio.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    },
+    {
+      "index": 274,
+      "dataset": "rome",
+      "scope": "city",
+      "agent_verdict": "partial",
+      "agent_reason": "The CTT place includes both the Spanish Steps and Fontana della Barcaccia, while the TA match covers only the fountain.",
+      "ctt_name_raw": "Visiting the Spanish Steps and Fontana della Barcaccia",
+      "ctt_category": "Cultural Experience",
+      "assigned_maps_place": "Spanish Steps, Piazza di Spagna, 00187 Roma RM, Italy",
+      "assigned_maps_address": "Spanish Steps, Piazza di Spagna, 00187 Roma RM, Italy",
+      "assigned_maps_place_ids": [
+        "ChIJF7-JHlVgLxMRr2hebZ8dkOo"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "69209d68dbf78870330e634e",
+          "raw_ctt_subject": "Visiting the Spanish Steps and Fontana della Barcaccia",
+          "assigned_maps_place": "Spanish Steps, Piazza di Spagna, 00187 Roma RM, Italy",
+          "assigned_maps_address": "Spanish Steps, Piazza di Spagna, 00187 Roma RM, Italy",
+          "assigned_maps_place_id": "ChIJF7-JHlVgLxMRr2hebZ8dkOo",
+          "assigned_maps_source": "google",
+          "assigned_maps_lat": 41.9058025,
+          "assigned_maps_lng": 12.4822463
+        }
+      ],
+      "current_ta": {
+        "ta_id": "191114",
+        "name": "Fontana della Barcaccia",
+        "category": "Other",
+        "method": "llm_direct",
+        "distance_m": 0.2,
+        "fuzzy": 63.0,
+        "rank_tier": "niche"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "191114",
+          "name": "Fontana della Barcaccia",
+          "rank": 117,
+          "address": "Piazza di Spagna, 00187 Rome Italy",
+          "category": "Other",
+          "distance_m": 0.2,
+          "name_score": 100.0,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d191114-Reviews-Fontana_della_Barcaccia-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "5570716",
+          "name": "Nasoni - Fontanelle Pubbliche",
+          "rank": 102,
+          "address": "Piazza Di Spagna, 00187 Rome Italy",
+          "category": "Other",
+          "distance_m": 0.2,
+          "name_score": 39.5,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d5570716-Reviews-Nasoni_Fontanelle_Pubbliche-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "8476360",
+          "name": "Spanish Steps",
+          "rank": 82,
+          "address": "00187 Rome Italy",
+          "category": "Nature",
+          "distance_m": 14.2,
+          "name_score": 100.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d8476360-Reviews-Spanish_Steps-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "229395",
+          "name": "Keats-Shelley House",
+          "rank": 141,
+          "address": "Piazza di Spagna 26, 00187 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 16.3,
+          "name_score": 21.9,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d229395-Reviews-Keats_Shelley_House-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "197717",
+          "name": "Spanish Steps",
+          "rank": 15,
+          "address": "Piazza di Spagna, 00187 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 48.7,
+          "name_score": 100.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d197717-Reviews-Spanish_Steps-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "592321",
+          "name": "Trinita Dei Monti",
+          "rank": 125,
+          "address": "Piazza Trinita Dei Monti, 3, 00187 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 107.1,
+          "name_score": 29.9,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d592321-Reviews-Trinita_Dei_Monti-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "2149105",
+          "name": "Alta Care Beauty Spa",
+          "rank": 2,
+          "address": "Piazza Di Spagna 6, 00187 Rome Italy",
+          "category": "Other",
+          "distance_m": 111.8,
+          "name_score": 22.9,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d2149105-Reviews-Alta_Care_Beauty_Spa-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "2536458",
+          "name": "Colonna Dell'Immacolata - Piazza di Spagna",
+          "rank": 196,
+          "address": "Piazza Mignanelli, 00187 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 120.7,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d2536458-Reviews-Colonna_Dell_Immacolata_Piazza_di_Spagna-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "191367",
+          "name": "Via Dei Condotti",
+          "rank": 127,
+          "address": "00187 Rome Italy",
+          "category": "Other",
+          "distance_m": 160.6,
+          "name_score": 27.3,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d191367-Reviews-Via_Dei_Condotti-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "1739408",
+          "name": "Rome in Limo - Tours & Excursions",
+          "rank": 33,
+          "address": "00148 Rome Italy",
+          "category": "Other",
+          "distance_m": 194.2,
+          "name_score": 15.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d1739408-Reviews-Rome_in_Limo_Tours_Excursions-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "8484766",
+          "name": "Serra Roma",
+          "rank": 2,
+          "address": "Via Margutta 57, 00187 Rome Italy",
+          "category": "Shopping",
+          "distance_m": 249.6,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d8484766-Reviews-Serra_Roma-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "1952477",
+          "name": "Basilica di Sant'Andrea delle Fratte",
+          "rank": 131,
+          "address": "Via di Capo le Case, 00187 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 264.1,
+          "name_score": 44.4,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d1952477-Reviews-Basilica_di_Sant_Andrea_delle_Fratte-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "590483",
+          "name": "Villa Medici - Accademia di Francia a Roma",
+          "rank": 159,
+          "address": "Viale Della Trinita dei Monti, 1A, 00187 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 278.8,
+          "name_score": 42.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d590483-Reviews-Villa_Medici_Accademia_di_Francia_a_Roma-Rome_Lazio.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    },
+    {
+      "index": 279,
+      "dataset": "rome",
+      "scope": "city",
+      "agent_verdict": "partial",
+      "agent_reason": "The CTT place covers Vatican City plus multiple attractions, while the TA match covers only the Vatican Museums.",
+      "ctt_name_raw": "Visiting Vatican City, including the Vatican Museums and St. Peter's Basilica",
+      "ctt_category": "Cultural Experience",
+      "assigned_maps_place": "Vatican City",
+      "assigned_maps_address": "Vatican City",
+      "assigned_maps_place_ids": [
+        "ChIJPS3UVwqJJRMRsH46sppPCQA"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "6914b5dfbb64b2babf309ac5",
+          "raw_ctt_subject": "Visiting Vatican City, including the Vatican Museums and St. Peter's Basilica",
+          "assigned_maps_place": "Vatican City",
+          "assigned_maps_address": "Vatican City",
+          "assigned_maps_place_id": "ChIJPS3UVwqJJRMRsH46sppPCQA",
+          "assigned_maps_source": "google",
+          "assigned_maps_lat": 41.902916,
+          "assigned_maps_lng": 12.453389000000001
+        }
+      ],
+      "current_ta": {
+        "ta_id": "2345994",
+        "name": "Museos Vaticanos",
+        "category": "Cultural Experience",
+        "method": "llm_direct",
+        "distance_m": 398.0,
+        "fuzzy": 32.6,
+        "rank_tier": "social_exclusive"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "2345994",
+          "name": "Museos Vaticanos",
+          "rank": 298,
+          "address": "Viale Vaticano, 00101 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 398.0,
+          "name_score": 50.0,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d2345994-Reviews-Museos_Vaticanos-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "3546103",
+          "name": "Baan Sabai",
+          "rank": 10,
+          "address": "Via Degli Scipioni 228, 00192 Rome Italy",
+          "category": "Other",
+          "distance_m": 1071.6,
+          "name_score": 45.5,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d3546103-Reviews-Baan_Sabai-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "24040350",
+          "name": "Eatalian Cooks",
+          "rank": 37,
+          "address": "Piazza di Pasquino nr 1 Osteria Pasquino, 00186 Rome Italy",
+          "category": "Other",
+          "distance_m": 1639.4,
+          "name_score": 53.8,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d24040350-Reviews-Eatalian_Cooks-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "3219405",
+          "name": "Basilica S. Agostino",
+          "rank": 34,
+          "address": "Piazza di S. Agostino, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 1754.3,
+          "name_score": 66.7,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d3219405-Reviews-Basilica_S_Agostino-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "4104940",
+          "name": "Catacombe San Pancrazio",
+          "rank": 670,
+          "address": "Via Di San Pancrazio, 00152 Rome Italy",
+          "category": "Other",
+          "distance_m": 1774.7,
+          "name_score": 45.7,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d4104940-Reviews-Catacombe_San_Pancrazio-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "2358692",
+          "name": "Pasticceria Boccione",
+          "rank": 47,
+          "address": "Via del Portico d'Ottavia 1, 00186 Rome Italy",
+          "category": "Shopping",
+          "distance_m": 2224.1,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d2358692-Reviews-Pasticceria_Boccione-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "522870",
+          "name": "Pincian Hill",
+          "rank": 52,
+          "address": "Piazzale Napoleone I, 00188 Rome Italy",
+          "category": "Nature",
+          "distance_m": 2233.9,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d522870-Reviews-Pincian_Hill-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "7940618",
+          "name": "Antica Caciara Trasteverina",
+          "rank": 9,
+          "address": "Via di San Francesco a Ripa 140 a/B, 00153 Rome Italy",
+          "category": "Shopping",
+          "distance_m": 2301.8,
+          "name_score": 46.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d7940618-Reviews-Antica_Caciara_Trasteverina-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "7394078",
+          "name": "Vicus Caprarius – the City of Water",
+          "rank": 267,
+          "address": "Vicolo del Puttarello, 25, 00187 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 2556.6,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d7394078-Reviews-Vicus_Caprarius_the_City_of_Water-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "592384",
+          "name": "Basilica Ulpia",
+          "rank": 429,
+          "address": "Via dei Fori Imperiali, Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 2662.6,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d592384-Reviews-Basilica_Ulpia-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "8113770",
+          "name": "Basilica Julia",
+          "rank": 586,
+          "address": "Foro Romano, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 2867.7,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d8113770-Reviews-Basilica_Julia-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "190996",
+          "name": "Palatine Hill",
+          "rank": 7,
+          "address": "Via di S. Gregorio, 30, 00186 Rome Italy",
+          "category": "Cultural Experience",
+          "distance_m": 3194.7,
+          "name_score": 48.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d190996-Reviews-Palatine_Hill-Rome_Lazio.html?m=66827"
+        },
+        {
+          "ta_id": "7592702",
+          "name": "Colosseum and Vatican Tours by Italy Wonders",
+          "rank": 448,
+          "address": "Rome Italy",
+          "category": "Other",
+          "distance_m": 3319.2,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g187791-d7592702-Reviews-Colosseum_and_Vatican_Tours_by_Italy_Wonders-Rome_Lazio.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    },
+    {
+      "index": 371,
+      "dataset": "korea",
+      "scope": "country",
+      "agent_verdict": "wrong",
+      "agent_reason": "COEX Aquarium is a separate attraction/business inside the COEX complex, while the TripAdvisor match is COEX Center.",
+      "ctt_name_raw": "COEX Aquarium",
+      "ctt_category": "Entertainment",
+      "assigned_maps_place": "COEX Aquarium, 513 Yeongdong-daero, Gangnam-gu, Seoul",
+      "assigned_maps_address": "COEX Aquarium, 513 Yeongdong-daero, Gangnam-gu, Seoul",
+      "assigned_maps_place_ids": [
+        "12860036"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "69f629b6291ca3627b122004",
+          "raw_ctt_subject": "COEX Aquarium",
+          "assigned_maps_place": "COEX Aquarium, 513 Yeongdong-daero, Gangnam-gu, Seoul",
+          "assigned_maps_address": "COEX Aquarium, 513 Yeongdong-daero, Gangnam-gu, Seoul",
+          "assigned_maps_place_id": "12860036",
+          "assigned_maps_source": "kakao",
+          "assigned_maps_lat": 37.513409385014874,
+          "assigned_maps_lng": 127.05848344600409
+        }
+      ],
+      "current_ta": {
+        "ta_id": "1418675",
+        "name": "COEX Center",
+        "category": "Other",
+        "method": "proximity",
+        "distance_m": 54.6,
+        "fuzzy": 50.0,
+        "rank_tier": "social_exclusive"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "1418675",
+          "name": "COEX Center",
+          "rank": 222,
+          "address": "159 Samseong 1-dong, Gangnam-gu, Seoul South Korea",
+          "category": "Other",
+          "distance_m": 54.6,
+          "name_score": 50.0,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d1418675-Reviews-COEX_Center-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "592495",
+          "name": "Sea Life Coex Seoul Aquarium",
+          "rank": 43,
+          "address": "513 Yeongdong-daero Starfield Coex Mall, Seoul 06164 South Korea",
+          "category": "Other",
+          "distance_m": 56.1,
+          "name_score": 100.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d592495-Reviews-Sea_Life_Coex_Seoul_Aquarium-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "592486",
+          "name": "Bongeunsa Temple",
+          "rank": 26,
+          "address": "531 Bongeunsa-ro, Gangnam-gu, Seoul 06087 South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 219.6,
+          "name_score": 27.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d592486-Reviews-Bongeunsa_Temple-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "10758285",
+          "name": "Statue of Gangnam Style",
+          "rank": 80,
+          "address": "Youngdongdaero 513 COEX East Gate, Seoul 06087 South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 245.5,
+          "name_score": 32.9,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d10758285-Reviews-Statue_of_Gangnam_Style-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "554303",
+          "name": "Starfield COEX Mall",
+          "rank": 23,
+          "address": "513, Yeongdong-daero, Gangnam-gu, Seoul 06164 South Korea",
+          "category": "Shopping",
+          "distance_m": 290.5,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d554303-Reviews-Starfield_COEX_Mall-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "4798711",
+          "name": "Seoul Forest",
+          "rank": 44,
+          "address": "273, Ttukseom-ro, Seongdong-gu, Seoul 04770 South Korea",
+          "category": "Nature",
+          "distance_m": 3715.9,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d4798711-Reviews-Seoul_Forest-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "12309166",
+          "name": "Seoul Sky",
+          "rank": 74,
+          "address": "300, Olympic-ro, Songpa-gu Lotte World Tower 117-123F, Seoul 05551 South Korea",
+          "category": "Other",
+          "distance_m": 3886.8,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d12309166-Reviews-Seoul_Sky-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "8798065",
+          "name": "Lotte World Aquarium",
+          "rank": 167,
+          "address": "300, Olympic-ro, Songpa-gu Lotte World Mall B1F, Seoul 05551 South Korea",
+          "category": "Other",
+          "distance_m": 4041.1,
+          "name_score": 66.7,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d8798065-Reviews-Lotte_World_Aquarium-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "9755552",
+          "name": "Shinsegae Gangnam",
+          "rank": 138,
+          "address": "176, Sinbanpo-ro, Seocho-gu, Seoul 06546 South Korea",
+          "category": "Shopping",
+          "distance_m": 4879.2,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d9755552-Reviews-Shinsegae_Gangnam-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "2194168",
+          "name": "Seoul Metro",
+          "rank": 78,
+          "address": "Seoul South Korea",
+          "category": "Other",
+          "distance_m": 8223.2,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d2194168-Reviews-Seoul_Metro-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "11879752",
+          "name": "Myeongdong Underground Shopping Center",
+          "rank": 349,
+          "address": "B 72, Namdaemun-ro, Jung-gu, Seoul 04535 South Korea",
+          "category": "Shopping",
+          "distance_m": 8269.4,
+          "name_score": 45.5,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d11879752-Reviews-Myeongdong_Underground_Shopping_Center-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "553213",
+          "name": "Seoul Daehangno",
+          "rank": 384,
+          "address": "Hyehwa-dong, Jongno-gu, Seoul South Korea",
+          "category": "Other",
+          "distance_m": 8994.4,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d553213-Reviews-Seoul_Daehangno-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "1868571",
+          "name": "Seoul Land",
+          "rank": 297,
+          "address": "181 Gwangmyeong-ro, Gwacheon, Gyeonggi-do South Korea",
+          "category": "Other",
+          "distance_m": 9466.7,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g2024866-d1868571-Reviews-Seoul_Land-Gwacheon_Gyeonggi_do.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    },
+    {
+      "index": 385,
+      "dataset": "korea",
+      "scope": "country",
+      "agent_verdict": "partial",
+      "agent_reason": "The CTT name is a broad activity covering historical sites in Gyeongju, while the TripAdvisor match is one specific site.",
+      "ctt_name_raw": "Exploring historical sites in Gyeongju",
+      "ctt_category": "Cultural Experience",
+      "assigned_maps_place": "Gyeongju, Gyeongsangbuk-do, South Korea",
+      "assigned_maps_address": "Gyeongju, Gyeongsangbuk-do, South Korea",
+      "assigned_maps_place_ids": [
+        "ChIJjTIBvkJPZjURXK5fmNEE9HA"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "69fb1e63e067d7774325f426",
+          "raw_ctt_subject": "Exploring historical sites in Gyeongju",
+          "assigned_maps_place": "Gyeongju, Gyeongsangbuk-do, South Korea",
+          "assigned_maps_address": "Gyeongju, Gyeongsangbuk-do, South Korea",
+          "assigned_maps_place_id": "ChIJjTIBvkJPZjURXK5fmNEE9HA",
+          "assigned_maps_source": "kakao",
+          "assigned_maps_lat": 35.8385783793198,
+          "assigned_maps_lng": 129.211775624431
+        }
+      ],
+      "current_ta": {
+        "ta_id": "1594594",
+        "name": "Daereungwon Tomb Complex",
+        "category": "Cultural Experience",
+        "method": "proximity",
+        "distance_m": 73.8,
+        "fuzzy": 33.9,
+        "rank_tier": "niche"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "1594594",
+          "name": "Daereungwon Tomb Complex",
+          "rank": 125,
+          "address": "9 Gaerim-ro, Gyeongju, Gyeongsangbuk-do 38165 South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 73.8,
+          "name_score": 16.4,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297888-d1594594-Reviews-Daereungwon_Tomb_Complex-Gyeongju_Gyeongsangbuk_do.html?m=66827"
+        },
+        {
+          "ta_id": "2092991",
+          "name": "Cheonmachong Tomb",
+          "rank": 111,
+          "address": "89-2, Hwangnam-dong, Gyeongju, Gyeongsangbuk-do South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 117.4,
+          "name_score": 25.9,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297888-d2092991-Reviews-Cheonmachong_Tomb-Gyeongju_Gyeongsangbuk_do.html?m=66827"
+        },
+        {
+          "ta_id": "15674872",
+          "name": "Hwanglidangil",
+          "rank": 378,
+          "address": "Hwangnamyuryojuchajang 1080 Poseok-ro, Gyeongju, Gyeongsangbuk-do 38166 South Korea",
+          "category": "Other",
+          "distance_m": 224.6,
+          "name_score": 23.5,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297888-d15674872-Reviews-Hwanglidangil-Gyeongju_Gyeongsangbuk_do.html?m=66827"
+        },
+        {
+          "ta_id": "3805607",
+          "name": "Gyeongju Historic Area",
+          "rank": 221,
+          "address": "162-27, Noseo-dong, Gyeongju, Gyeongsangbuk-do 780-932 South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 584.0,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297888-d3805607-Reviews-Gyeongju_Historic_Area-Gyeongju_Gyeongsangbuk_do.html?m=66827"
+        },
+        {
+          "ta_id": "10376321",
+          "name": "Hwangnyeongsan Mountain",
+          "rank": 225,
+          "address": "Jeonpo 1-dong, Busanjin-gu, Busan South Korea",
+          "category": "Nature",
+          "distance_m": 76594.1,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d10376321-Reviews-Hwangnyeongsan_Mountain-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "3808249",
+          "name": "Yeojwacheon Stream",
+          "rank": 385,
+          "address": "Yeojwa-dong, Changwon, Gyeongsangnam-do 645-250 South Korea",
+          "category": "Other",
+          "distance_m": 90439.5,
+          "name_score": 47.3,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g612376-d3808249-Reviews-Yeojwacheon_Stream-Changwon_Gyeongsangnam_do.html?m=66827"
+        },
+        {
+          "ta_id": "10793485",
+          "name": "Skyline Luge Tongyeong",
+          "rank": 368,
+          "address": "178, Balgae-ro, Tongyeong, Gyeongsangnam-do 53078 South Korea",
+          "category": "Other",
+          "distance_m": 133513.2,
+          "name_score": 46.7,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g844468-d10793485-Reviews-Skyline_Luge_Tongyeong-Tongyeong_Gyeongsangnam_do.html?m=66827"
+        },
+        {
+          "ta_id": "3805544",
+          "name": "Gyeonggijeon Shrine",
+          "rank": 274,
+          "address": "26, Gyo-dong 1-ga, Wansan-gu, Jeonju, Jeollabuk-do 560-070 South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 185891.9,
+          "name_score": 53.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g1143545-d3805544-Reviews-Gyeonggijeon_Shrine-Jeonju_Jeollabuk_do.html?m=66827"
+        },
+        {
+          "ta_id": "3805441",
+          "name": "Hyeonchungsa Shrine",
+          "rank": 438,
+          "address": "126, Hyeonchungsa-gil, Yeomchi-eup, Asan, Chungcheongnam-do 31451 South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 222956.3,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g1595961-d3805441-Reviews-Hyeonchungsa_Shrine-Asan_Chungcheongnam_do.html?m=66827"
+        },
+        {
+          "ta_id": "3805390",
+          "name": "Jeongja-dong Cafe Street",
+          "rank": 556,
+          "address": "Jeongja-dong, Bundang-gu, Seongnam, Gyeonggi-do South Korea",
+          "category": "Other",
+          "distance_m": 253580.5,
+          "name_score": 49.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g2024873-d3805390-Reviews-Jeongja_dong_Cafe_Street-Seongnam_Gyeonggi_do.html?m=66827"
+        },
+        {
+          "ta_id": "10821842",
+          "name": "Hwaseong Dinosaur Fossil Site",
+          "rank": 489,
+          "address": "Gojeong-ri, Songsan-myeon 659 Gongnyong-ro, Hwaseong, Gyeonggi-do South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 271160.3,
+          "name_score": 45.5,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g2024885-d10821842-Reviews-Hwaseong_Dinosaur_Fossil_Site-Hwaseong_Gyeonggi_do.html?m=66827"
+        },
+        {
+          "ta_id": "6656809",
+          "name": "Korea University",
+          "rank": 412,
+          "address": "145, Anam-ro, Seongbuk-gu, Seoul 02841 South Korea",
+          "category": "Other",
+          "distance_m": 275092.7,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d6656809-Reviews-Korea_University-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "1958930",
+          "name": "Korea House",
+          "rank": 207,
+          "address": "80-2 Pildong 2-ga, Jung-gu, Seoul South Korea",
+          "category": "Other",
+          "distance_m": 275166.1,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d1958930-Reviews-Korea_House-Seoul.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    },
+    {
+      "index": 403,
+      "dataset": "korea",
+      "scope": "country",
+      "agent_verdict": "wrong",
+      "agent_reason": "Hide and Seek Escape Room is a specific business, while Insadong is the surrounding district.",
+      "ctt_name_raw": "Hide and Seek Escape Room",
+      "ctt_category": "Entertainment",
+      "assigned_maps_place": "Hide and Seek, Ssamziegil B2, Insadong, Seoul",
+      "assigned_maps_address": "Hide and Seek, Ssamziegil B2, Insadong, Seoul",
+      "assigned_maps_place_ids": [
+        "1944665207"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "69f629b6291ca3627b12214c",
+          "raw_ctt_subject": "Hide and Seek Escape Room",
+          "assigned_maps_place": "Hide and Seek, Ssamziegil B2, Insadong, Seoul",
+          "assigned_maps_address": "Hide and Seek, Ssamziegil B2, Insadong, Seoul",
+          "assigned_maps_place_id": "1944665207",
+          "assigned_maps_source": "kakao",
+          "assigned_maps_lat": 37.574342155638014,
+          "assigned_maps_lng": 126.98477999829184
+        }
+      ],
+      "current_ta": {
+        "ta_id": "592506",
+        "name": "Insadong",
+        "category": "Other",
+        "method": "proximity",
+        "distance_m": 19.7,
+        "fuzzy": 30.3,
+        "rank_tier": "mainstream"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "592506",
+          "name": "Insadong",
+          "rank": 5,
+          "address": "Insa-dong, Jongno-gu, Seoul South Korea",
+          "category": "Other",
+          "distance_m": 19.7,
+          "name_score": 100.0,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d592506-Reviews-Insadong-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "1766551",
+          "name": "Ssamzigil",
+          "rank": 85,
+          "address": "44, Insadong-gil, Jongno-gu, Seoul 03146 South Korea",
+          "category": "Shopping",
+          "distance_m": 41.0,
+          "name_score": 35.3,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d1766551-Reviews-Ssamzigil-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "592521",
+          "name": "Museum Kimchikan",
+          "rank": 251,
+          "address": "35-4, Insadong-gil 4~6F, Insadong Maru Building, Seoul 03149 South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 91.2,
+          "name_score": 19.5,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d592521-Reviews-Museum_Kimchikan-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "1235392",
+          "name": "Jogyesa Temple",
+          "rank": 32,
+          "address": "45 Gyeonji-dong, Jongno-gu, Seoul 110-170 South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 232.6,
+          "name_score": 25.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d1235392-Reviews-Jogyesa_Temple-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "4492012",
+          "name": "Seoul City Tour",
+          "rank": 299,
+          "address": "Seoul South Korea",
+          "category": "Other",
+          "distance_m": 252.9,
+          "name_score": 33.3,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d4492012-Reviews-Seoul_City_Tour-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "6378743",
+          "name": "Alive Museum Insadong",
+          "rank": 234,
+          "address": "12, Insadong-gil, Jongno-gu Daeil Bldg. B1F & B2F, Seoul 03163 South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 366.9,
+          "name_score": 47.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d6378743-Reviews-Alive_Museum_Insadong-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "553213",
+          "name": "Seoul Daehangno",
+          "rank": 384,
+          "address": "Hyehwa-dong, Jongno-gu, Seoul South Korea",
+          "category": "Other",
+          "distance_m": 1719.3,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d553213-Reviews-Seoul_Daehangno-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "2194168",
+          "name": "Seoul Metro",
+          "rank": 78,
+          "address": "Seoul South Korea",
+          "category": "Other",
+          "distance_m": 1973.1,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d2194168-Reviews-Seoul_Metro-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "4798711",
+          "name": "Seoul Forest",
+          "rank": 44,
+          "address": "273, Ttukseom-ro, Seongdong-gu, Seoul 04770 South Korea",
+          "category": "Nature",
+          "distance_m": 6035.1,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d4798711-Reviews-Seoul_Forest-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "12309166",
+          "name": "Seoul Sky",
+          "rank": 74,
+          "address": "300, Olympic-ro, Songpa-gu Lotte World Tower 117-123F, Seoul 05551 South Korea",
+          "category": "Other",
+          "distance_m": 12445.1,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d12309166-Reviews-Seoul_Sky-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "1868571",
+          "name": "Seoul Land",
+          "rank": 297,
+          "address": "181 Gwangmyeong-ro, Gwacheon, Gyeonggi-do South Korea",
+          "category": "Other",
+          "distance_m": 15760.3,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g2024866-d1868571-Reviews-Seoul_Land-Gwacheon_Gyeonggi_do.html?m=66827"
+        },
+        {
+          "ta_id": "2337348",
+          "name": "Eco Land Theme Park",
+          "rank": 153,
+          "address": "1221-1 Daeheul-ri, Jocheon-eup, Jeju, Jeju Island South Korea",
+          "category": "Other",
+          "distance_m": 459578.3,
+          "name_score": 45.5,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297885-d2337348-Reviews-Eco_Land_Theme_Park-Jeju_Jeju_Island.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    },
+    {
+      "index": 421,
+      "dataset": "korea",
+      "scope": "country",
+      "agent_verdict": "wrong",
+      "agent_reason": "Lotte Cinema World Tower and Lotte World Aquarium are different attractions/businesses in the same Lotte complex.",
+      "ctt_name_raw": "Lotte Cinema World Tower",
+      "ctt_category": "Entertainment",
+      "assigned_maps_place": "Lotte Cinema World Tower, 300 Olympic-ro, Songpa-gu, Seoul",
+      "assigned_maps_address": "Lotte Cinema World Tower, 300 Olympic-ro, Songpa-gu, Seoul",
+      "assigned_maps_place_ids": [
+        "25975699"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "69f629b5291ca3627b121dcf",
+          "raw_ctt_subject": "Lotte Cinema World Tower",
+          "assigned_maps_place": "Lotte Cinema World Tower, 300 Olympic-ro, Songpa-gu, Seoul",
+          "assigned_maps_address": "Lotte Cinema World Tower, 300 Olympic-ro, Songpa-gu, Seoul",
+          "assigned_maps_place_id": "25975699",
+          "assigned_maps_source": "kakao",
+          "assigned_maps_lat": 37.51391518913642,
+          "assigned_maps_lng": 127.10489198216071
+        }
+      ],
+      "current_ta": {
+        "ta_id": "8798065",
+        "name": "Lotte World Aquarium",
+        "category": "Other",
+        "method": "proximity",
+        "distance_m": 84.6,
+        "fuzzy": 63.6,
+        "rank_tier": "niche"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "8798065",
+          "name": "Lotte World Aquarium",
+          "rank": 167,
+          "address": "300, Olympic-ro, Songpa-gu Lotte World Mall B1F, Seoul 05551 South Korea",
+          "category": "Other",
+          "distance_m": 84.6,
+          "name_score": 66.7,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d8798065-Reviews-Lotte_World_Aquarium-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "12309166",
+          "name": "Seoul Sky",
+          "rank": 74,
+          "address": "300, Olympic-ro, Songpa-gu Lotte World Tower 117-123F, Seoul 05551 South Korea",
+          "category": "Other",
+          "distance_m": 251.9,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d12309166-Reviews-Seoul_Sky-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "8842556",
+          "name": "Lotte World Tower & Mall",
+          "rank": 18,
+          "address": "300, Olympic-ro, Songpa-gu 117-123F, Lotte World Tower, Seoul 05551 South Korea",
+          "category": "Shopping",
+          "distance_m": 254.7,
+          "name_score": 75.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d8842556-Reviews-Lotte_World_Tower_Mall-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "4438505",
+          "name": "Lotte World Folk Museum",
+          "rank": 285,
+          "address": "240, Olympic-ro, Seoul 05554 South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 675.1,
+          "name_score": 59.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d4438505-Reviews-Lotte_World_Folk_Museum-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "324891",
+          "name": "Lotte World",
+          "rank": 16,
+          "address": "240, Olympic-ro, Songpa-gu, Seoul 138-721 South Korea",
+          "category": "Other",
+          "distance_m": 675.5,
+          "name_score": 100.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d324891-Reviews-Lotte_World-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "592658",
+          "name": "Olympic Park",
+          "rank": 88,
+          "address": "424, Olympic-ro, Songpa-gu, Seoul 05540 South Korea",
+          "category": "Nature",
+          "distance_m": 1713.7,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d592658-Reviews-Olympic_Park-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "4798711",
+          "name": "Seoul Forest",
+          "rank": 44,
+          "address": "273, Ttukseom-ro, Seongdong-gu, Seoul 04770 South Korea",
+          "category": "Nature",
+          "distance_m": 6510.8,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d4798711-Reviews-Seoul_Forest-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "1169465",
+          "name": "N Seoul Tower",
+          "rank": 3,
+          "address": "105, Namsangongwon-gil, Yongsan-gu, Seoul 04340 South Korea",
+          "category": "Other",
+          "distance_m": 11092.6,
+          "name_score": 66.7,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d1169465-Reviews-N_Seoul_Tower-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "553213",
+          "name": "Seoul Daehangno",
+          "rank": 384,
+          "address": "Hyehwa-dong, Jongno-gu, Seoul South Korea",
+          "category": "Other",
+          "distance_m": 11715.6,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d553213-Reviews-Seoul_Daehangno-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "1868571",
+          "name": "Seoul Land",
+          "rank": 297,
+          "address": "181 Gwangmyeong-ro, Gwacheon, Gyeonggi-do South Korea",
+          "category": "Other",
+          "distance_m": 11722.2,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g2024866-d1868571-Reviews-Seoul_Land-Gwacheon_Gyeonggi_do.html?m=66827"
+        },
+        {
+          "ta_id": "2194168",
+          "name": "Seoul Metro",
+          "rank": 78,
+          "address": "Seoul South Korea",
+          "category": "Other",
+          "distance_m": 11765.0,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d2194168-Reviews-Seoul_Metro-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "8822309",
+          "name": "Lotte Young Plaza Myeongdong",
+          "rank": 278,
+          "address": "67, Namdaemun-ro, Jung-gu, Seoul 04532 South Korea",
+          "category": "Shopping",
+          "distance_m": 12163.4,
+          "name_score": 46.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d8822309-Reviews-Lotte_Young_Plaza_Myeongdong-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "3901164",
+          "name": "Lotte Outlets Seoul Station",
+          "rank": 192,
+          "address": "405, Hangang-daero, Jung-gu, Seoul 04509 South Korea",
+          "category": "Shopping",
+          "distance_m": 12584.9,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d3901164-Reviews-Lotte_Outlets_Seoul_Station-Seoul.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    },
+    {
+      "index": 423,
+      "dataset": "korea",
+      "scope": "country",
+      "agent_verdict": "partial",
+      "agent_reason": "Lotte World Magic Island is associated with or located within Seokchon Lake, but the names refer to distinct attractions.",
+      "ctt_name_raw": "Lotte World Magic Island",
+      "ctt_category": "Entertainment",
+      "assigned_maps_place": "Lotte World, 240 Olympic-ro, Songpa-gu, Seoul, South Korea",
+      "assigned_maps_address": "Lotte World, 240 Olympic-ro, Songpa-gu, Seoul, South Korea",
+      "assigned_maps_place_ids": [
+        "17384522"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "69f629b6291ca3627b1220d5",
+          "raw_ctt_subject": "Lotte World Magic Island",
+          "assigned_maps_place": "Lotte World, 240 Olympic-ro, Songpa-gu, Seoul, South Korea",
+          "assigned_maps_address": "Lotte World, 240 Olympic-ro, Songpa-gu, Seoul, South Korea",
+          "assigned_maps_place_id": "17384522",
+          "assigned_maps_source": "kakao",
+          "assigned_maps_lat": 37.5087142658269,
+          "assigned_maps_lng": 127.100077838695
+        }
+      ],
+      "current_ta": {
+        "ta_id": "10183192",
+        "name": "Seokchon Lake",
+        "category": "Other",
+        "method": "proximity",
+        "distance_m": 41.8,
+        "fuzzy": 32.4,
+        "rank_tier": "niche"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "10183192",
+          "name": "Seokchon Lake",
+          "rank": 199,
+          "address": "148, Jamsil-ro, Songpa-gu, Seoul 05608 South Korea",
+          "category": "Other",
+          "distance_m": 41.8,
+          "name_score": 21.6,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d10183192-Reviews-Seokchon_Lake-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "324891",
+          "name": "Lotte World",
+          "rank": 16,
+          "address": "240, Olympic-ro, Songpa-gu, Seoul 138-721 South Korea",
+          "category": "Other",
+          "distance_m": 316.4,
+          "name_score": 100.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d324891-Reviews-Lotte_World-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "4438505",
+          "name": "Lotte World Folk Museum",
+          "rank": 285,
+          "address": "240, Olympic-ro, Seoul 05554 South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 334.6,
+          "name_score": 59.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d4438505-Reviews-Lotte_World_Folk_Museum-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "8842556",
+          "name": "Lotte World Tower & Mall",
+          "rank": 18,
+          "address": "300, Olympic-ro, Songpa-gu 117-123F, Lotte World Tower, Seoul 05551 South Korea",
+          "category": "Shopping",
+          "distance_m": 483.6,
+          "name_score": 65.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d8842556-Reviews-Lotte_World_Tower_Mall-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "12309166",
+          "name": "Seoul Sky",
+          "rank": 74,
+          "address": "300, Olympic-ro, Songpa-gu Lotte World Tower 117-123F, Seoul 05551 South Korea",
+          "category": "Other",
+          "distance_m": 486.6,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d12309166-Reviews-Seoul_Sky-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "8798065",
+          "name": "Lotte World Aquarium",
+          "rank": 167,
+          "address": "300, Olympic-ro, Songpa-gu Lotte World Mall B1F, Seoul 05551 South Korea",
+          "category": "Other",
+          "distance_m": 633.0,
+          "name_score": 66.7,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d8798065-Reviews-Lotte_World_Aquarium-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "592658",
+          "name": "Olympic Park",
+          "rank": 88,
+          "address": "424, Olympic-ro, Songpa-gu, Seoul 05540 South Korea",
+          "category": "Nature",
+          "distance_m": 2354.4,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d592658-Reviews-Olympic_Park-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "4798711",
+          "name": "Seoul Forest",
+          "rank": 44,
+          "address": "273, Ttukseom-ro, Seongdong-gu, Seoul 04770 South Korea",
+          "category": "Nature",
+          "distance_m": 6483.6,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d4798711-Reviews-Seoul_Forest-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "6656809",
+          "name": "Korea University",
+          "rank": 412,
+          "address": "145, Anam-ro, Seongbuk-gu, Seoul 02841 South Korea",
+          "category": "Other",
+          "distance_m": 10859.3,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d6656809-Reviews-Korea_University-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "1958930",
+          "name": "Korea House",
+          "rank": 207,
+          "address": "80-2 Pildong 2-ga, Jung-gu, Seoul South Korea",
+          "category": "Other",
+          "distance_m": 10922.9,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d1958930-Reviews-Korea_House-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "1868571",
+          "name": "Seoul Land",
+          "rank": 297,
+          "address": "181 Gwangmyeong-ro, Gwacheon, Gyeonggi-do South Korea",
+          "category": "Other",
+          "distance_m": 11007.9,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g2024866-d1868571-Reviews-Seoul_Land-Gwacheon_Gyeonggi_do.html?m=66827"
+        },
+        {
+          "ta_id": "2194168",
+          "name": "Seoul Metro",
+          "rank": 78,
+          "address": "Seoul South Korea",
+          "category": "Other",
+          "distance_m": 11631.8,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d2194168-Reviews-Seoul_Metro-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "553213",
+          "name": "Seoul Daehangno",
+          "rank": 384,
+          "address": "Hyehwa-dong, Jongno-gu, Seoul South Korea",
+          "category": "Other",
+          "distance_m": 11778.4,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d553213-Reviews-Seoul_Daehangno-Seoul.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    },
+    {
+      "index": 427,
+      "dataset": "korea",
+      "scope": "country",
+      "agent_verdict": "partial",
+      "agent_reason": "The CTT name combines N Seoul Tower with Namsan Cable Car, but the TripAdvisor match covers only N Seoul Tower.",
+      "ctt_name_raw": "N Seoul Tower & Namsan Cable Car",
+      "ctt_category": "Nature",
+      "assigned_maps_place": "N Seoul Tower, 105 Namsangongwon-gil, Yongsan-gu, Seoul",
+      "assigned_maps_address": "N Seoul Tower, 105 Namsangongwon-gil, Yongsan-gu, Seoul",
+      "assigned_maps_place_ids": [
+        "1629378951"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "69f629b5291ca3627b121dee",
+          "raw_ctt_subject": "N Seoul Tower & Namsan Cable Car",
+          "assigned_maps_place": "N Seoul Tower, 105 Namsangongwon-gil, Yongsan-gu, Seoul",
+          "assigned_maps_address": "N Seoul Tower, 105 Namsangongwon-gil, Yongsan-gu, Seoul",
+          "assigned_maps_place_id": "1629378951",
+          "assigned_maps_source": "kakao",
+          "assigned_maps_lat": 37.5513049702718,
+          "assigned_maps_lng": 126.988230622132
+        }
+      ],
+      "current_ta": {
+        "ta_id": "1169465",
+        "name": "N Seoul Tower",
+        "category": "Other",
+        "method": "proximity",
+        "distance_m": 20.6,
+        "fuzzy": 60.5,
+        "rank_tier": "mainstream"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "1169465",
+          "name": "N Seoul Tower",
+          "rank": 3,
+          "address": "105, Namsangongwon-gil, Yongsan-gu, Seoul 04340 South Korea",
+          "category": "Other",
+          "distance_m": 20.6,
+          "name_score": 100.0,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d1169465-Reviews-N_Seoul_Tower-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "554582",
+          "name": "Namsan Park",
+          "rank": 24,
+          "address": "100-177 Hoehyeon-dong 1-ga, Jung-gu Yongsan-dong, Yongsan-gu, Seoul South Korea",
+          "category": "Nature",
+          "distance_m": 52.0,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d554582-Reviews-Namsan_Park-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "3600495",
+          "name": "Namsan Cable Car",
+          "rank": 114,
+          "address": "San 1-19, Hoehyeon-dong 1-ga, Jung-gu, Seoul South Korea",
+          "category": "Other",
+          "distance_m": 686.7,
+          "name_score": 100.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d3600495-Reviews-Namsan_Cable_Car-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "2194168",
+          "name": "Seoul Metro",
+          "rank": 78,
+          "address": "Seoul South Korea",
+          "category": "Other",
+          "distance_m": 762.2,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d2194168-Reviews-Seoul_Metro-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "10020530",
+          "name": "Seoul Lantern Festival",
+          "rank": 84,
+          "address": "Cheonggyecheon Stream, Seoul South Korea",
+          "category": "Other",
+          "distance_m": 2424.9,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d10020530-Reviews-Seoul_Lantern_Festival-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "553213",
+          "name": "Seoul Daehangno",
+          "rank": 384,
+          "address": "Hyehwa-dong, Jongno-gu, Seoul South Korea",
+          "category": "Other",
+          "distance_m": 3528.1,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d553213-Reviews-Seoul_Daehangno-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "1604009",
+          "name": "Garosu-gil",
+          "rank": 65,
+          "address": "Dosan-daero, Gangnam-gu, Seoul South Korea",
+          "category": "Other",
+          "distance_m": 4589.1,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d1604009-Reviews-Garosu_gil-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "4798711",
+          "name": "Seoul Forest",
+          "rank": 44,
+          "address": "273, Ttukseom-ro, Seongdong-gu, Seoul 04770 South Korea",
+          "category": "Nature",
+          "distance_m": 4770.9,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d4798711-Reviews-Seoul_Forest-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "592490",
+          "name": "Seoul Children's Grand Park",
+          "rank": 90,
+          "address": "216 Neungdong-ro, Gwangjin-gu, Seoul 04991 South Korea",
+          "category": "Nature",
+          "distance_m": 8332.7,
+          "name_score": 45.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d592490-Reviews-Seoul_Children_s_Grand_Park-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "8842556",
+          "name": "Lotte World Tower & Mall",
+          "rank": 18,
+          "address": "300, Olympic-ro, Songpa-gu 117-123F, Lotte World Tower, Seoul 05551 South Korea",
+          "category": "Shopping",
+          "distance_m": 10958.1,
+          "name_score": 46.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d8842556-Reviews-Lotte_World_Tower_Mall-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "12309166",
+          "name": "Seoul Sky",
+          "rank": 74,
+          "address": "300, Olympic-ro, Songpa-gu Lotte World Tower 117-123F, Seoul 05551 South Korea",
+          "category": "Other",
+          "distance_m": 10958.8,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d12309166-Reviews-Seoul_Sky-Seoul.html?m=66827"
+        },
+        {
+          "ta_id": "1868571",
+          "name": "Seoul Land",
+          "rank": 297,
+          "address": "181 Gwangmyeong-ro, Gwacheon, Gyeonggi-do South Korea",
+          "category": "Other",
+          "distance_m": 13186.8,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g2024866-d1868571-Reviews-Seoul_Land-Gwacheon_Gyeonggi_do.html?m=66827"
+        },
+        {
+          "ta_id": "15306289",
+          "name": "Seoul Botanical Garden",
+          "rank": 188,
+          "address": "161, Magokdong-ro, Gangseo-gu Near AREX Magoknaru Station, Seoul 07789 South Korea",
+          "category": "Nature",
+          "distance_m": 13650.1,
+          "name_score": 57.7,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g294197-d15306289-Reviews-Seoul_Botanical_Garden-Seoul.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    },
+    {
+      "index": 451,
+      "dataset": "korea",
+      "scope": "country",
+      "agent_verdict": "wrong",
+      "agent_reason": "Songdo Cloud Trails and Busan Air Cruise are distinct nearby Songdo attractions.",
+      "ctt_name_raw": "Songdo Cloud Trails",
+      "ctt_category": "Nature",
+      "assigned_maps_place": "Songdo Cloud Trails, Busan",
+      "assigned_maps_address": "Songdo Cloud Trails, Busan",
+      "assigned_maps_place_ids": [
+        "1038801092"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "69f629b6291ca3627b122029",
+          "raw_ctt_subject": "Songdo Cloud Trails",
+          "assigned_maps_place": "Songdo Cloud Trails, Busan",
+          "assigned_maps_address": "Songdo Cloud Trails, Busan",
+          "assigned_maps_place_id": "1038801092",
+          "assigned_maps_source": "kakao",
+          "assigned_maps_lat": 35.075180578314125,
+          "assigned_maps_lng": 129.0230512479942
+        }
+      ],
+      "current_ta": {
+        "ta_id": "12699861",
+        "name": "Busan Air Cruise",
+        "category": "Other",
+        "method": "proximity",
+        "distance_m": 17.7,
+        "fuzzy": 40.0,
+        "rank_tier": "social_exclusive"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "12699861",
+          "name": "Busan Air Cruise",
+          "rank": 276,
+          "address": "Songdo Beach, Busan South Korea",
+          "category": "Other",
+          "distance_m": 17.7,
+          "name_score": 40.0,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d12699861-Reviews-Busan_Air_Cruise-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "12318661",
+          "name": "Songdo Skywalk",
+          "rank": 118,
+          "address": "129-4, Amnam-dong, Seo-gu, Busan South Korea",
+          "category": "Nature",
+          "distance_m": 63.0,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d12318661-Reviews-Songdo_Skywalk-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "13808858",
+          "name": "Songdo Cable Car",
+          "rank": 47,
+          "address": "Songdokeibeulka 171 Songdohaebyeon-ro, Busan 49269 South Korea",
+          "category": "Other",
+          "distance_m": 424.2,
+          "name_score": 62.9,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d13808858-Reviews-Songdo_Cable_Car-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "3420565",
+          "name": "Songdo Beach",
+          "rank": 89,
+          "address": "50, Songdohaebyeon-ro, Seo-gu, Busan 49275 South Korea",
+          "category": "Nature",
+          "distance_m": 424.2,
+          "name_score": 51.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d3420565-Reviews-Songdo_Beach-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "2168903",
+          "name": "Busan Port",
+          "rank": 200,
+          "address": "Jung-gu, Busan South Korea",
+          "category": "Other",
+          "distance_m": 2421.4,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d2168903-Reviews-Busan_Port-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "12932545",
+          "name": "Busan Tower",
+          "rank": 149,
+          "address": "37-30, Yongdusan-gil, Jung-gu, Busan 48950 South Korea",
+          "category": "Other",
+          "distance_m": 3007.8,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d12932545-Reviews-Busan_Tower-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "8121656",
+          "name": "Busan Metro",
+          "rank": 300,
+          "address": "Busan South Korea",
+          "category": "Other",
+          "distance_m": 4678.8,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d8121656-Reviews-Busan_Metro-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "1758083",
+          "name": "Busan Museum",
+          "rank": 307,
+          "address": "948-1 Daeyeon-4dong Nam-gu, Busan 48529 South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 8808.7,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d1758083-Reviews-Busan_Museum-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "1993597",
+          "name": "Hill Spa Busan",
+          "rank": 215,
+          "address": "11, Dalmaji-gil 117beon-gil, Busan South Korea",
+          "category": "Other",
+          "distance_m": 16661.8,
+          "name_score": 46.2,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d1993597-Reviews-Hill_Spa_Busan-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "7065541",
+          "name": "Jangsan Mountain",
+          "rank": 373,
+          "address": "Busan South Korea",
+          "category": "Nature",
+          "distance_m": 17333.9,
+          "name_score": 45.7,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d7065541-Reviews-Jangsan_Mountain-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "5924172",
+          "name": "Oedo Botania",
+          "rank": 224,
+          "address": "17 Oedo-gil, Ilun-myeon, Geoje, Gyeongsangnam-do 53329 South Korea",
+          "category": "Nature",
+          "distance_m": 44219.9,
+          "name_score": 51.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g1510776-d5924172-Reviews-Oedo_Botania-Geoje_Gyeongsangnam_do.html?m=66827"
+        },
+        {
+          "ta_id": "1231030",
+          "name": "Tongdosa Temple",
+          "rank": 252,
+          "address": "108, Tongdosa-ro, Habuk-myeon, Yangsan, Gyeongsangnam-do 50501 South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 46042.4,
+          "name_score": 47.1,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g2150164-d1231030-Reviews-Tongdosa_Temple-Yangsan_Gyeongsangnam_do.html?m=66827"
+        },
+        {
+          "ta_id": "1315474",
+          "name": "Yangdong Folk Village",
+          "rank": 117,
+          "address": "Yangdong-ri, Gangdong-myeon, Gyeongju, Gyeongsangbuk-do 780-914 South Korea",
+          "category": "Other",
+          "distance_m": 104995.5,
+          "name_score": 45.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297888-d1315474-Reviews-Yangdong_Folk_Village-Gyeongju_Gyeongsangbuk_do.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    },
+    {
+      "index": 464,
+      "dataset": "korea",
+      "scope": "country",
+      "agent_verdict": "wrong",
+      "agent_reason": "Zooraji Dinosaur Park and Shinsegae Centum City Spaland are different attractions/businesses within the same Shinsegae complex.",
+      "ctt_name_raw": "Zooraji Dinosaur Park at Shinsegae Centum City",
+      "ctt_category": "Entertainment",
+      "assigned_maps_place": "Zooraji, 9F Shinsegae Centum City, Busan",
+      "assigned_maps_address": "Zooraji, 9F Shinsegae Centum City, Busan",
+      "assigned_maps_place_ids": [
+        "27464371"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "69f629b5291ca3627b121ed3",
+          "raw_ctt_subject": "Zooraji Dinosaur Park at Shinsegae Centum City",
+          "assigned_maps_place": "Zooraji, 9F Shinsegae Centum City, Busan",
+          "assigned_maps_address": "Zooraji, 9F Shinsegae Centum City, Busan",
+          "assigned_maps_place_id": "27464371",
+          "assigned_maps_source": "kakao",
+          "assigned_maps_lat": 35.16844764411587,
+          "assigned_maps_lng": 129.12957473129393
+        }
+      ],
+      "current_ta": {
+        "ta_id": "1625598",
+        "name": "Shinsegae Centum City Spaland",
+        "category": "Other",
+        "method": "proximity",
+        "distance_m": 57.0,
+        "fuzzy": 63.9,
+        "rank_tier": "social_exclusive"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "1625598",
+          "name": "Shinsegae Centum City Spaland",
+          "rank": 244,
+          "address": "35, Centum nam-daero, Haeundae-gu 1F, Shinsegae Mall Centum City, Busan 48058 South Korea",
+          "category": "Other",
+          "distance_m": 57.0,
+          "name_score": 75.0,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d1625598-Reviews-Shinsegae_Centum_City_Spaland-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "2344546",
+          "name": "Shinsegae Dept. Store Centum City",
+          "rank": 119,
+          "address": "1495 U-dong, Haeundae-gu, Busan South Korea",
+          "category": "Shopping",
+          "distance_m": 64.2,
+          "name_score": 60.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d2344546-Reviews-Shinsegae_Dept_Store_Centum_City-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "1758083",
+          "name": "Busan Museum",
+          "rank": 307,
+          "address": "948-1 Daeyeon-4dong Nam-gu, Busan 48529 South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 5426.9,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d1758083-Reviews-Busan_Museum-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "8121656",
+          "name": "Busan Metro",
+          "rank": 300,
+          "address": "Busan South Korea",
+          "category": "Other",
+          "distance_m": 10095.8,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d8121656-Reviews-Busan_Metro-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "12932545",
+          "name": "Busan Tower",
+          "rank": 149,
+          "address": "37-30, Yongdusan-gil, Jung-gu, Busan 48950 South Korea",
+          "category": "Other",
+          "distance_m": 11578.0,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d12932545-Reviews-Busan_Tower-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "1632406",
+          "name": "Yongdusan Park",
+          "rank": 143,
+          "address": "37-55, Yongdusan-gil, Busan 48950 South Korea",
+          "category": "Nature",
+          "distance_m": 11597.2,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d1632406-Reviews-Yongdusan_Park-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "2168903",
+          "name": "Busan Port",
+          "rank": 200,
+          "address": "Jung-gu, Busan South Korea",
+          "category": "Other",
+          "distance_m": 12180.3,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d2168903-Reviews-Busan_Port-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "4095642",
+          "name": "Amnam Park",
+          "rank": 277,
+          "address": "193, Amnam-dong, Seo-gu, Busan South Korea",
+          "category": "Nature",
+          "distance_m": 15431.1,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d4095642-Reviews-Amnam_Park-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "3694532",
+          "name": "Daewangam Park",
+          "rank": 129,
+          "address": "Ilsan-dong, Dong-gu, Ulsan South Korea",
+          "category": "Nature",
+          "distance_m": 45712.0,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297893-d3694532-Reviews-Daewangam_Park-Ulsan.html?m=66827"
+        },
+        {
+          "ta_id": "4095643",
+          "name": "Apsan Park",
+          "rank": 175,
+          "address": "Daedeoksa 574-116 Apsansunhwan-ro, Daegu 42502 South Korea",
+          "category": "Nature",
+          "distance_m": 88115.9,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297886-d4095643-Reviews-Apsan_Park-Daegu.html?m=66827"
+        },
+        {
+          "ta_id": "3164604",
+          "name": "Dolsan Park",
+          "rank": 428,
+          "address": "Udu-ri, Dolsan-eup, Yeosu, Jeollanam-do South Korea",
+          "category": "Nature",
+          "distance_m": 135813.2,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g1074108-d3164604-Reviews-Dolsan_Park-Yeosu_Jeollanam_do.html?m=66827"
+        },
+        {
+          "ta_id": "14007150",
+          "name": "Haesindang Park",
+          "rank": 544,
+          "address": "1852-6, Samcheok-ro, Wondeok-eup, Samcheok, Gangwon-do 25956 South Korea",
+          "category": "Nature",
+          "distance_m": 234130.8,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g1074139-d14007150-Reviews-Haesindang_Park-Samcheok_Gangwon_do.html?m=66827"
+        },
+        {
+          "ta_id": "4087304",
+          "name": "Beartree Park",
+          "rank": 552,
+          "address": "217, Sinsong-ro, Jeondong-myeon, Sejong 30009 South Korea",
+          "category": "Other",
+          "distance_m": 240465.7,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g2023536-d4087304-Reviews-Beartree_Park-Sejong.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    },
+    {
+      "index": 470,
+      "dataset": "korea",
+      "scope": "country",
+      "agent_verdict": "wrong",
+      "agent_reason": "Haeundae Hot Spring Foot Bath and SEA LIFE Busan Aquarium are separate nearby attractions.",
+      "ctt_name_raw": "해운대 온천 족욕탕 (Haeundae Hot Spring Foot Bath)",
+      "ctt_category": "Entertainment",
+      "assigned_maps_place": "Haeundae, Busan, South Korea",
+      "assigned_maps_address": "Haeundae, Busan, South Korea",
+      "assigned_maps_place_ids": [
+        "13228953"
+      ],
+      "assigned_maps_places": [
+        {
+          "ctt_id": "6a0c4af9098f18c17e2d4cf9",
+          "raw_ctt_subject": "해운대 온천 족욕탕 (Haeundae Hot Spring Foot Bath)",
+          "assigned_maps_place": "Haeundae, Busan, South Korea",
+          "assigned_maps_address": "Haeundae, Busan, South Korea",
+          "assigned_maps_place_id": "13228953",
+          "assigned_maps_source": "kakao",
+          "assigned_maps_lat": 35.159130230093,
+          "assigned_maps_lng": 129.160379866567
+        }
+      ],
+      "current_ta": {
+        "ta_id": "669986",
+        "name": "SEA LIFE Busan Aquarium",
+        "category": "Other",
+        "method": "proximity",
+        "distance_m": 59.5,
+        "fuzzy": 25.4,
+        "rank_tier": "niche"
+      },
+      "candidate_ta_entries": [
+        {
+          "ta_id": "669986",
+          "name": "SEA LIFE Busan Aquarium",
+          "rank": 106,
+          "address": "266, Haeundaehaebyeon-ro, Haeundae-gu, Busan 48100 South Korea",
+          "category": "Other",
+          "distance_m": 59.5,
+          "name_score": 44.9,
+          "current_match": true,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d669986-Reviews-SEA_LIFE_Busan_Aquarium-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "1458553",
+          "name": "Haeundae Beach",
+          "rank": 11,
+          "address": "Busan South Korea",
+          "category": "Nature",
+          "distance_m": 157.9,
+          "name_score": 60.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d1458553-Reviews-Haeundae_Beach-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "23689373",
+          "name": "BUSAN X the SKY",
+          "rank": 241,
+          "address": "30, Dalmaji-gil, Haeundae-gu LCT Landmark Tower, Busan 48099 South Korea",
+          "category": "Other",
+          "distance_m": 890.9,
+          "name_score": 48.8,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d23689373-Reviews-BUSAN_X_the_SKY-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "4354725",
+          "name": "Haeundae Dalmaji-gil Road",
+          "rank": 196,
+          "address": "Jwadongsunhwan-ro, Haeundae-gu, Busan South Korea",
+          "category": "Other",
+          "distance_m": 1918.9,
+          "name_score": 51.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d4354725-Reviews-Haeundae_Dalmaji_gil_Road-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "21352651",
+          "name": "Haeundae Blue Line Park",
+          "rank": 162,
+          "address": "116 Cheongsapo-ro, Haeundae-gu 1019-2 Jung-dong, Busan South Korea",
+          "category": "Nature",
+          "distance_m": 2718.4,
+          "name_score": 53.1,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d21352651-Reviews-Haeundae_Blue_Line_Park-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "7065541",
+          "name": "Jangsan Mountain",
+          "rank": 373,
+          "address": "Busan South Korea",
+          "category": "Nature",
+          "distance_m": 4255.1,
+          "name_score": 47.6,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d7065541-Reviews-Jangsan_Mountain-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "1758083",
+          "name": "Busan Museum",
+          "rank": 307,
+          "address": "948-1 Daeyeon-4dong Nam-gu, Busan 48529 South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 6919.9,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d1758083-Reviews-Busan_Museum-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "10376321",
+          "name": "Hwangnyeongsan Mountain",
+          "rank": 225,
+          "address": "Jeonpo 1-dong, Busanjin-gu, Busan South Korea",
+          "category": "Nature",
+          "distance_m": 7075.1,
+          "name_score": 49.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d10376321-Reviews-Hwangnyeongsan_Mountain-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "8121656",
+          "name": "Busan Metro",
+          "rank": 300,
+          "address": "Busan South Korea",
+          "category": "Other",
+          "distance_m": 12009.4,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d8121656-Reviews-Busan_Metro-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "12932545",
+          "name": "Busan Tower",
+          "rank": 149,
+          "address": "37-30, Yongdusan-gil, Jung-gu, Busan 48950 South Korea",
+          "category": "Other",
+          "distance_m": 13302.2,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d12932545-Reviews-Busan_Tower-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "2168903",
+          "name": "Busan Port",
+          "rank": 200,
+          "address": "Jung-gu, Busan South Korea",
+          "category": "Other",
+          "distance_m": 13862.2,
+          "name_score": 50.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297884-d2168903-Reviews-Busan_Port-Busan.html?m=66827"
+        },
+        {
+          "ta_id": "2476679",
+          "name": "Cheomseongdae Observatory",
+          "rank": 177,
+          "address": "140-25 Cheomseong-ro, Gyeongju, Gyeongsangbuk-do 38170 South Korea",
+          "category": "Cultural Experience",
+          "distance_m": 75288.5,
+          "name_score": 51.0,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g297888-d2476679-Reviews-Cheomseongdae_Observatory-Gyeongju_Gyeongsangbuk_do.html?m=66827"
+        },
+        {
+          "ta_id": "7954545",
+          "name": "Mireuksan Mountain",
+          "rank": 429,
+          "address": "Bongpyeong-dong, Tongyeong, Gyeongsangnam-do South Korea",
+          "category": "Nature",
+          "distance_m": 77980.7,
+          "name_score": 45.5,
+          "current_match": false,
+          "web_url": "https://www.tripadvisor.com/Attraction_Review-g844468-d7954545-Reviews-Mireuksan_Mountain-Tongyeong_Gyeongsangnam_do.html?m=66827"
+        }
+      ],
+      "review_fields": {
+        "better_match": null,
+        "recommended_ta_id": null,
+        "recommended_ta_name": null,
+        "recommended_verdict": null,
+        "reason": null
+      }
+    }
+  ]
+}

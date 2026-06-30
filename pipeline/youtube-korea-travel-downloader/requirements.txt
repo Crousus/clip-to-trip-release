@@ -1,0 +1,11 @@
+yt-dlp
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+google-auth
+google-cloud-storage
+requests
+beautifulsoup4
+lxml
+pandas
+ffmpeg-python

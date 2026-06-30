@@ -1,0 +1,415 @@
+{
+  "dataset_group": "zurich_switzerland",
+  "rows": [
+    {
+      "index": 287,
+      "dataset": "zurich",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "33420736",
+      "recommended_ta_name": "Railway main station Zurich & ShopVille",
+      "recommended_verdict": "partial",
+      "reason": "Better compound match for Bahnhofplatz/Hauptbahnhof than the nearby statue."
+    },
+    {
+      "index": 289,
+      "dataset": "zurich",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "196026",
+      "recommended_ta_name": "Bahnhofstrasse",
+      "recommended_verdict": "correct",
+      "reason": "Direct TA entry matches the assigned Bahnhofstrasse place."
+    },
+    {
+      "index": 290,
+      "dataset": "zurich",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "No TA entry for Binzallee cherry blossoms; candidates are unrelated nearby venues."
+    },
+    {
+      "index": 300,
+      "dataset": "zurich",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "196027",
+      "recommended_ta_name": "Fraumunster Church",
+      "recommended_verdict": "correct",
+      "reason": "External Switzerland TA reference has the church at Münsterhof 2."
+    },
+    {
+      "index": 310,
+      "dataset": "zurich",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "8684653",
+      "recommended_ta_name": "Limmatquai",
+      "recommended_verdict": "correct",
+      "reason": "Direct TA entry matches the assigned Limmatquai place."
+    },
+    {
+      "index": 317,
+      "dataset": "zurich",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "Assigned place is Münsterhof square; available TA entries are distinct nearby buildings or fountain."
+    },
+    {
+      "index": 318,
+      "dataset": "zurich",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "531580",
+      "recommended_ta_name": "Zoologisches Museum der Universitat Zurich",
+      "recommended_verdict": "correct",
+      "reason": "This is the stronger TA alias for the Natural History Museum at UZH."
+    },
+    {
+      "index": 319,
+      "dataset": "zurich",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "unsure",
+      "reason": "Maps name/address are blank; candidates are airport venues, not the extracted advertisement."
+    },
+    {
+      "index": 323,
+      "dataset": "zurich",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "14771369",
+      "recommended_ta_name": "Rechberggarten",
+      "recommended_verdict": "correct",
+      "reason": "Direct TA entry exists for the assigned Rechberggarten place."
+    },
+    {
+      "index": 324,
+      "dataset": "zurich",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "3502180",
+      "recommended_ta_name": "Seebad Utoquai",
+      "recommended_verdict": "correct",
+      "reason": "Bad Utoquai and Seebad Utoquai are the same public bath."
+    },
+    {
+      "index": 325,
+      "dataset": "zurich",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "196048",
+      "recommended_ta_name": "Widder Bar",
+      "recommended_verdict": "partial",
+      "reason": "Same Widder address/compound, but no exact Widder restaurant TA entry is present."
+    },
+    {
+      "index": 331,
+      "dataset": "zurich",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "No TA entry for Tessinerplatz; nearby FIFA Museum is a distinct attraction."
+    },
+    {
+      "index": 338,
+      "dataset": "zurich",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "33420736",
+      "recommended_ta_name": "Railway main station Zurich & ShopVille",
+      "recommended_verdict": "correct",
+      "reason": "Direct TA entry matches Zürich HB better than Tourist Information."
+    },
+    {
+      "index": 341,
+      "dataset": "zurich",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "No TA entry for the University of Zurich main building; museum candidates are separate places."
+    },
+    {
+      "index": 346,
+      "dataset": "zurich",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "3433663",
+      "recommended_ta_name": "Seebad Enge",
+      "recommended_verdict": "partial",
+      "reason": "One Zurich public bath; no TA entry represents Zurich Badis as a whole."
+    },
+    {
+      "index": 347,
+      "dataset": "zurich",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "196025",
+      "recommended_ta_name": "Old Town",
+      "recommended_verdict": "partial",
+      "reason": "Old Town is a stronger broad city-center area match than Urania Observatory."
+    },
+    {
+      "index": 348,
+      "dataset": "zurich",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "33420736",
+      "recommended_ta_name": "Railway main station Zurich & ShopVille",
+      "recommended_verdict": "partial",
+      "reason": "Better compound match for the Hauptbahnhof area than Alfred Escher Statue."
+    },
+    {
+      "index": 349,
+      "dataset": "zurich",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "No Zurich Opera House TA entry found; square/theater candidates are distinct places."
+    },
+    {
+      "index": 350,
+      "dataset": "zurich",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "10020555",
+      "recommended_ta_name": "Street Parade Zurich",
+      "recommended_verdict": "partial",
+      "reason": "Exact event-name match for raw CTT, but assigned Maps place is Lake Zurich/Quaibrücke event area rather than the TA event entity."
+    },
+    {
+      "index": 351,
+      "dataset": "zurich",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "No TA entry for general Zurich trams or Theaterstrasse; candidates are separate events or venues."
+    },
+    {
+      "index": 352,
+      "dataset": "zurich",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "8431390",
+      "recommended_ta_name": "Sechselautenplatz",
+      "recommended_verdict": "correct",
+      "reason": "Matches the assigned Sechseläutenplatz place better than Bernhard Theater."
+    },
+    {
+      "index": 353,
+      "dataset": "zurich",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "No TA entry for Züri Rollt; candidates are unrelated nearby venues."
+    },
+    {
+      "index": 695,
+      "dataset": "switzerland",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "No TA entry represents the Swiss Alps as a whole; candidates are narrower attractions."
+    },
+    {
+      "index": 699,
+      "dataset": "switzerland",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "No TA entry for Montreux city/lakeside market area; candidates are narrower landmarks."
+    },
+    {
+      "index": 700,
+      "dataset": "switzerland",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "196120",
+      "recommended_ta_name": "Clock Tower - Zytglogge",
+      "recommended_verdict": "correct",
+      "reason": "Current TA entry directly matches the assigned Zytglogge place."
+    },
+    {
+      "index": 705,
+      "dataset": "switzerland",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "10751586",
+      "recommended_ta_name": "Lauterbrunnen Village",
+      "recommended_verdict": "correct",
+      "reason": "Direct village entry matches assigned Lauterbrunnen better than Staubbach Waterfall."
+    },
+    {
+      "index": 709,
+      "dataset": "switzerland",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "775674",
+      "recommended_ta_name": "Gruyeres Castle",
+      "recommended_verdict": "partial",
+      "reason": "Stronger medieval Gruyères compound match than HR Giger Museum, but not the whole village."
+    },
+    {
+      "index": 710,
+      "dataset": "switzerland",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "6895906",
+      "recommended_ta_name": "Allmendhubel",
+      "recommended_verdict": "partial",
+      "reason": "Closest hiking-area compound near Mürren; Jungfrau is not a better trail match."
+    },
+    {
+      "index": 715,
+      "dataset": "switzerland",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "No Lion Monument TA entry in the local reference; Glacier Garden is adjacent but distinct."
+    },
+    {
+      "index": 716,
+      "dataset": "switzerland",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "No TA entry for Lucerne city; station, lake, and KKL are narrower separate places."
+    },
+    {
+      "index": 718,
+      "dataset": "switzerland",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "531608",
+      "recommended_ta_name": "Gornergrat",
+      "recommended_verdict": "correct",
+      "reason": "Current TA entry directly matches the assigned Gornergrat place."
+    },
+    {
+      "index": 719,
+      "dataset": "switzerland",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "267682",
+      "recommended_ta_name": "Titlis",
+      "recommended_verdict": "correct",
+      "reason": "Direct Mount Titlis TA entry is better than the Cliff Walk feature."
+    },
+    {
+      "index": 724,
+      "dataset": "switzerland",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "3382691",
+      "recommended_ta_name": "Giessbach Falls",
+      "recommended_verdict": "partial",
+      "reason": "Best available Giessbach compound match, but not the funicular itself."
+    },
+    {
+      "index": 729,
+      "dataset": "switzerland",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "609559",
+      "recommended_ta_name": "Bernina Express",
+      "recommended_verdict": "partial",
+      "reason": "Rail attraction at Chur station area, but no exact Chur station TA entry exists."
+    },
+    {
+      "index": 733,
+      "dataset": "switzerland",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "2042902",
+      "recommended_ta_name": "Piz Nair",
+      "recommended_verdict": "partial",
+      "reason": "Matches the Piz Nair part of the compound assignment; no single TA entry covers both parts."
+    },
+    {
+      "index": 737,
+      "dataset": "switzerland",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "8377092",
+      "recommended_ta_name": "Freibad Marzili",
+      "recommended_verdict": "partial",
+      "reason": "Strong river-swimming compound match on the Aare, but not the river entity itself."
+    },
+    {
+      "index": 746,
+      "dataset": "switzerland",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "",
+      "recommended_ta_name": "",
+      "recommended_verdict": "wrong",
+      "reason": "No Lion Monument TA entry in the local reference; Glacier Garden is adjacent but distinct."
+    },
+    {
+      "index": 747,
+      "dataset": "switzerland",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "546182",
+      "recommended_ta_name": "The Matterhorn",
+      "recommended_verdict": "partial",
+      "reason": "Better match for the Zermatt-to-see-Matterhorn intent than a Zermatt street."
+    },
+    {
+      "index": 749,
+      "dataset": "switzerland",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "775674",
+      "recommended_ta_name": "Gruyeres Castle",
+      "recommended_verdict": "partial",
+      "reason": "Stronger medieval Gruyères compound match than HR Giger Museum, but not the whole town."
+    },
+    {
+      "index": 750,
+      "dataset": "switzerland",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "3579507",
+      "recommended_ta_name": "Luftseilbahn Wengen-Mannlichen",
+      "recommended_verdict": "partial",
+      "reason": "Best available Wengen compound match; Lauterbrunnen Village is a different village."
+    },
+    {
+      "index": 752,
+      "dataset": "switzerland",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "8431390",
+      "recommended_ta_name": "Sechselautenplatz",
+      "recommended_verdict": "correct",
+      "reason": "Matches the assigned Sechseläutenplatz place better than Lake Zurich."
+    }
+  ]
+}

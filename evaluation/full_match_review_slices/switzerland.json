@@ -1,0 +1,1044 @@
+{
+  "dataset": "switzerland",
+  "matches": [
+    {
+      "index": 691,
+      "dataset": "switzerland",
+      "ctt_name": "An evening stroll along Bahnhofstrasse in Zurich",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Bahnhofstrasse",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 106.0,
+      "fuzzy": 50.0,
+      "risk_score": 4,
+      "risk_reasons": [
+        "low name similarity",
+        "near threshold with weak name evidence"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 692,
+      "dataset": "switzerland",
+      "ctt_name": "Bachalpsee Lake",
+      "ctt_category": "Nature",
+      "ta_name": "Bachalpsee Lake",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 0.1,
+      "fuzzy": 100.0,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 693,
+      "dataset": "switzerland",
+      "ctt_name": "Basel Minster and Rhine River",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Basel Minster",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 20.0,
+      "fuzzy": 61.9,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 694,
+      "dataset": "switzerland",
+      "ctt_name": "Bernina Express",
+      "ctt_category": "Entertainment",
+      "ta_name": "Bernina Express",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 50.2,
+      "fuzzy": 100.0,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 695,
+      "dataset": "switzerland",
+      "ctt_name": "Enjoying the scenic beauty of the Swiss Alps",
+      "ctt_category": "Nature",
+      "ta_name": "Nature Park Blausee",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 15.7,
+      "fuzzy": 26.9,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 696,
+      "dataset": "switzerland",
+      "ctt_name": "Experiencing the power of the Rhine Falls",
+      "ctt_category": "Nature",
+      "ta_name": "Rhine Falls",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 19.8,
+      "fuzzy": 53.7,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 697,
+      "dataset": "switzerland",
+      "ctt_name": "Experiencing the Thrill Walk at Schilthorn",
+      "ctt_category": "Nature",
+      "ta_name": "Thrill Walk",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 0.9,
+      "fuzzy": 47.8,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 698,
+      "dataset": "switzerland",
+      "ctt_name": "Exploring Grindelwald and Grindelwald-First",
+      "ctt_category": "Nature",
+      "ta_name": "First Cliff Walk by Tissot",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 22.3,
+      "fuzzy": 29.4,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 699,
+      "dataset": "switzerland",
+      "ctt_name": "Exploring Montreux's lakeside and market area in the evening",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Freddie Mercury Statue",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 66.5,
+      "fuzzy": 29.7,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 700,
+      "dataset": "switzerland",
+      "ctt_name": "Exploring the capital city of Bern",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Clock Tower - Zytglogge",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 1.1,
+      "fuzzy": 33.3,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 701,
+      "dataset": "switzerland",
+      "ctt_name": "Exploring the city of Zurich",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Grossmunster",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 0.1,
+      "fuzzy": 18.2,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 702,
+      "dataset": "switzerland",
+      "ctt_name": "Exploring the Glacier Garden (Gletschergarten)",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Glacier Garden Lucerne (Gletschergarten)",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 53.8,
+      "fuzzy": 76.9,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 703,
+      "dataset": "switzerland",
+      "ctt_name": "Exploring the Gletscherschlucht Grindelwald",
+      "ctt_category": "Nature",
+      "ta_name": "Glacier Canyon - Gletscherschlucht",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 19.3,
+      "fuzzy": 59.2,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 704,
+      "dataset": "switzerland",
+      "ctt_name": "Exploring the Lavaux Vineyard Terraces",
+      "ctt_category": "Nature",
+      "ta_name": "Lavaux Vineyard Terraces",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 0.3,
+      "fuzzy": 82.8,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 705,
+      "dataset": "switzerland",
+      "ctt_name": "Exploring the village of Lauterbrunnen and its waterfalls",
+      "ctt_category": "Nature",
+      "ta_name": "Staubbach Waterfall",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 5.2,
+      "fuzzy": 43.5,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 706,
+      "dataset": "switzerland",
+      "ctt_name": "First Cliff Walk by Tissot (Grindelwald)",
+      "ctt_category": "Nature",
+      "ta_name": "First Cliff Walk by Tissot",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 2.0,
+      "fuzzy": 81.2,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 707,
+      "dataset": "switzerland",
+      "ctt_name": "Fraumünster Church",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Fraumunster Church",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 5.8,
+      "fuzzy": 94.4,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 708,
+      "dataset": "switzerland",
+      "ctt_name": "Giessbach Falls in Autumn",
+      "ctt_category": "Nature",
+      "ta_name": "Giessbach Falls",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 53.8,
+      "fuzzy": 81.1,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 709,
+      "dataset": "switzerland",
+      "ctt_name": "Gruyères Village",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "HR Giger Museum",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 93.5,
+      "fuzzy": 32.3,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 710,
+      "dataset": "switzerland",
+      "ctt_name": "Hiking in the Jungfrau Region near Mürren",
+      "ctt_category": "Nature",
+      "ta_name": "Allmendhubel",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 0.3,
+      "fuzzy": 21.7,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 711,
+      "dataset": "switzerland",
+      "ctt_name": "Historic painted facades in the town square",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Stein am Rhein Town",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 59.9,
+      "fuzzy": 47.3,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 712,
+      "dataset": "switzerland",
+      "ctt_name": "Höhematte Park",
+      "ctt_category": "Nature",
+      "ta_name": "Hohematte Park",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 41.1,
+      "fuzzy": 92.9,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 713,
+      "dataset": "switzerland",
+      "ctt_name": "Jungfraujoch - Top of Europe",
+      "ctt_category": "Nature",
+      "ta_name": "Ice Palace - Jungfraujoch",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 29.6,
+      "fuzzy": 69.6,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 714,
+      "dataset": "switzerland",
+      "ctt_name": "Lake Zurich",
+      "ctt_category": "Nature",
+      "ta_name": "Lake Zurich",
+      "ta_category": "Other",
+      "method": "fuzzy",
+      "distance_m": 22322.6,
+      "fuzzy": 100.0,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 715,
+      "dataset": "switzerland",
+      "ctt_name": "Lion Monument (Löwendenkmal)",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Glacier Garden Lucerne (Gletschergarten)",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 70.8,
+      "fuzzy": 34.4,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 716,
+      "dataset": "switzerland",
+      "ctt_name": "Lucerne",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Lucerne Station",
+      "ta_category": "Shopping",
+      "method": "proximity",
+      "distance_m": 111.0,
+      "fuzzy": 63.6,
+      "risk_score": 5,
+      "risk_reasons": [
+        "category mismatch",
+        "near threshold with weak name evidence"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 717,
+      "dataset": "switzerland",
+      "ctt_name": "Matterhorn",
+      "ctt_category": "Nature",
+      "ta_name": "The Matterhorn",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 0.0,
+      "fuzzy": 100.0,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 718,
+      "dataset": "switzerland",
+      "ctt_name": "Matterhorn and Gornergrat",
+      "ctt_category": "Nature",
+      "ta_name": "Gornergrat",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 95.8,
+      "fuzzy": 57.1,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 719,
+      "dataset": "switzerland",
+      "ctt_name": "Mount Titlis and DDLJ Cutout",
+      "ctt_category": "Nature",
+      "ta_name": "Titlis Cliff Walk",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 3.7,
+      "fuzzy": 40.0,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 720,
+      "dataset": "switzerland",
+      "ctt_name": "Niederdörfli Old Town",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Niederdorf",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 0.2,
+      "fuzzy": 58.1,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 721,
+      "dataset": "switzerland",
+      "ctt_name": "Riding the 'Dragon Ride' aerial cableway on Mount Pilatus",
+      "ctt_category": "Nature",
+      "ta_name": "Pilatus Luzern",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 7.5,
+      "fuzzy": 36.9,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 722,
+      "dataset": "switzerland",
+      "ctt_name": "Riding the GoldenPass Belle Époque train",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "GoldenPass MOB",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 75.6,
+      "fuzzy": 48.0,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 723,
+      "dataset": "switzerland",
+      "ctt_name": "Riding the historic Brienz Rothorn Bahn steam train",
+      "ctt_category": "Nature",
+      "ta_name": "Brienz Rothorn Bahn",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 0.8,
+      "fuzzy": 57.6,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 724,
+      "dataset": "switzerland",
+      "ctt_name": "Riding the historic Giessbach Funicular",
+      "ctt_category": "Nature",
+      "ta_name": "Giessbach Falls",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 111.3,
+      "fuzzy": 48.0,
+      "risk_score": 4,
+      "risk_reasons": [
+        "low name similarity",
+        "near threshold with weak name evidence"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 725,
+      "dataset": "switzerland",
+      "ctt_name": "Riding the Polybahn funicular in Zurich",
+      "ctt_category": "Entertainment",
+      "ta_name": "UBS Polybahn",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 9.5,
+      "fuzzy": 45.5,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 726,
+      "dataset": "switzerland",
+      "ctt_name": "Scenic Alpine Lake",
+      "ctt_category": "Nature",
+      "ta_name": "Nature Park Blausee",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 59.8,
+      "fuzzy": 32.4,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 727,
+      "dataset": "switzerland",
+      "ctt_name": "Scenic cogwheel train ride to Rochers de Naye",
+      "ctt_category": "Nature",
+      "ta_name": "Rochers-de-Naye",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 0.7,
+      "fuzzy": 36.4,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 728,
+      "dataset": "switzerland",
+      "ctt_name": "Scenic drive near Splügen",
+      "ctt_category": "Nature",
+      "ta_name": "Splugen Pass",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 0.5,
+      "fuzzy": 48.6,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 729,
+      "dataset": "switzerland",
+      "ctt_name": "Scenic view of Chur train station",
+      "ctt_category": "Nature",
+      "ta_name": "Bernina Express",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 10.6,
+      "fuzzy": 31.1,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 730,
+      "dataset": "switzerland",
+      "ctt_name": "Seeing the Matterhorn's reflection in an alpine lake",
+      "ctt_category": "Nature",
+      "ta_name": "Riffelsee",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 59.8,
+      "fuzzy": 24.0,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 731,
+      "dataset": "switzerland",
+      "ctt_name": "Shopping for discounted brands at Landquart Fashion Outlet",
+      "ctt_category": "Shopping",
+      "ta_name": "Landquart Fashion Outlet",
+      "ta_category": "Shopping",
+      "method": "proximity",
+      "distance_m": 24.8,
+      "fuzzy": 60.8,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 732,
+      "dataset": "switzerland",
+      "ctt_name": "Sightseeing on Bahnhofstrasse in Zurich",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Bahnhofstrasse",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 21.4,
+      "fuzzy": 56.0,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 733,
+      "dataset": "switzerland",
+      "ctt_name": "St. Moritz and Piz Nair",
+      "ctt_category": "Nature",
+      "ta_name": "Piz Nair",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 0.6,
+      "fuzzy": 53.3,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 734,
+      "dataset": "switzerland",
+      "ctt_name": "Stanserhorn Cabrio",
+      "ctt_category": "Entertainment",
+      "ta_name": "CabriO Stanserhorn-Bahn",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 12.3,
+      "fuzzy": 90.0,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 735,
+      "dataset": "switzerland",
+      "ctt_name": "Stoosbahn Funicular",
+      "ctt_category": "Entertainment",
+      "ta_name": "Stoosbahnen AG",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 10.7,
+      "fuzzy": 66.7,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 736,
+      "dataset": "switzerland",
+      "ctt_name": "Sunnegga",
+      "ctt_category": "Nature",
+      "ta_name": "Sunnegga",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 0.4,
+      "fuzzy": 100.0,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 737,
+      "dataset": "switzerland",
+      "ctt_name": "Swimming down the Aare River in Bern",
+      "ctt_category": "Nature",
+      "ta_name": "Freibad Marzili",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 4.7,
+      "fuzzy": 36.4,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 738,
+      "dataset": "switzerland",
+      "ctt_name": "Viewing Geneva's Jet d'Eau from a tourist train",
+      "ctt_category": "Entertainment",
+      "ta_name": "Jet d'Eau",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 0.8,
+      "fuzzy": 31.4,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 739,
+      "dataset": "switzerland",
+      "ctt_name": "Visiting Jungfraujoch - Top of Europe",
+      "ctt_category": "Nature",
+      "ta_name": "Ice Palace - Jungfraujoch",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 115.9,
+      "fuzzy": 58.2,
+      "risk_score": 4,
+      "risk_reasons": [
+        "low name similarity",
+        "near threshold with weak name evidence"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 740,
+      "dataset": "switzerland",
+      "ctt_name": "Visiting the Church of St. Leodegar (Hofkirche St. Leodegar)",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Church of St. Leodegar",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 32.9,
+      "fuzzy": 53.7,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 741,
+      "dataset": "switzerland",
+      "ctt_name": "Visiting the Château de Chillon",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Chateau de Chillon",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 5.5,
+      "fuzzy": 46.2,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 742,
+      "dataset": "switzerland",
+      "ctt_name": "Visiting the Glatt shopping center in Wallisellen",
+      "ctt_category": "Shopping",
+      "ta_name": "Glatt",
+      "ta_category": "Shopping",
+      "method": "proximity",
+      "distance_m": 34.5,
+      "fuzzy": 21.3,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 743,
+      "dataset": "switzerland",
+      "ctt_name": "Visiting the Gornergrat viewing platform for views of the Matterhorn",
+      "ctt_category": "Nature",
+      "ta_name": "Gornergrat",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 1.2,
+      "fuzzy": 29.9,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 744,
+      "dataset": "switzerland",
+      "ctt_name": "Visiting the historic city of Chur",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Old Town Chur",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 59.3,
+      "fuzzy": 45.0,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 745,
+      "dataset": "switzerland",
+      "ctt_name": "Visiting the Jardin Botaniques in Geneva",
+      "ctt_category": "Nature",
+      "ta_name": "Jardin botanique de Geneve",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 54.9,
+      "fuzzy": 78.6,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 746,
+      "dataset": "switzerland",
+      "ctt_name": "Visiting the Lion Monument (Löwendenkmal)",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Glacier Garden Lucerne (Gletschergarten)",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 70.8,
+      "fuzzy": 30.1,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 747,
+      "dataset": "switzerland",
+      "ctt_name": "Visiting Zermatt to see the Matterhorn",
+      "ctt_category": "Nature",
+      "ta_name": "Hinterdorfstrasse",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 92.7,
+      "fuzzy": 35.3,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 748,
+      "dataset": "switzerland",
+      "ctt_name": "Walking through the Aare Gorge on a suspended walkway.",
+      "ctt_category": "Nature",
+      "ta_name": "Aareschlucht",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 10.5,
+      "fuzzy": 27.1,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 749,
+      "dataset": "switzerland",
+      "ctt_name": "Walking through the charming medieval town of Gruyères",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "HR Giger Museum",
+      "ta_category": "Cultural Experience",
+      "method": "proximity",
+      "distance_m": 63.6,
+      "fuzzy": 25.8,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 750,
+      "dataset": "switzerland",
+      "ctt_name": "Wengen village",
+      "ctt_category": "Nature",
+      "ta_name": "Luftseilbahn Wengen-Mannlichen",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 97.3,
+      "fuzzy": 46.5,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 751,
+      "dataset": "switzerland",
+      "ctt_name": "Wengen-Männlichen Cable Car Royal Ride",
+      "ctt_category": "Nature",
+      "ta_name": "Luftseilbahn Wengen-Mannlichen",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 9.9,
+      "fuzzy": 60.6,
+      "risk_score": 0,
+      "risk_reasons": [],
+      "sanitize_decision": "keep",
+      "source_row_count": 1
+    },
+    {
+      "index": 752,
+      "dataset": "switzerland",
+      "ctt_name": "Zurich Christmas Market (Wienachtsdorf)",
+      "ctt_category": "Cultural Experience",
+      "ta_name": "Lake Zurich",
+      "ta_category": "Other",
+      "method": "proximity",
+      "distance_m": 95.2,
+      "fuzzy": 41.7,
+      "risk_score": 4,
+      "risk_reasons": [
+        "very low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    },
+    {
+      "index": 753,
+      "dataset": "switzerland",
+      "ctt_name": "Zürichhorn Park and Chinese Garden",
+      "ctt_category": "Nature",
+      "ta_name": "Jardin Chino De Zurich",
+      "ta_category": "Nature",
+      "method": "proximity",
+      "distance_m": 25.4,
+      "fuzzy": 56.6,
+      "risk_score": 2,
+      "risk_reasons": [
+        "low name similarity"
+      ],
+      "sanitize_decision": "review",
+      "source_row_count": 1
+    }
+  ]
+}

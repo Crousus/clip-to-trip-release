@@ -1,0 +1,3477 @@
+{
+  "korea": {
+    "raw_n": 1350,
+    "relevant_n": 1205,
+    "verified_n": 1042,
+    "unique_places": 732,
+    "records": 1042,
+    "analyzed_n": 500,
+    "relevance_rate": {
+      "pct": 89.3,
+      "ci_lo": 87.5,
+      "ci_hi": 90.8
+    },
+    "verified_rate": {
+      "pct": 86.5,
+      "ci_lo": 84.4,
+      "ci_hi": 88.3
+    },
+    "unique_per_relevant": {
+      "pct": 60.7,
+      "ci_lo": 58.0,
+      "ci_hi": 63.5
+    },
+    "video_outcomes": {
+      "analyzed_n": 500,
+      "no_output": {
+        "pct": 0.2,
+        "n": 1
+      },
+      "irrelevant_or_outside": {
+        "pct": 29.0,
+        "n": 145
+      },
+      "relevant_no_verified": {
+        "pct": 12.6,
+        "n": 63
+      },
+      "strict_verified": {
+        "pct": 58.2,
+        "n": 291
+      }
+    },
+    "category_total_all": 732,
+    "category_total_8cat": 725,
+    "categories": {
+      "cultural_experience": {
+        "pct": 16.4,
+        "n": 120
+      },
+      "entertainment": {
+        "pct": 12.3,
+        "n": 90
+      },
+      "nature": {
+        "pct": 26.5,
+        "n": 194
+      },
+      "food": {
+        "pct": 25.0,
+        "n": 183
+      },
+      "shopping": {
+        "pct": 5.2,
+        "n": 38
+      },
+      "cafe": {
+        "pct": 9.0,
+        "n": 66
+      },
+      "nightlife": {
+        "pct": 1.6,
+        "n": 12
+      },
+      "accommodation": {
+        "pct": 3.0,
+        "n": 22
+      }
+    },
+    "categories_8cat": {
+      "cultural_experience": {
+        "pct": 16.6,
+        "n": 120
+      },
+      "entertainment": {
+        "pct": 12.4,
+        "n": 90
+      },
+      "nature": {
+        "pct": 26.8,
+        "n": 194
+      },
+      "food": {
+        "pct": 25.2,
+        "n": 183
+      },
+      "shopping": {
+        "pct": 5.2,
+        "n": 38
+      },
+      "cafe": {
+        "pct": 9.1,
+        "n": 66
+      },
+      "nightlife": {
+        "pct": 1.7,
+        "n": 12
+      },
+      "accommodation": {
+        "pct": 3.0,
+        "n": 22
+      }
+    },
+    "cost_premium": {
+      "pct": 5.7,
+      "ci_lo": 4.3,
+      "ci_hi": 7.7,
+      "n": 42,
+      "denom": 732
+    },
+    "gini": 0.274,
+    "top10_share": 13.6,
+    "top20_share": 19.1,
+    "top50_share": 28.2,
+    "places_per_video_mean": 3.53,
+    "places_per_video_median": 3,
+    "places_per_video_max": 17,
+    "videos_per_place_mean": 1.42,
+    "videos_per_place_max": 23,
+    "videos_per_place_mode_1": {
+      "pct": 84.2,
+      "n": 616
+    },
+    "videos_per_place_10plus": {
+      "pct": 1.2,
+      "n": 9
+    },
+    "geocoder_breakdown": {
+      "kakao_n": 1003,
+      "kakao_pct": 96.3,
+      "google_n": 39,
+      "google_pct": 3.7,
+      "total": 1042
+    }
+  },
+  "italy": {
+    "raw_n": 1763,
+    "relevant_n": 1661,
+    "verified_n": 1477,
+    "unique_places": 782,
+    "records": 1477,
+    "analyzed_n": 500,
+    "relevance_rate": {
+      "pct": 94.2,
+      "ci_lo": 93.0,
+      "ci_hi": 95.2
+    },
+    "verified_rate": {
+      "pct": 88.9,
+      "ci_lo": 87.3,
+      "ci_hi": 90.3
+    },
+    "unique_per_relevant": {
+      "pct": 47.1,
+      "ci_lo": 44.7,
+      "ci_hi": 49.5
+    },
+    "video_outcomes": {
+      "analyzed_n": 500,
+      "no_output": {
+        "pct": 0.0,
+        "n": 0
+      },
+      "irrelevant_or_outside": {
+        "pct": 20.4,
+        "n": 102
+      },
+      "relevant_no_verified": {
+        "pct": 10.4,
+        "n": 52
+      },
+      "strict_verified": {
+        "pct": 69.2,
+        "n": 346
+      }
+    },
+    "category_total_all": 782,
+    "category_total_8cat": 774,
+    "categories": {
+      "cultural_experience": {
+        "pct": 49.1,
+        "n": 384
+      },
+      "entertainment": {
+        "pct": 1.9,
+        "n": 15
+      },
+      "nature": {
+        "pct": 13.3,
+        "n": 104
+      },
+      "food": {
+        "pct": 24.9,
+        "n": 195
+      },
+      "shopping": {
+        "pct": 2.2,
+        "n": 17
+      },
+      "cafe": {
+        "pct": 3.1,
+        "n": 24
+      },
+      "nightlife": {
+        "pct": 0.8,
+        "n": 6
+      },
+      "accommodation": {
+        "pct": 3.7,
+        "n": 29
+      }
+    },
+    "categories_8cat": {
+      "cultural_experience": {
+        "pct": 49.6,
+        "n": 384
+      },
+      "entertainment": {
+        "pct": 1.9,
+        "n": 15
+      },
+      "nature": {
+        "pct": 13.4,
+        "n": 104
+      },
+      "food": {
+        "pct": 25.2,
+        "n": 195
+      },
+      "shopping": {
+        "pct": 2.2,
+        "n": 17
+      },
+      "cafe": {
+        "pct": 3.1,
+        "n": 24
+      },
+      "nightlife": {
+        "pct": 0.8,
+        "n": 6
+      },
+      "accommodation": {
+        "pct": 3.7,
+        "n": 29
+      }
+    },
+    "cost_premium": {
+      "pct": 9.0,
+      "ci_lo": 7.1,
+      "ci_hi": 11.2,
+      "n": 70,
+      "denom": 782
+    },
+    "gini": 0.404,
+    "top10_share": 13.0,
+    "top20_share": 19.4,
+    "top50_share": 31.8,
+    "places_per_video_mean": 4.09,
+    "places_per_video_median": 3,
+    "places_per_video_max": 18,
+    "videos_per_place_mean": 1.89,
+    "videos_per_place_max": 27,
+    "videos_per_place_mode_1": {
+      "pct": 71.5,
+      "n": 559
+    },
+    "videos_per_place_10plus": {
+      "pct": 1.5,
+      "n": 12
+    }
+  },
+  "switzerland": {
+    "raw_n": 698,
+    "relevant_n": 645,
+    "verified_n": 410,
+    "unique_places": 234,
+    "records": 410,
+    "analyzed_n": 500,
+    "relevance_rate": {
+      "pct": 92.4,
+      "ci_lo": 90.2,
+      "ci_hi": 94.1
+    },
+    "verified_rate": {
+      "pct": 63.6,
+      "ci_lo": 59.8,
+      "ci_hi": 67.2
+    },
+    "unique_per_relevant": {
+      "pct": 36.3,
+      "ci_lo": 32.7,
+      "ci_hi": 40.1
+    },
+    "video_outcomes": {
+      "analyzed_n": 500,
+      "no_output": {
+        "pct": 0.0,
+        "n": 0
+      },
+      "irrelevant_or_outside": {
+        "pct": 11.2,
+        "n": 56
+      },
+      "relevant_no_verified": {
+        "pct": 39.0,
+        "n": 195
+      },
+      "strict_verified": {
+        "pct": 49.8,
+        "n": 249
+      }
+    },
+    "category_total_all": 234,
+    "category_total_8cat": 231,
+    "categories": {
+      "cultural_experience": {
+        "pct": 23.1,
+        "n": 54
+      },
+      "entertainment": {
+        "pct": 6.4,
+        "n": 15
+      },
+      "nature": {
+        "pct": 52.6,
+        "n": 123
+      },
+      "food": {
+        "pct": 11.5,
+        "n": 27
+      },
+      "shopping": {
+        "pct": 1.3,
+        "n": 3
+      },
+      "cafe": {
+        "pct": 0.4,
+        "n": 1
+      },
+      "nightlife": {
+        "pct": 0.4,
+        "n": 1
+      },
+      "accommodation": {
+        "pct": 3.0,
+        "n": 7
+      }
+    },
+    "categories_8cat": {
+      "cultural_experience": {
+        "pct": 23.4,
+        "n": 54
+      },
+      "entertainment": {
+        "pct": 6.5,
+        "n": 15
+      },
+      "nature": {
+        "pct": 53.2,
+        "n": 123
+      },
+      "food": {
+        "pct": 11.7,
+        "n": 27
+      },
+      "shopping": {
+        "pct": 1.3,
+        "n": 3
+      },
+      "cafe": {
+        "pct": 0.4,
+        "n": 1
+      },
+      "nightlife": {
+        "pct": 0.4,
+        "n": 1
+      },
+      "accommodation": {
+        "pct": 3.0,
+        "n": 7
+      }
+    },
+    "cost_premium": {
+      "pct": 20.5,
+      "ci_lo": 15.8,
+      "ci_hi": 26.1,
+      "n": 48,
+      "denom": 234
+    },
+    "gini": 0.379,
+    "top10_share": 26.8,
+    "top20_share": 36.8,
+    "top50_share": 53.7,
+    "places_per_video_mean": 1.58,
+    "places_per_video_median": 1.0,
+    "places_per_video_max": 10,
+    "videos_per_place_mean": 1.75,
+    "videos_per_place_max": 18,
+    "videos_per_place_mode_1": {
+      "pct": 76.1,
+      "n": 178
+    },
+    "videos_per_place_10plus": {
+      "pct": 2.1,
+      "n": 5
+    }
+  },
+  "seoul": {
+    "raw_n": 1602,
+    "relevant_n": 1493,
+    "verified_n": 1351,
+    "unique_places": 745,
+    "records": 1351,
+    "analyzed_n": 500,
+    "relevance_rate": {
+      "pct": 93.2,
+      "ci_lo": 91.9,
+      "ci_hi": 94.3
+    },
+    "verified_rate": {
+      "pct": 90.5,
+      "ci_lo": 88.9,
+      "ci_hi": 91.9
+    },
+    "unique_per_relevant": {
+      "pct": 49.9,
+      "ci_lo": 47.4,
+      "ci_hi": 52.4
+    },
+    "video_outcomes": {
+      "analyzed_n": 500,
+      "no_output": {
+        "pct": 0.6,
+        "n": 3
+      },
+      "irrelevant_or_outside": {
+        "pct": 20.8,
+        "n": 104
+      },
+      "relevant_no_verified": {
+        "pct": 9.0,
+        "n": 45
+      },
+      "strict_verified": {
+        "pct": 69.6,
+        "n": 348
+      }
+    },
+    "category_total_all": 745,
+    "category_total_8cat": 734,
+    "categories": {
+      "cultural_experience": {
+        "pct": 19.7,
+        "n": 147
+      },
+      "entertainment": {
+        "pct": 10.9,
+        "n": 81
+      },
+      "nature": {
+        "pct": 9.1,
+        "n": 68
+      },
+      "food": {
+        "pct": 30.7,
+        "n": 229
+      },
+      "shopping": {
+        "pct": 13.2,
+        "n": 98
+      },
+      "cafe": {
+        "pct": 11.4,
+        "n": 85
+      },
+      "nightlife": {
+        "pct": 2.8,
+        "n": 21
+      },
+      "accommodation": {
+        "pct": 0.7,
+        "n": 5
+      }
+    },
+    "categories_8cat": {
+      "cultural_experience": {
+        "pct": 20.0,
+        "n": 147
+      },
+      "entertainment": {
+        "pct": 11.0,
+        "n": 81
+      },
+      "nature": {
+        "pct": 9.3,
+        "n": 68
+      },
+      "food": {
+        "pct": 31.2,
+        "n": 229
+      },
+      "shopping": {
+        "pct": 13.4,
+        "n": 98
+      },
+      "cafe": {
+        "pct": 11.6,
+        "n": 85
+      },
+      "nightlife": {
+        "pct": 2.9,
+        "n": 21
+      },
+      "accommodation": {
+        "pct": 0.7,
+        "n": 5
+      }
+    },
+    "cost_premium": {
+      "pct": 7.4,
+      "ci_lo": 5.7,
+      "ci_hi": 9.5,
+      "n": 55,
+      "denom": 745
+    },
+    "gini": 0.413,
+    "top10_share": 20.0,
+    "top20_share": 27.6,
+    "top50_share": 39.3,
+    "places_per_video_mean": 3.75,
+    "places_per_video_median": 3.0,
+    "places_per_video_max": 18,
+    "videos_per_place_mean": 1.81,
+    "videos_per_place_max": 59,
+    "videos_per_place_mode_1": {
+      "pct": 80.0,
+      "n": 596
+    },
+    "videos_per_place_10plus": {
+      "pct": 2.3,
+      "n": 17
+    },
+    "ta_tiers": {
+      "ctt_n": 745,
+      "ctt_destination_n": 745,
+      "ctt_destinations_n": 745,
+      "ctt_denominator_unit": "destination",
+      "ta_ref_n": 210,
+      "mainstream": {
+        "pct": 12.9,
+        "n": 96
+      },
+      "niche": {
+        "pct": 8.6,
+        "n": 64
+      },
+      "social_exclusive": {
+        "pct": 78.5,
+        "n": 585
+      },
+      "ta_top60_covered": {
+        "n": 43,
+        "out_of": 60,
+        "pct": 71.7
+      },
+      "ta_beyond60_covered": {
+        "n": 54,
+        "out_of": 150,
+        "pct": 36.0
+      },
+      "ta_all_covered": {
+        "n": 97,
+        "out_of": 210,
+        "pct": 46.2
+      },
+      "match_sanitization": {
+        "source": "agent_full_review",
+        "review_population": "unique (dataset, ctt_name, ta_name) accepted matches",
+        "source_rows": 168,
+        "primary_retained_rows": 160,
+        "unsure_excluded_retained_rows": 156,
+        "rows_dropped_primary": 8,
+        "rows_dropped_unsure_excluded": 12,
+        "final_unique_verdict_counts": {
+          "correct": 136,
+          "unsure": 4,
+          "wrong": 8,
+          "partial": 5
+        },
+        "better_ta_rematch_n": 22,
+        "source_artifacts": {
+          "verdict_file": "ta_match_agent_verdicts_full.json",
+          "primary_file": "ta_ctt_sanitized_matches_agent_lenient.json",
+          "unsure_excluded_file": "ta_ctt_sanitized_matches_agent_strict.json"
+        }
+      },
+      "comparable_social_exclusive": {
+        "pct": 64.1,
+        "n": 266,
+        "denom": 415,
+        "matched_n": 149,
+        "excluded_categories": [
+          "food",
+          "cafe",
+          "accommodation"
+        ]
+      }
+    },
+    "ta_categories": {
+      "denom": 133,
+      "other_n": 77,
+      "other_pct": 36.7,
+      "categories": {
+        "cultural_experience": {
+          "pct": 47.4,
+          "n": 63
+        },
+        "entertainment": {
+          "pct": 0.8,
+          "n": 1
+        },
+        "nature": {
+          "pct": 21.8,
+          "n": 29
+        },
+        "food": {
+          "pct": 0.0,
+          "n": 0
+        },
+        "shopping": {
+          "pct": 30.1,
+          "n": 40
+        },
+        "cafe": {
+          "pct": 0.0,
+          "n": 0
+        },
+        "nightlife": {
+          "pct": 0.0,
+          "n": 0
+        },
+        "accommodation": {
+          "pct": 0.0,
+          "n": 0
+        }
+      }
+    },
+    "gm_social_exclusive": {
+      "pct": 90.7,
+      "n": 676,
+      "ref_n": 138,
+      "ctt_n": 745,
+      "ctt_destination_n": 745,
+      "ctt_destinations_n": 745,
+      "ctt_denominator_unit": "destination"
+    }
+  },
+  "rome": {
+    "raw_n": 1085,
+    "relevant_n": 1046,
+    "verified_n": 964,
+    "unique_places": 293,
+    "records": 964,
+    "analyzed_n": 500,
+    "relevance_rate": {
+      "pct": 96.4,
+      "ci_lo": 95.1,
+      "ci_hi": 97.4
+    },
+    "verified_rate": {
+      "pct": 92.2,
+      "ci_lo": 90.4,
+      "ci_hi": 93.6
+    },
+    "unique_per_relevant": {
+      "pct": 28.0,
+      "ci_lo": 25.4,
+      "ci_hi": 30.8
+    },
+    "video_outcomes": {
+      "analyzed_n": 500,
+      "no_output": {
+        "pct": 0.0,
+        "n": 0
+      },
+      "irrelevant_or_outside": {
+        "pct": 7.6,
+        "n": 38
+      },
+      "relevant_no_verified": {
+        "pct": 9.6,
+        "n": 48
+      },
+      "strict_verified": {
+        "pct": 82.8,
+        "n": 414
+      }
+    },
+    "category_total_all": 293,
+    "category_total_8cat": 292,
+    "categories": {
+      "cultural_experience": {
+        "pct": 58.7,
+        "n": 172
+      },
+      "entertainment": {
+        "pct": 1.4,
+        "n": 4
+      },
+      "nature": {
+        "pct": 4.8,
+        "n": 14
+      },
+      "food": {
+        "pct": 20.5,
+        "n": 60
+      },
+      "shopping": {
+        "pct": 6.8,
+        "n": 20
+      },
+      "cafe": {
+        "pct": 2.4,
+        "n": 7
+      },
+      "nightlife": {
+        "pct": 2.7,
+        "n": 8
+      },
+      "accommodation": {
+        "pct": 2.4,
+        "n": 7
+      }
+    },
+    "categories_8cat": {
+      "cultural_experience": {
+        "pct": 58.9,
+        "n": 172
+      },
+      "entertainment": {
+        "pct": 1.4,
+        "n": 4
+      },
+      "nature": {
+        "pct": 4.8,
+        "n": 14
+      },
+      "food": {
+        "pct": 20.5,
+        "n": 60
+      },
+      "shopping": {
+        "pct": 6.8,
+        "n": 20
+      },
+      "cafe": {
+        "pct": 2.4,
+        "n": 7
+      },
+      "nightlife": {
+        "pct": 2.7,
+        "n": 8
+      },
+      "accommodation": {
+        "pct": 2.4,
+        "n": 7
+      }
+    },
+    "cost_premium": {
+      "pct": 9.9,
+      "ci_lo": 7.0,
+      "ci_hi": 13.9,
+      "n": 29,
+      "denom": 293
+    },
+    "gini": 0.621,
+    "top10_share": 42.8,
+    "top20_share": 53.7,
+    "top50_share": 68.2,
+    "places_per_video_mean": 2.31,
+    "places_per_video_median": 1,
+    "places_per_video_max": 20,
+    "videos_per_place_mean": 3.29,
+    "videos_per_place_max": 104,
+    "videos_per_place_mode_1": {
+      "pct": 65.5,
+      "n": 192
+    },
+    "videos_per_place_10plus": {
+      "pct": 5.8,
+      "n": 17
+    },
+    "ta_tiers": {
+      "ctt_n": 293,
+      "ctt_destination_n": 293,
+      "ctt_destinations_n": 293,
+      "ctt_denominator_unit": "destination",
+      "ta_ref_n": 586,
+      "mainstream": {
+        "pct": 17.1,
+        "n": 50
+      },
+      "niche": {
+        "pct": 29.7,
+        "n": 87
+      },
+      "social_exclusive": {
+        "pct": 53.2,
+        "n": 156
+      },
+      "ta_top60_covered": {
+        "n": 30,
+        "out_of": 60,
+        "pct": 50.0
+      },
+      "ta_beyond60_covered": {
+        "n": 71,
+        "out_of": 526,
+        "pct": 13.5
+      },
+      "ta_all_covered": {
+        "n": 101,
+        "out_of": 586,
+        "pct": 17.2
+      },
+      "match_sanitization": {
+        "source": "agent_full_review",
+        "review_population": "unique (dataset, ctt_name, ta_name) accepted matches",
+        "source_rows": 138,
+        "primary_retained_rows": 137,
+        "unsure_excluded_retained_rows": 131,
+        "rows_dropped_primary": 1,
+        "rows_dropped_unsure_excluded": 7,
+        "final_unique_verdict_counts": {
+          "correct": 120,
+          "partial": 6,
+          "unsure": 5,
+          "wrong": 1
+        },
+        "better_ta_rematch_n": 3,
+        "source_artifacts": {
+          "verdict_file": "ta_match_agent_verdicts_full.json",
+          "primary_file": "ta_ctt_sanitized_matches_agent_lenient.json",
+          "unsure_excluded_file": "ta_ctt_sanitized_matches_agent_strict.json"
+        }
+      },
+      "comparable_social_exclusive": {
+        "pct": 39.0,
+        "n": 85,
+        "denom": 218,
+        "matched_n": 133,
+        "excluded_categories": [
+          "food",
+          "cafe",
+          "accommodation"
+        ]
+      }
+    },
+    "ta_categories": {
+      "denom": 352,
+      "other_n": 234,
+      "other_pct": 39.9,
+      "categories": {
+        "cultural_experience": {
+          "pct": 75.9,
+          "n": 267
+        },
+        "entertainment": {
+          "pct": 0.3,
+          "n": 1
+        },
+        "nature": {
+          "pct": 8.2,
+          "n": 29
+        },
+        "food": {
+          "pct": 0.0,
+          "n": 0
+        },
+        "shopping": {
+          "pct": 11.9,
+          "n": 42
+        },
+        "cafe": {
+          "pct": 0.0,
+          "n": 0
+        },
+        "nightlife": {
+          "pct": 3.7,
+          "n": 13
+        },
+        "accommodation": {
+          "pct": 0.0,
+          "n": 0
+        }
+      }
+    },
+    "gm_social_exclusive": {
+      "pct": 88.1,
+      "n": 258,
+      "ref_n": 133,
+      "ctt_n": 293,
+      "ctt_destination_n": 293,
+      "ctt_destinations_n": 293,
+      "ctt_denominator_unit": "destination"
+    }
+  },
+  "zurich": {
+    "raw_n": 1198,
+    "relevant_n": 1079,
+    "verified_n": 874,
+    "unique_places": 292,
+    "records": 874,
+    "analyzed_n": 500,
+    "relevance_rate": {
+      "pct": 90.1,
+      "ci_lo": 88.2,
+      "ci_hi": 91.6
+    },
+    "verified_rate": {
+      "pct": 81.0,
+      "ci_lo": 78.6,
+      "ci_hi": 83.2
+    },
+    "unique_per_relevant": {
+      "pct": 27.1,
+      "ci_lo": 24.5,
+      "ci_hi": 29.8
+    },
+    "video_outcomes": {
+      "analyzed_n": 500,
+      "no_output": {
+        "pct": 0.0,
+        "n": 0
+      },
+      "irrelevant_or_outside": {
+        "pct": 23.0,
+        "n": 115
+      },
+      "relevant_no_verified": {
+        "pct": 15.2,
+        "n": 76
+      },
+      "strict_verified": {
+        "pct": 61.8,
+        "n": 309
+      }
+    },
+    "category_total_all": 292,
+    "category_total_8cat": 281,
+    "categories": {
+      "cultural_experience": {
+        "pct": 21.2,
+        "n": 62
+      },
+      "entertainment": {
+        "pct": 8.6,
+        "n": 25
+      },
+      "nature": {
+        "pct": 15.8,
+        "n": 46
+      },
+      "food": {
+        "pct": 33.6,
+        "n": 98
+      },
+      "shopping": {
+        "pct": 5.5,
+        "n": 16
+      },
+      "cafe": {
+        "pct": 4.5,
+        "n": 13
+      },
+      "nightlife": {
+        "pct": 2.7,
+        "n": 8
+      },
+      "accommodation": {
+        "pct": 4.5,
+        "n": 13
+      }
+    },
+    "categories_8cat": {
+      "cultural_experience": {
+        "pct": 22.1,
+        "n": 62
+      },
+      "entertainment": {
+        "pct": 8.9,
+        "n": 25
+      },
+      "nature": {
+        "pct": 16.4,
+        "n": 46
+      },
+      "food": {
+        "pct": 34.9,
+        "n": 98
+      },
+      "shopping": {
+        "pct": 5.7,
+        "n": 16
+      },
+      "cafe": {
+        "pct": 4.6,
+        "n": 13
+      },
+      "nightlife": {
+        "pct": 2.8,
+        "n": 8
+      },
+      "accommodation": {
+        "pct": 4.6,
+        "n": 13
+      }
+    },
+    "cost_premium": {
+      "pct": 20.2,
+      "ci_lo": 16.0,
+      "ci_hi": 25.2,
+      "n": 59,
+      "denom": 292
+    },
+    "gini": 0.592,
+    "top10_share": 37.2,
+    "top20_share": 49.5,
+    "top50_share": 67.6,
+    "places_per_video_mean": 2.52,
+    "places_per_video_median": 1,
+    "places_per_video_max": 13,
+    "videos_per_place_mean": 2.99,
+    "videos_per_place_max": 48,
+    "videos_per_place_mode_1": {
+      "pct": 70.5,
+      "n": 206
+    },
+    "videos_per_place_10plus": {
+      "pct": 5.8,
+      "n": 17
+    },
+    "ta_tiers": {
+      "ctt_n": 292,
+      "ctt_destination_n": 292,
+      "ctt_destinations_n": 292,
+      "ctt_denominator_unit": "destination",
+      "ta_ref_n": 224,
+      "mainstream": {
+        "pct": 13.7,
+        "n": 40
+      },
+      "niche": {
+        "pct": 7.9,
+        "n": 23
+      },
+      "social_exclusive": {
+        "pct": 78.4,
+        "n": 229
+      },
+      "ta_top60_covered": {
+        "n": 27,
+        "out_of": 60,
+        "pct": 45.0
+      },
+      "ta_beyond60_covered": {
+        "n": 21,
+        "out_of": 164,
+        "pct": 12.8
+      },
+      "ta_all_covered": {
+        "n": 48,
+        "out_of": 224,
+        "pct": 21.4
+      },
+      "match_sanitization": {
+        "source": "agent_full_review",
+        "review_population": "unique (dataset, ctt_name, ta_name) accepted matches",
+        "source_rows": 73,
+        "primary_retained_rows": 64,
+        "unsure_excluded_retained_rows": 63,
+        "rows_dropped_primary": 9,
+        "rows_dropped_unsure_excluded": 10,
+        "final_unique_verdict_counts": {
+          "correct": 53,
+          "partial": 6,
+          "wrong": 9,
+          "unsure": 1
+        },
+        "better_ta_rematch_n": 11,
+        "source_artifacts": {
+          "verdict_file": "ta_match_agent_verdicts_full.json",
+          "primary_file": "ta_ctt_sanitized_matches_agent_lenient.json",
+          "unsure_excluded_file": "ta_ctt_sanitized_matches_agent_strict.json"
+        }
+      },
+      "comparable_social_exclusive": {
+        "pct": 63.1,
+        "n": 99,
+        "denom": 157,
+        "matched_n": 58,
+        "excluded_categories": [
+          "food",
+          "cafe",
+          "accommodation"
+        ]
+      }
+    },
+    "ta_categories": {
+      "denom": 125,
+      "other_n": 99,
+      "other_pct": 44.2,
+      "categories": {
+        "cultural_experience": {
+          "pct": 54.4,
+          "n": 68
+        },
+        "entertainment": {
+          "pct": 1.6,
+          "n": 2
+        },
+        "nature": {
+          "pct": 12.0,
+          "n": 15
+        },
+        "food": {
+          "pct": 0.0,
+          "n": 0
+        },
+        "shopping": {
+          "pct": 25.6,
+          "n": 32
+        },
+        "cafe": {
+          "pct": 0.0,
+          "n": 0
+        },
+        "nightlife": {
+          "pct": 6.4,
+          "n": 8
+        },
+        "accommodation": {
+          "pct": 0.0,
+          "n": 0
+        }
+      }
+    },
+    "gm_social_exclusive": {
+      "pct": 83.9,
+      "n": 245,
+      "ref_n": 132,
+      "ctt_n": 292,
+      "ctt_destination_n": 292,
+      "ctt_destinations_n": 292,
+      "ctt_denominator_unit": "destination"
+    }
+  },
+  "chi_square": {
+    "chi2": 822.5,
+    "df": 35,
+    "p_value": 4.049653247916903e-150,
+    "cramers_v": 0.233,
+    "n": 3037
+  },
+  "country_direct": {
+    "korea": {
+      "ctt_n": 732,
+      "ctt_destination_n": 732,
+      "ctt_destinations_n": 732,
+      "ctt_denominator_unit": "destination",
+      "ta_ref_n": 563,
+      "mainstream": {
+        "pct": 6.7,
+        "n": 49
+      },
+      "niche": {
+        "pct": 12.8,
+        "n": 94
+      },
+      "social_exclusive": {
+        "pct": 80.5,
+        "n": 589
+      },
+      "ta_top60_covered": {
+        "n": 37,
+        "out_of": 60,
+        "pct": 61.7
+      },
+      "ta_beyond60_covered": {
+        "n": 86,
+        "out_of": 503,
+        "pct": 17.1
+      },
+      "ta_all_covered": {
+        "n": 123,
+        "out_of": 563,
+        "pct": 21.8
+      },
+      "locality_total": 1053,
+      "locality": {
+        "seoul": {
+          "pct": 36.8,
+          "n": 388
+        },
+        "busan": {
+          "pct": 23.2,
+          "n": 244
+        },
+        "jeju": {
+          "pct": 9.3,
+          "n": 98
+        },
+        "other": {
+          "pct": 30.7,
+          "n": 323
+        }
+      },
+      "match_sanitization": {
+        "source": "agent_full_review",
+        "review_population": "unique (dataset, ctt_name, ta_name) accepted matches",
+        "source_rows": 118,
+        "primary_retained_rows": 118,
+        "unsure_excluded_retained_rows": 118,
+        "rows_dropped_primary": 0,
+        "rows_dropped_unsure_excluded": 0,
+        "final_unique_verdict_counts": {
+          "correct": 111,
+          "partial": 6
+        },
+        "better_ta_rematch_n": 8,
+        "source_artifacts": {
+          "verdict_file": "ta_match_agent_verdicts_full.json",
+          "primary_file": "ta_ctt_sanitized_matches_agent_lenient.json",
+          "unsure_excluded_file": "ta_ctt_sanitized_matches_agent_strict.json"
+        }
+      },
+      "comparable_social_exclusive": {
+        "pct": 75.3,
+        "n": 342,
+        "denom": 454,
+        "matched_n": 112,
+        "excluded_categories": [
+          "food",
+          "cafe",
+          "accommodation"
+        ]
+      }
+    },
+    "italy": {
+      "ctt_n": 782,
+      "ctt_destination_n": 782,
+      "ctt_destinations_n": 782,
+      "ctt_denominator_unit": "destination",
+      "ta_ref_n": 600,
+      "mainstream": {
+        "pct": 7.4,
+        "n": 58
+      },
+      "niche": {
+        "pct": 19.3,
+        "n": 151
+      },
+      "social_exclusive": {
+        "pct": 73.3,
+        "n": 573
+      },
+      "ta_top60_covered": {
+        "n": 48,
+        "out_of": 60,
+        "pct": 80.0
+      },
+      "ta_beyond60_covered": {
+        "n": 126,
+        "out_of": 540,
+        "pct": 23.3
+      },
+      "ta_all_covered": {
+        "n": 174,
+        "out_of": 600,
+        "pct": 29.0
+      },
+      "locality_total": 1484,
+      "locality": {
+        "florence": {
+          "pct": 15.6,
+          "n": 231
+        },
+        "milan": {
+          "pct": 13.5,
+          "n": 201
+        },
+        "rome": {
+          "pct": 12.9,
+          "n": 192
+        },
+        "venice": {
+          "pct": 7.1,
+          "n": 105
+        },
+        "other": {
+          "pct": 50.9,
+          "n": 755
+        }
+      },
+      "match_sanitization": {
+        "source": "agent_full_review",
+        "review_population": "unique (dataset, ctt_name, ta_name) accepted matches",
+        "source_rows": 220,
+        "primary_retained_rows": 209,
+        "unsure_excluded_retained_rows": 204,
+        "rows_dropped_primary": 11,
+        "rows_dropped_unsure_excluded": 16,
+        "final_unique_verdict_counts": {
+          "correct": 172,
+          "partial": 31,
+          "wrong": 11,
+          "unsure": 5
+        },
+        "better_ta_rematch_n": 11,
+        "source_artifacts": {
+          "verdict_file": "ta_match_agent_verdicts_full.json",
+          "primary_file": "ta_ctt_sanitized_matches_agent_lenient.json",
+          "unsure_excluded_file": "ta_ctt_sanitized_matches_agent_strict.json"
+        }
+      },
+      "comparable_social_exclusive": {
+        "pct": 61.0,
+        "n": 321,
+        "denom": 526,
+        "matched_n": 205,
+        "excluded_categories": [
+          "food",
+          "cafe",
+          "accommodation"
+        ]
+      }
+    },
+    "switzerland": {
+      "ctt_n": 234,
+      "ctt_destination_n": 234,
+      "ctt_destinations_n": 234,
+      "ctt_denominator_unit": "destination",
+      "ta_ref_n": 543,
+      "mainstream": {
+        "pct": 9.8,
+        "n": 23
+      },
+      "niche": {
+        "pct": 22.2,
+        "n": 52
+      },
+      "social_exclusive": {
+        "pct": 67.9,
+        "n": 159
+      },
+      "ta_top60_covered": {
+        "n": 17,
+        "out_of": 60,
+        "pct": 28.3
+      },
+      "ta_beyond60_covered": {
+        "n": 48,
+        "out_of": 483,
+        "pct": 9.9
+      },
+      "ta_all_covered": {
+        "n": 65,
+        "out_of": 543,
+        "pct": 12.0
+      },
+      "locality_total": 529,
+      "locality": {
+        "interlaken": {
+          "pct": 41.4,
+          "n": 219
+        },
+        "zurich": {
+          "pct": 7.6,
+          "n": 40
+        },
+        "lucerne": {
+          "pct": 8.3,
+          "n": 44
+        },
+        "geneva": {
+          "pct": 2.6,
+          "n": 14
+        },
+        "bern": {
+          "pct": 2.5,
+          "n": 13
+        },
+        "other": {
+          "pct": 37.6,
+          "n": 199
+        }
+      },
+      "match_sanitization": {
+        "source": "agent_full_review",
+        "review_population": "unique (dataset, ctt_name, ta_name) accepted matches",
+        "source_rows": 63,
+        "primary_retained_rows": 59,
+        "unsure_excluded_retained_rows": 58,
+        "rows_dropped_primary": 4,
+        "rows_dropped_unsure_excluded": 5,
+        "final_unique_verdict_counts": {
+          "correct": 46,
+          "partial": 12,
+          "wrong": 4,
+          "unsure": 1
+        },
+        "better_ta_rematch_n": 6,
+        "source_artifacts": {
+          "verdict_file": "ta_match_agent_verdicts_full.json",
+          "primary_file": "ta_ctt_sanitized_matches_agent_lenient.json",
+          "unsure_excluded_file": "ta_ctt_sanitized_matches_agent_strict.json"
+        }
+      },
+      "comparable_social_exclusive": {
+        "pct": 69.9,
+        "n": 137,
+        "denom": 196,
+        "matched_n": 59,
+        "excluded_categories": [
+          "food",
+          "cafe",
+          "accommodation"
+        ]
+      }
+    }
+  },
+  "country_union": {
+    "korea": {
+      "ctt_n": 732,
+      "ctt_destination_n": 732,
+      "ctt_destinations_n": 732,
+      "ctt_denominator_unit": "destination",
+      "ta_ref_n": 563,
+      "mainstream": {
+        "pct": 6.7,
+        "n": 49
+      },
+      "niche": {
+        "pct": 12.8,
+        "n": 94
+      },
+      "social_exclusive": {
+        "pct": 80.5,
+        "n": 589
+      },
+      "ta_top60_covered": {
+        "n": 37,
+        "out_of": 60,
+        "pct": 61.7
+      },
+      "ta_beyond60_covered": {
+        "n": 86,
+        "out_of": 503,
+        "pct": 17.1
+      },
+      "ta_all_covered": {
+        "n": 123,
+        "out_of": 563,
+        "pct": 21.8
+      },
+      "locality_total": 1053,
+      "locality": {
+        "seoul": {
+          "pct": 36.8,
+          "n": 388
+        },
+        "busan": {
+          "pct": 23.2,
+          "n": 244
+        },
+        "jeju": {
+          "pct": 9.3,
+          "n": 98
+        },
+        "other": {
+          "pct": 30.7,
+          "n": 323
+        }
+      },
+      "match_sanitization": {
+        "source": "agent_full_review",
+        "review_population": "unique (dataset, ctt_name, ta_name) accepted matches",
+        "source_rows": 118,
+        "primary_retained_rows": 118,
+        "unsure_excluded_retained_rows": 118,
+        "rows_dropped_primary": 0,
+        "rows_dropped_unsure_excluded": 0,
+        "final_unique_verdict_counts": {
+          "correct": 111,
+          "partial": 6
+        },
+        "better_ta_rematch_n": 8,
+        "source_artifacts": {
+          "verdict_file": "ta_match_agent_verdicts_full.json",
+          "primary_file": "ta_ctt_sanitized_matches_agent_lenient.json",
+          "unsure_excluded_file": "ta_ctt_sanitized_matches_agent_strict.json"
+        }
+      },
+      "comparable_social_exclusive": {
+        "pct": 75.3,
+        "n": 342,
+        "denom": 454,
+        "matched_n": 112,
+        "excluded_categories": [
+          "food",
+          "cafe",
+          "accommodation"
+        ]
+      }
+    },
+    "italy": {
+      "ctt_n": 782,
+      "ctt_destination_n": 782,
+      "ctt_destinations_n": 782,
+      "ctt_denominator_unit": "destination",
+      "ta_ref_n": 600,
+      "mainstream": {
+        "pct": 7.4,
+        "n": 58
+      },
+      "niche": {
+        "pct": 19.3,
+        "n": 151
+      },
+      "social_exclusive": {
+        "pct": 73.3,
+        "n": 573
+      },
+      "ta_top60_covered": {
+        "n": 48,
+        "out_of": 60,
+        "pct": 80.0
+      },
+      "ta_beyond60_covered": {
+        "n": 126,
+        "out_of": 540,
+        "pct": 23.3
+      },
+      "ta_all_covered": {
+        "n": 174,
+        "out_of": 600,
+        "pct": 29.0
+      },
+      "locality_total": 1484,
+      "locality": {
+        "florence": {
+          "pct": 15.6,
+          "n": 231
+        },
+        "milan": {
+          "pct": 13.5,
+          "n": 201
+        },
+        "rome": {
+          "pct": 12.9,
+          "n": 192
+        },
+        "venice": {
+          "pct": 7.1,
+          "n": 105
+        },
+        "other": {
+          "pct": 50.9,
+          "n": 755
+        }
+      },
+      "match_sanitization": {
+        "source": "agent_full_review",
+        "review_population": "unique (dataset, ctt_name, ta_name) accepted matches",
+        "source_rows": 220,
+        "primary_retained_rows": 209,
+        "unsure_excluded_retained_rows": 204,
+        "rows_dropped_primary": 11,
+        "rows_dropped_unsure_excluded": 16,
+        "final_unique_verdict_counts": {
+          "correct": 172,
+          "partial": 31,
+          "wrong": 11,
+          "unsure": 5
+        },
+        "better_ta_rematch_n": 11,
+        "source_artifacts": {
+          "verdict_file": "ta_match_agent_verdicts_full.json",
+          "primary_file": "ta_ctt_sanitized_matches_agent_lenient.json",
+          "unsure_excluded_file": "ta_ctt_sanitized_matches_agent_strict.json"
+        }
+      },
+      "comparable_social_exclusive": {
+        "pct": 61.0,
+        "n": 321,
+        "denom": 526,
+        "matched_n": 205,
+        "excluded_categories": [
+          "food",
+          "cafe",
+          "accommodation"
+        ]
+      }
+    },
+    "switzerland": {
+      "ctt_n": 234,
+      "ctt_destination_n": 234,
+      "ctt_destinations_n": 234,
+      "ctt_denominator_unit": "destination",
+      "ta_ref_n": 543,
+      "mainstream": {
+        "pct": 9.8,
+        "n": 23
+      },
+      "niche": {
+        "pct": 22.2,
+        "n": 52
+      },
+      "social_exclusive": {
+        "pct": 67.9,
+        "n": 159
+      },
+      "ta_top60_covered": {
+        "n": 17,
+        "out_of": 60,
+        "pct": 28.3
+      },
+      "ta_beyond60_covered": {
+        "n": 48,
+        "out_of": 483,
+        "pct": 9.9
+      },
+      "ta_all_covered": {
+        "n": 65,
+        "out_of": 543,
+        "pct": 12.0
+      },
+      "locality_total": 529,
+      "locality": {
+        "interlaken": {
+          "pct": 41.4,
+          "n": 219
+        },
+        "zurich": {
+          "pct": 7.6,
+          "n": 40
+        },
+        "lucerne": {
+          "pct": 8.3,
+          "n": 44
+        },
+        "geneva": {
+          "pct": 2.6,
+          "n": 14
+        },
+        "bern": {
+          "pct": 2.5,
+          "n": 13
+        },
+        "other": {
+          "pct": 37.6,
+          "n": 199
+        }
+      },
+      "match_sanitization": {
+        "source": "agent_full_review",
+        "review_population": "unique (dataset, ctt_name, ta_name) accepted matches",
+        "source_rows": 63,
+        "primary_retained_rows": 59,
+        "unsure_excluded_retained_rows": 58,
+        "rows_dropped_primary": 4,
+        "rows_dropped_unsure_excluded": 5,
+        "final_unique_verdict_counts": {
+          "correct": 46,
+          "partial": 12,
+          "wrong": 4,
+          "unsure": 1
+        },
+        "better_ta_rematch_n": 6,
+        "source_artifacts": {
+          "verdict_file": "ta_match_agent_verdicts_full.json",
+          "primary_file": "ta_ctt_sanitized_matches_agent_lenient.json",
+          "unsure_excluded_file": "ta_ctt_sanitized_matches_agent_strict.json"
+        }
+      },
+      "comparable_social_exclusive": {
+        "pct": 69.9,
+        "n": 137,
+        "denom": 196,
+        "matched_n": 59,
+        "excluded_categories": [
+          "food",
+          "cafe",
+          "accommodation"
+        ]
+      }
+    }
+  },
+  "italy_ref_cities": {
+    "top60": {
+      "rome_n": 12,
+      "out_of": 60,
+      "pct": 20.0,
+      "runner_up_city": "Florence",
+      "runner_up_n": 9
+    },
+    "all": {
+      "rome_n": 43,
+      "out_of": 600,
+      "pct": 7.2,
+      "runner_up_city": "Milan",
+      "runner_up_n": 21
+    }
+  },
+  "cross_platform": {
+    "seoul": {
+      "ta_social_exclusive_pct": 78.5,
+      "ta_ref_n": 210,
+      "ta_n": 745,
+      "ta_destination_n": 745,
+      "ta_destinations_n": 745,
+      "ta_denominator_unit": "destination",
+      "ta_social_exclusive_n": 585,
+      "gm_social_exclusive_pct": 90.7,
+      "gm_ref_n": 138,
+      "gm_n": 745,
+      "gm_destination_n": 745,
+      "gm_destinations_n": 745,
+      "gm_denominator_unit": "destination",
+      "gm_social_exclusive_n": 676
+    },
+    "rome": {
+      "ta_social_exclusive_pct": 53.2,
+      "ta_ref_n": 586,
+      "ta_n": 293,
+      "ta_destination_n": 293,
+      "ta_destinations_n": 293,
+      "ta_denominator_unit": "destination",
+      "ta_social_exclusive_n": 156,
+      "gm_social_exclusive_pct": 88.1,
+      "gm_ref_n": 133,
+      "gm_n": 293,
+      "gm_destination_n": 293,
+      "gm_destinations_n": 293,
+      "gm_denominator_unit": "destination",
+      "gm_social_exclusive_n": 258
+    },
+    "zurich": {
+      "ta_social_exclusive_pct": 78.4,
+      "ta_ref_n": 224,
+      "ta_n": 292,
+      "ta_destination_n": 292,
+      "ta_destinations_n": 292,
+      "ta_denominator_unit": "destination",
+      "ta_social_exclusive_n": 229,
+      "gm_social_exclusive_pct": 83.9,
+      "gm_ref_n": 132,
+      "gm_n": 292,
+      "gm_destination_n": 292,
+      "gm_destinations_n": 292,
+      "gm_denominator_unit": "destination",
+      "gm_social_exclusive_n": 245
+    }
+  },
+  "manual_validation": {
+    "datasets": {
+      "italy": {
+        "video_n": 30,
+        "labelled_n": 194,
+        "correct": 190,
+        "wrong": 3,
+        "partial": 1,
+        "unsure": 0,
+        "missed": 5,
+        "precision": {
+          "pct": 97.9,
+          "ci_lo": 94.8,
+          "ci_hi": 99.2,
+          "n": 190,
+          "denom": 194
+        },
+        "recall_proxy": {
+          "pct": 97.4,
+          "ci_lo": 94.1,
+          "ci_hi": 98.9,
+          "n": 190,
+          "denom": 195
+        }
+      },
+      "rome": {
+        "video_n": 30,
+        "labelled_n": 76,
+        "correct": 61,
+        "wrong": 12,
+        "partial": 2,
+        "unsure": 1,
+        "missed": 0,
+        "precision": {
+          "pct": 81.3,
+          "ci_lo": 71.1,
+          "ci_hi": 88.5,
+          "n": 61,
+          "denom": 75
+        },
+        "recall_proxy": {
+          "pct": 100.0,
+          "ci_lo": 94.1,
+          "ci_hi": 100.0,
+          "n": 61,
+          "denom": 61
+        }
+      },
+      "seoul": {
+        "video_n": 30,
+        "labelled_n": 131,
+        "correct": 126,
+        "wrong": 0,
+        "partial": 0,
+        "unsure": 5,
+        "missed": 0,
+        "precision": {
+          "pct": 100.0,
+          "ci_lo": 97.0,
+          "ci_hi": 100.0,
+          "n": 126,
+          "denom": 126
+        },
+        "recall_proxy": {
+          "pct": 100.0,
+          "ci_lo": 97.0,
+          "ci_hi": 100.0,
+          "n": 126,
+          "denom": 126
+        }
+      },
+      "switzerland": {
+        "video_n": 30,
+        "labelled_n": 45,
+        "correct": 35,
+        "wrong": 6,
+        "partial": 2,
+        "unsure": 2,
+        "missed": 0,
+        "precision": {
+          "pct": 81.4,
+          "ci_lo": 67.4,
+          "ci_hi": 90.3,
+          "n": 35,
+          "denom": 43
+        },
+        "recall_proxy": {
+          "pct": 100.0,
+          "ci_lo": 90.1,
+          "ci_hi": 100.0,
+          "n": 35,
+          "denom": 35
+        }
+      },
+      "zurich": {
+        "video_n": 30,
+        "labelled_n": 48,
+        "correct": 40,
+        "wrong": 3,
+        "partial": 2,
+        "unsure": 3,
+        "missed": 0,
+        "precision": {
+          "pct": 88.9,
+          "ci_lo": 76.5,
+          "ci_hi": 95.2,
+          "n": 40,
+          "denom": 45
+        },
+        "recall_proxy": {
+          "pct": 100.0,
+          "ci_lo": 91.2,
+          "ci_hi": 100.0,
+          "n": 40,
+          "denom": 40
+        }
+      }
+    },
+    "pooled": {
+      "video_n": 150,
+      "labelled_n": 494,
+      "correct": 452,
+      "wrong": 24,
+      "partial": 7,
+      "unsure": 11,
+      "missed": 5,
+      "precision": {
+        "pct": 93.6,
+        "ci_lo": 91.0,
+        "ci_hi": 95.4,
+        "n": 452,
+        "denom": 483
+      },
+      "recall_proxy": {
+        "pct": 98.9,
+        "ci_lo": 97.5,
+        "ci_hi": 99.5,
+        "n": 452,
+        "denom": 457
+      },
+      "corpus_weighted": {
+        "pct": 92.4391163161418,
+        "ci_lo": 89.88457890615817,
+        "ci_hi": 94.99365372612543,
+        "weight_denom": 5076
+      }
+    }
+  },
+  "match_audit": {
+    "mode": "full_agent_verdicts_with_human_validation_subset",
+    "dedup_key": [
+      "dataset",
+      "ctt_name",
+      "ta_name"
+    ],
+    "population_size": 753,
+    "better_ta_rematch_n": 61,
+    "agent_verdict_counts": {
+      "correct": 638,
+      "unsure": 16,
+      "wrong": 33,
+      "partial": 66
+    },
+    "agent_correct_or_partial": 704,
+    "agent_wrong": 33,
+    "agent_unsure": 16,
+    "cleaning": {
+      "source_file": "ta_ctt_sanitized_matches_rescued.json",
+      "verdict_file": "ta_match_agent_verdicts_full.json",
+      "lenient_file": "ta_ctt_sanitized_matches_agent_lenient.json",
+      "strict_file": "ta_ctt_sanitized_matches_agent_strict.json",
+      "definition": {
+        "lenient": "drops agent wrong matches only; keeps correct, partial, and unsure",
+        "strict": "drops agent wrong and unsure matches; keeps correct and partial"
+      },
+      "unique_verdict_counts": {
+        "correct": 638,
+        "unsure": 16,
+        "wrong": 33,
+        "partial": 66
+      },
+      "source_row_verdict_counts": {
+        "correct": 664,
+        "wrong": 33,
+        "partial": 66,
+        "unsure": 17
+      },
+      "dataset_source_rows": {
+        "seoul": 168,
+        "rome": 138,
+        "zurich": 73,
+        "korea": 118,
+        "italy": 220,
+        "switzerland": 63
+      },
+      "dataset_lenient_rows": {
+        "seoul": 160,
+        "rome": 137,
+        "zurich": 64,
+        "korea": 118,
+        "italy": 209,
+        "switzerland": 59
+      },
+      "dataset_strict_rows": {
+        "seoul": 156,
+        "rome": 131,
+        "zurich": 63,
+        "korea": 118,
+        "italy": 204,
+        "switzerland": 58
+      },
+      "dataset_rows_dropped_lenient": {
+        "seoul": 8,
+        "rome": 1,
+        "zurich": 9,
+        "korea": 0,
+        "italy": 11,
+        "switzerland": 4
+      },
+      "dataset_rows_dropped_strict": {
+        "seoul": 12,
+        "rome": 7,
+        "zurich": 10,
+        "korea": 0,
+        "italy": 16,
+        "switzerland": 5
+      }
+    },
+    "human_validation": {
+      "labelled_n": 160,
+      "counts": {
+        "correct": 129,
+        "wrong": 17,
+        "partial": 12,
+        "unsure": 2
+      },
+      "exact_precision": {
+        "pct": 81.6,
+        "ci_lo": 74.9,
+        "ci_hi": 86.9,
+        "n": 129,
+        "denom": 158
+      },
+      "correct_or_partial_precision": {
+        "pct": 89.2,
+        "ci_lo": 83.4,
+        "ci_hi": 93.2,
+        "n": 141,
+        "denom": 158
+      },
+      "agent_human_exact_agreement_n": 156,
+      "agent_human_exact_agreement_pct": 97.5
+    }
+  },
+  "rank_vs_mentions_country": {
+    "korea": {
+      "matched_n": 195,
+      "pearson_r": -0.07,
+      "pearson_r_3dp": -0.073,
+      "spearman_r": -0.24,
+      "spearman_r_3dp": -0.238,
+      "spearman_p": 0.0008
+    },
+    "italy": {
+      "matched_n": 325,
+      "pearson_r": -0.22,
+      "pearson_r_3dp": -0.216,
+      "spearman_r": -0.22,
+      "spearman_r_3dp": -0.218,
+      "spearman_p": 0.0001
+    },
+    "switzerland": {
+      "matched_n": 101,
+      "pearson_r": 0.08,
+      "pearson_r_3dp": 0.083,
+      "spearman_r": -0.07,
+      "spearman_r_3dp": -0.067,
+      "spearman_p": 0.5038
+    }
+  },
+  "rank_vs_mentions": {
+    "seoul": {
+      "matched_n": 160,
+      "pearson_r": -0.15,
+      "pearson_r_3dp": -0.153,
+      "spearman_r": -0.13,
+      "spearman_r_3dp": -0.128,
+      "spearman_p": 0.1066
+    },
+    "rome": {
+      "matched_n": 137,
+      "pearson_r": -0.21,
+      "pearson_r_3dp": -0.213,
+      "spearman_r": -0.5,
+      "spearman_r_3dp": -0.496,
+      "spearman_p": 0.0
+    },
+    "zurich": {
+      "matched_n": 63,
+      "pearson_r": -0.34,
+      "pearson_r_3dp": -0.343,
+      "spearman_r": -0.41,
+      "spearman_r_3dp": -0.408,
+      "spearman_p": 0.0009
+    },
+    "korea": {
+      "matched_n": 143,
+      "pearson_r": -0.23,
+      "pearson_r_3dp": -0.227,
+      "spearman_r": -0.26,
+      "spearman_r_3dp": -0.256,
+      "spearman_p": 0.002
+    },
+    "italy": {
+      "matched_n": 209,
+      "pearson_r": -0.31,
+      "pearson_r_3dp": -0.311,
+      "spearman_r": -0.34,
+      "spearman_r_3dp": -0.344,
+      "spearman_p": 0.0
+    },
+    "switzerland": {
+      "matched_n": 75,
+      "pearson_r": -0.19,
+      "pearson_r_3dp": -0.194,
+      "spearman_r": -0.29,
+      "spearman_r_3dp": -0.287,
+      "spearman_p": 0.0127
+    }
+  },
+  "tier_sensitivity": {
+    "seoul": {
+      "page1": {
+        "cutoff": 30,
+        "mainstream": {
+          "pct": 6.8,
+          "n": 51
+        },
+        "niche": {
+          "pct": 14.6,
+          "n": 109
+        }
+      },
+      "page2": {
+        "cutoff": 60,
+        "mainstream": {
+          "pct": 12.9,
+          "n": 96
+        },
+        "niche": {
+          "pct": 8.6,
+          "n": 64
+        }
+      },
+      "page3": {
+        "cutoff": 90,
+        "mainstream": {
+          "pct": 15.4,
+          "n": 115
+        },
+        "niche": {
+          "pct": 6.0,
+          "n": 45
+        }
+      }
+    },
+    "rome": {
+      "page1": {
+        "cutoff": 30,
+        "mainstream": {
+          "pct": 15.0,
+          "n": 44
+        },
+        "niche": {
+          "pct": 31.7,
+          "n": 93
+        }
+      },
+      "page2": {
+        "cutoff": 60,
+        "mainstream": {
+          "pct": 17.1,
+          "n": 50
+        },
+        "niche": {
+          "pct": 29.7,
+          "n": 87
+        }
+      },
+      "page3": {
+        "cutoff": 90,
+        "mainstream": {
+          "pct": 21.2,
+          "n": 62
+        },
+        "niche": {
+          "pct": 25.6,
+          "n": 75
+        }
+      }
+    },
+    "zurich": {
+      "page1": {
+        "cutoff": 30,
+        "mainstream": {
+          "pct": 10.3,
+          "n": 30
+        },
+        "niche": {
+          "pct": 11.3,
+          "n": 33
+        }
+      },
+      "page2": {
+        "cutoff": 60,
+        "mainstream": {
+          "pct": 13.7,
+          "n": 40
+        },
+        "niche": {
+          "pct": 7.9,
+          "n": 23
+        }
+      },
+      "page3": {
+        "cutoff": 90,
+        "mainstream": {
+          "pct": 18.2,
+          "n": 53
+        },
+        "niche": {
+          "pct": 3.4,
+          "n": 10
+        }
+      }
+    },
+    "korea": {
+      "page1": {
+        "cutoff": 30,
+        "mainstream": {
+          "pct": 3.8,
+          "n": 28
+        },
+        "niche": {
+          "pct": 15.7,
+          "n": 115
+        }
+      },
+      "page2": {
+        "cutoff": 60,
+        "mainstream": {
+          "pct": 6.7,
+          "n": 49
+        },
+        "niche": {
+          "pct": 12.8,
+          "n": 94
+        }
+      },
+      "page3": {
+        "cutoff": 90,
+        "mainstream": {
+          "pct": 8.9,
+          "n": 65
+        },
+        "niche": {
+          "pct": 10.7,
+          "n": 78
+        }
+      }
+    },
+    "italy": {
+      "page1": {
+        "cutoff": 30,
+        "mainstream": {
+          "pct": 4.2,
+          "n": 33
+        },
+        "niche": {
+          "pct": 22.5,
+          "n": 176
+        }
+      },
+      "page2": {
+        "cutoff": 60,
+        "mainstream": {
+          "pct": 7.4,
+          "n": 58
+        },
+        "niche": {
+          "pct": 19.3,
+          "n": 151
+        }
+      },
+      "page3": {
+        "cutoff": 90,
+        "mainstream": {
+          "pct": 10.0,
+          "n": 78
+        },
+        "niche": {
+          "pct": 16.8,
+          "n": 131
+        }
+      }
+    },
+    "switzerland": {
+      "page1": {
+        "cutoff": 30,
+        "mainstream": {
+          "pct": 4.3,
+          "n": 10
+        },
+        "niche": {
+          "pct": 27.8,
+          "n": 65
+        }
+      },
+      "page2": {
+        "cutoff": 60,
+        "mainstream": {
+          "pct": 9.8,
+          "n": 23
+        },
+        "niche": {
+          "pct": 22.2,
+          "n": 52
+        }
+      },
+      "page3": {
+        "cutoff": 90,
+        "mainstream": {
+          "pct": 12.4,
+          "n": 29
+        },
+        "niche": {
+          "pct": 19.7,
+          "n": 46
+        }
+      }
+    },
+    "max_mainstream_shift_pp": 6.1
+  },
+  "match_cleaning_sensitivity": {
+    "seoul": {
+      "ctt_n": 745,
+      "primary": {
+        "mainstream": {
+          "pct": 12.9,
+          "n": 96
+        },
+        "niche": {
+          "pct": 8.6,
+          "n": 64
+        },
+        "social_exclusive": {
+          "pct": 78.5,
+          "n": 585
+        },
+        "ta_top60_covered": {
+          "n": 43,
+          "out_of": 60,
+          "pct": 71.7
+        }
+      },
+      "unsure_excluded": {
+        "mainstream": {
+          "pct": 12.8,
+          "n": 95
+        },
+        "niche": {
+          "pct": 8.2,
+          "n": 61
+        },
+        "social_exclusive": {
+          "pct": 79.1,
+          "n": 589
+        },
+        "ta_top60_covered": {
+          "n": 42,
+          "out_of": 60,
+          "pct": 70.0
+        }
+      },
+      "social_exclusive_pp_change": 0.6
+    },
+    "rome": {
+      "ctt_n": 293,
+      "primary": {
+        "mainstream": {
+          "pct": 17.1,
+          "n": 50
+        },
+        "niche": {
+          "pct": 29.7,
+          "n": 87
+        },
+        "social_exclusive": {
+          "pct": 53.2,
+          "n": 156
+        },
+        "ta_top60_covered": {
+          "n": 30,
+          "out_of": 60,
+          "pct": 50.0
+        }
+      },
+      "unsure_excluded": {
+        "mainstream": {
+          "pct": 16.7,
+          "n": 49
+        },
+        "niche": {
+          "pct": 28.0,
+          "n": 82
+        },
+        "social_exclusive": {
+          "pct": 55.3,
+          "n": 162
+        },
+        "ta_top60_covered": {
+          "n": 29,
+          "out_of": 60,
+          "pct": 48.3
+        }
+      },
+      "social_exclusive_pp_change": 2.1
+    },
+    "zurich": {
+      "ctt_n": 292,
+      "primary": {
+        "mainstream": {
+          "pct": 13.7,
+          "n": 40
+        },
+        "niche": {
+          "pct": 7.9,
+          "n": 23
+        },
+        "social_exclusive": {
+          "pct": 78.4,
+          "n": 229
+        },
+        "ta_top60_covered": {
+          "n": 27,
+          "out_of": 60,
+          "pct": 45.0
+        }
+      },
+      "unsure_excluded": {
+        "mainstream": {
+          "pct": 13.7,
+          "n": 40
+        },
+        "niche": {
+          "pct": 7.5,
+          "n": 22
+        },
+        "social_exclusive": {
+          "pct": 78.8,
+          "n": 230
+        },
+        "ta_top60_covered": {
+          "n": 27,
+          "out_of": 60,
+          "pct": 45.0
+        }
+      },
+      "social_exclusive_pp_change": 0.4
+    },
+    "korea": {
+      "ctt_n": 732,
+      "primary": {
+        "mainstream": {
+          "pct": 6.7,
+          "n": 49
+        },
+        "niche": {
+          "pct": 12.8,
+          "n": 94
+        },
+        "social_exclusive": {
+          "pct": 80.5,
+          "n": 589
+        },
+        "ta_top60_covered": {
+          "n": 37,
+          "out_of": 60,
+          "pct": 61.7
+        }
+      },
+      "unsure_excluded": {
+        "mainstream": {
+          "pct": 6.7,
+          "n": 49
+        },
+        "niche": {
+          "pct": 12.7,
+          "n": 93
+        },
+        "social_exclusive": {
+          "pct": 80.6,
+          "n": 590
+        },
+        "ta_top60_covered": {
+          "n": 37,
+          "out_of": 60,
+          "pct": 61.7
+        }
+      },
+      "social_exclusive_pp_change": 0.1
+    },
+    "italy": {
+      "ctt_n": 782,
+      "primary": {
+        "mainstream": {
+          "pct": 7.4,
+          "n": 58
+        },
+        "niche": {
+          "pct": 19.3,
+          "n": 151
+        },
+        "social_exclusive": {
+          "pct": 73.3,
+          "n": 573
+        },
+        "ta_top60_covered": {
+          "n": 48,
+          "out_of": 60,
+          "pct": 80.0
+        }
+      },
+      "unsure_excluded": {
+        "mainstream": {
+          "pct": 7.2,
+          "n": 56
+        },
+        "niche": {
+          "pct": 18.9,
+          "n": 148
+        },
+        "social_exclusive": {
+          "pct": 73.9,
+          "n": 578
+        },
+        "ta_top60_covered": {
+          "n": 47,
+          "out_of": 60,
+          "pct": 78.3
+        }
+      },
+      "social_exclusive_pp_change": 0.6
+    },
+    "switzerland": {
+      "ctt_n": 234,
+      "primary": {
+        "mainstream": {
+          "pct": 9.8,
+          "n": 23
+        },
+        "niche": {
+          "pct": 22.2,
+          "n": 52
+        },
+        "social_exclusive": {
+          "pct": 67.9,
+          "n": 159
+        },
+        "ta_top60_covered": {
+          "n": 17,
+          "out_of": 60,
+          "pct": 28.3
+        }
+      },
+      "unsure_excluded": {
+        "mainstream": {
+          "pct": 9.8,
+          "n": 23
+        },
+        "niche": {
+          "pct": 21.8,
+          "n": 51
+        },
+        "social_exclusive": {
+          "pct": 68.4,
+          "n": 160
+        },
+        "ta_top60_covered": {
+          "n": 17,
+          "out_of": 60,
+          "pct": 28.3
+        }
+      },
+      "social_exclusive_pp_change": 0.5
+    },
+    "max_abs_shift_pp": 2.1
+  },
+  "tier1": {
+    "funnel_rates": {
+      "korea": {
+        "stages": {
+          "downloaded_total": 1032,
+          "downloaded_success": 1032,
+          "analyzed_by_gemini": 500,
+          "raw_place_docs": 1350,
+          "relevant_place_docs": 1205,
+          "verified_places": 1042,
+          "unique_verified_places": 732
+        },
+        "rates_with_ci95": {
+          "extracted_to_relevant": [
+            0.8925925925925926,
+            0.8749477399345152,
+            0.9080095207504589
+          ],
+          "relevant_to_verified": [
+            0.8647302904564316,
+            0.8442565754602143,
+            0.8828859241505482
+          ],
+          "relevant_to_unique": [
+            0.6074688796680497,
+            0.5795980183191923,
+            0.6346567113727158
+          ],
+          "uploaded_to_analyzed": [
+            0.4844961240310077,
+            0.4541193190052036,
+            0.514987922525337
+          ],
+          "raw_yield_per_video": [
+            1.0,
+            0.99629146064006,
+            0.9999999999999999
+          ],
+          "unique_yield_per_video": [
+            0.7093023255813954,
+            0.680862503980046,
+            0.7361897353576536
+          ]
+        }
+      },
+      "italy": {
+        "stages": {
+          "downloaded_total": 520,
+          "downloaded_success": 518,
+          "analyzed_by_gemini": 500,
+          "raw_place_docs": 1763,
+          "relevant_place_docs": 1661,
+          "verified_places": 1477,
+          "unique_verified_places": 782
+        },
+        "rates_with_ci95": {
+          "extracted_to_relevant": [
+            0.9421440726035167,
+            0.9302540637780118,
+            0.9521114660871176
+          ],
+          "relevant_to_verified": [
+            0.8892233594220349,
+            0.8732223630883639,
+            0.9034281660953029
+          ],
+          "relevant_to_unique": [
+            0.4708007224563516,
+            0.44689127896952013,
+            0.49484491489682497
+          ],
+          "uploaded_to_analyzed": [
+            0.9652509652509652,
+            0.9457437737039062,
+            0.977908404276104
+          ],
+          "raw_yield_per_video": [
+            1.0,
+            0.9926667529726603,
+            1.0
+          ],
+          "unique_yield_per_video": [
+            1.0,
+            0.9926667529726603,
+            1.0
+          ]
+        }
+      },
+      "switzerland": {
+        "stages": {
+          "downloaded_total": null,
+          "downloaded_success": null,
+          "analyzed_by_gemini": 500,
+          "raw_place_docs": 698,
+          "relevant_place_docs": 645,
+          "verified_places": 410,
+          "unique_verified_places": 234
+        },
+        "rates_with_ci95": {
+          "extracted_to_relevant": [
+            0.9240687679083095,
+            0.9020136307579247,
+            0.9414817093360319
+          ],
+          "relevant_to_verified": [
+            0.6356589147286822,
+            0.5978177861949765,
+            0.671893708995347
+          ],
+          "relevant_to_unique": [
+            0.3627906976744186,
+            0.32659870976676386,
+            0.40060737795502344
+          ],
+          "uploaded_to_analyzed": null,
+          "raw_yield_per_video": null,
+          "unique_yield_per_video": null
+        }
+      },
+      "seoul": {
+        "stages": {
+          "downloaded_total": 1099,
+          "downloaded_success": 1095,
+          "analyzed_by_gemini": 500,
+          "raw_place_docs": 1602,
+          "relevant_place_docs": 1493,
+          "verified_places": 1351,
+          "unique_verified_places": 745
+        },
+        "rates_with_ci95": {
+          "extracted_to_relevant": [
+            0.931960049937578,
+            0.9185672338966572,
+            0.9432862152080813
+          ],
+          "relevant_to_verified": [
+            0.9048894842598795,
+            0.8889522762610043,
+            0.9187484945023379
+          ],
+          "relevant_to_unique": [
+            0.49899531145344944,
+            0.4736682322664799,
+            0.524327547458673
+          ],
+          "uploaded_to_analyzed": [
+            0.45662100456621,
+            0.4273205926495882,
+            0.48622471524045396
+          ],
+          "raw_yield_per_video": [
+            1.0,
+            0.9965167624140626,
+            0.9999999999999999
+          ],
+          "unique_yield_per_video": [
+            0.6778889899909009,
+            0.6496837110118846,
+            0.7048550097377956
+          ]
+        }
+      },
+      "rome": {
+        "stages": {
+          "downloaded_total": null,
+          "downloaded_success": null,
+          "analyzed_by_gemini": 500,
+          "raw_place_docs": 1085,
+          "relevant_place_docs": 1046,
+          "verified_places": 964,
+          "unique_verified_places": 293
+        },
+        "rates_with_ci95": {
+          "extracted_to_relevant": [
+            0.9640552995391705,
+            0.9512406283322603,
+            0.9735955742593132
+          ],
+          "relevant_to_verified": [
+            0.9216061185468452,
+            0.9037311733219575,
+            0.9363956787750882
+          ],
+          "relevant_to_unique": [
+            0.2801147227533461,
+            0.25374388113106544,
+            0.30809472208362726
+          ],
+          "uploaded_to_analyzed": null,
+          "raw_yield_per_video": null,
+          "unique_yield_per_video": null
+        }
+      },
+      "zurich": {
+        "stages": {
+          "downloaded_total": 1367,
+          "downloaded_success": 1359,
+          "analyzed_by_gemini": 500,
+          "raw_place_docs": 1198,
+          "relevant_place_docs": 1079,
+          "verified_places": 874,
+          "unique_verified_places": 292
+        },
+        "rates_with_ci95": {
+          "extracted_to_relevant": [
+            0.9006677796327212,
+            0.8824283742505582,
+            0.9163458675217292
+          ],
+          "relevant_to_verified": [
+            0.8100092678405931,
+            0.7855180237215531,
+            0.8323009511158137
+          ],
+          "relevant_to_unique": [
+            0.2706209453197405,
+            0.2449601549876877,
+            0.29790921340618887
+          ],
+          "uploaded_to_analyzed": [
+            0.36791758646063283,
+            0.34268437700648113,
+            0.39389540072448626
+          ],
+          "raw_yield_per_video": [
+            0.6393562545720556,
+            0.61354335138659,
+            0.6643881318994249
+          ],
+          "unique_yield_per_video": [
+            0.21360643745427946,
+            0.1926980520813195,
+            0.23611992321277595
+          ]
+        }
+      }
+    },
+    "distinct_ta_top60": {
+      "seoul": {
+        "mainstream_records": 96,
+        "mainstream_destinations": 96,
+        "distinct_top60_entries": 43,
+        "avg_records_per_entry": 2.2325581395348837,
+        "avg_destinations_per_entry": 2.2325581395348837,
+        "distinct_rank_values_top60": [
+          3,
+          4,
+          5,
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          26,
+          28,
+          29,
+          30,
+          31,
+          32,
+          34,
+          35,
+          37,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          53,
+          54,
+          55,
+          56,
+          58,
+          60
+        ],
+        "concentration_table": {
+          "32": 8,
+          "28": 7,
+          "6": 6,
+          "19": 5,
+          "60": 4,
+          "42": 4,
+          "18": 4,
+          "13": 4,
+          "55": 3,
+          "26": 3,
+          "23": 3,
+          "50": 2,
+          "47": 2,
+          "58": 2,
+          "41": 2,
+          "45": 2,
+          "3": 2,
+          "48": 2,
+          "34": 2,
+          "40": 2,
+          "12": 2,
+          "30": 2,
+          "15": 2,
+          "5": 2,
+          "10": 1,
+          "31": 1,
+          "35": 1,
+          "46": 1,
+          "54": 1,
+          "44": 1,
+          "56": 1,
+          "14": 1,
+          "29": 1,
+          "4": 1,
+          "20": 1,
+          "49": 1,
+          "17": 1,
+          "21": 1,
+          "53": 1,
+          "8": 1,
+          "37": 1,
+          "43": 1,
+          "16": 1
+        }
+      },
+      "rome": {
+        "mainstream_records": 50,
+        "mainstream_destinations": 50,
+        "distinct_top60_entries": 30,
+        "avg_records_per_entry": 1.6666666666666667,
+        "avg_destinations_per_entry": 1.6666666666666667,
+        "distinct_rank_values_top60": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          20,
+          21,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          30,
+          31,
+          46,
+          47,
+          53,
+          58,
+          59
+        ],
+        "concentration_table": {
+          "15": 5,
+          "2": 5,
+          "5": 3,
+          "14": 3,
+          "3": 3,
+          "23": 2,
+          "9": 2,
+          "4": 2,
+          "6": 2,
+          "11": 2,
+          "10": 2,
+          "12": 1,
+          "28": 1,
+          "7": 1,
+          "1": 1,
+          "24": 1,
+          "53": 1,
+          "21": 1,
+          "46": 1,
+          "27": 1,
+          "13": 1,
+          "26": 1,
+          "20": 1,
+          "25": 1,
+          "59": 1,
+          "31": 1,
+          "30": 1,
+          "47": 1,
+          "58": 1,
+          "16": 1
+        }
+      },
+      "zurich": {
+        "mainstream_records": 40,
+        "mainstream_destinations": 40,
+        "distinct_top60_entries": 27,
+        "avg_records_per_entry": 1.4814814814814814,
+        "avg_destinations_per_entry": 1.4814814814814814,
+        "distinct_rank_values_top60": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19,
+          21,
+          25,
+          26,
+          27,
+          35,
+          37,
+          40,
+          41,
+          42,
+          50,
+          52,
+          55,
+          57
+        ],
+        "concentration_table": {
+          "2": 4,
+          "7": 4,
+          "4": 3,
+          "6": 3,
+          "14": 2,
+          "40": 2,
+          "17": 2,
+          "42": 1,
+          "5": 1,
+          "19": 1,
+          "13": 1,
+          "55": 1,
+          "37": 1,
+          "15": 1,
+          "52": 1,
+          "25": 1,
+          "8": 1,
+          "26": 1,
+          "16": 1,
+          "27": 1,
+          "57": 1,
+          "10": 1,
+          "35": 1,
+          "1": 1,
+          "21": 1,
+          "50": 1,
+          "41": 1
+        }
+      }
+    }
+  },
+  "tier2": {
+    "chi_square_categories": {
+      "table": {
+        "korea": {
+          "Cultural Experience": 120,
+          "Entertainment": 90,
+          "Nature": 194,
+          "Food": 183,
+          "Shopping": 38,
+          "Cafe": 66,
+          "Nightlife": 12,
+          "Accommodation": 22
+        },
+        "italy": {
+          "Cultural Experience": 384,
+          "Entertainment": 15,
+          "Nature": 104,
+          "Food": 195,
+          "Shopping": 17,
+          "Cafe": 24,
+          "Nightlife": 6,
+          "Accommodation": 29
+        },
+        "switzerland": {
+          "Cultural Experience": 54,
+          "Entertainment": 15,
+          "Nature": 123,
+          "Food": 27,
+          "Shopping": 3,
+          "Cafe": 1,
+          "Nightlife": 1,
+          "Accommodation": 7
+        },
+        "seoul": {
+          "Cultural Experience": 147,
+          "Entertainment": 81,
+          "Nature": 68,
+          "Food": 229,
+          "Shopping": 98,
+          "Cafe": 85,
+          "Nightlife": 21,
+          "Accommodation": 5
+        },
+        "rome": {
+          "Cultural Experience": 172,
+          "Entertainment": 4,
+          "Nature": 14,
+          "Food": 60,
+          "Shopping": 20,
+          "Cafe": 7,
+          "Nightlife": 8,
+          "Accommodation": 7
+        },
+        "zurich": {
+          "Cultural Experience": 62,
+          "Entertainment": 25,
+          "Nature": 46,
+          "Food": 98,
+          "Shopping": 16,
+          "Cafe": 13,
+          "Nightlife": 8,
+          "Accommodation": 13
+        }
+      },
+      "chi2": 822.5326727541024,
+      "p_value": 4.049653247916903e-150,
+      "df": 35,
+      "cramers_v": 0.23273900907528916,
+      "n": 3037
+    },
+    "js_divergence_per_city": {
+      "seoul": {
+        "ctc_distribution": {
+          "Cultural Experience": 0.16551724137931034,
+          "Entertainment": 0.12413793103448276,
+          "Nature": 0.2675862068965517,
+          "Food": 0.2524137931034483,
+          "Shopping": 0.05241379310344828,
+          "Cafe": 0.0910344827586207,
+          "Nightlife": 0.016551724137931035,
+          "Accommodation": 0.030344827586206897
+        },
+        "ta_distribution": {
+          "Cultural Experience": 0.47368421052631576,
+          "Entertainment": 0.007518796992481203,
+          "Nature": 0.21804511278195488,
+          "Food": 0.0,
+          "Shopping": 0.3007518796992481,
+          "Cafe": 0.0,
+          "Nightlife": 0.0,
+          "Accommodation": 0.0
+        },
+        "js_divergence_bits": 0.3675169433007942,
+        "ctc_total": 725,
+        "ta_mappable": 133,
+        "ta_other_unmapped": 77
+      },
+      "rome": {
+        "ctc_distribution": {
+          "Cultural Experience": 0.49612403100775193,
+          "Entertainment": 0.01937984496124031,
+          "Nature": 0.1343669250645995,
+          "Food": 0.25193798449612403,
+          "Shopping": 0.021963824289405683,
+          "Cafe": 0.031007751937984496,
+          "Nightlife": 0.007751937984496124,
+          "Accommodation": 0.037467700258397935
+        },
+        "ta_distribution": {
+          "Cultural Experience": 0.7585227272727273,
+          "Entertainment": 0.002840909090909091,
+          "Nature": 0.08238636363636363,
+          "Food": 0.0,
+          "Shopping": 0.11931818181818182,
+          "Cafe": 0.0,
+          "Nightlife": 0.036931818181818184,
+          "Accommodation": 0.0
+        },
+        "js_divergence_bits": 0.22374838410913095,
+        "ctc_total": 774,
+        "ta_mappable": 352,
+        "ta_other_unmapped": 234
+      },
+      "zurich": {
+        "ctc_distribution": {
+          "Cultural Experience": 0.23376623376623376,
+          "Entertainment": 0.06493506493506493,
+          "Nature": 0.5324675324675324,
+          "Food": 0.11688311688311688,
+          "Shopping": 0.012987012987012988,
+          "Cafe": 0.004329004329004329,
+          "Nightlife": 0.004329004329004329,
+          "Accommodation": 0.030303030303030304
+        },
+        "ta_distribution": {
+          "Cultural Experience": 0.544,
+          "Entertainment": 0.016,
+          "Nature": 0.12,
+          "Food": 0.0,
+          "Shopping": 0.256,
+          "Cafe": 0.0,
+          "Nightlife": 0.064,
+          "Accommodation": 0.0
+        },
+        "js_divergence_bits": 0.354184875813334,
+        "ctc_total": 231,
+        "ta_mappable": 125,
+        "ta_other_unmapped": 99
+      }
+    },
+    "social_exclusivity_test": {
+      "p1": 0.785234899328859,
+      "p2": 0.5324232081911263,
+      "diff": 0.2528116911377327,
+      "ci95_lo": 0.18851836660962196,
+      "ci95_hi": 0.3171050156658435,
+      "z": 8.111860032487494,
+      "p_value": 4.440892098500626e-16,
+      "seoul_pct": 78.52348993288591,
+      "rome_pct": 53.24232081911263,
+      "seoul_ci95": [
+        75.43226142687676,
+        81.32207488742227
+      ],
+      "rome_ci95": [
+        47.52422755916794,
+        58.87649559974797
+      ]
+    },
+    "gini_top_k": {
+      "korea": {
+        "n_unique_places": 732,
+        "n_video_records": 1042,
+        "gini": 0.27438826133014493,
+        "top_k_concentration": {
+          "10": 0.1362763915547025,
+          "20": 0.190978886756238,
+          "50": 0.2821497120921305
+        }
+      },
+      "italy": {
+        "n_unique_places": 782,
+        "n_video_records": 1477,
+        "gini": 0.40363233692405465,
+        "top_k_concentration": {
+          "10": 0.12999322951929587,
+          "20": 0.1943127962085308,
+          "50": 0.3182125930941097
+        }
+      },
+      "switzerland": {
+        "n_unique_places": 234,
+        "n_video_records": 410,
+        "gini": 0.3788826349801959,
+        "top_k_concentration": {
+          "10": 0.2682926829268293,
+          "20": 0.36829268292682926,
+          "50": 0.5365853658536586
+        }
+      },
+      "seoul": {
+        "n_unique_places": 745,
+        "n_video_records": 1351,
+        "gini": 0.412943929179976,
+        "top_k_concentration": {
+          "10": 0.1998519615099926,
+          "20": 0.27609178386380456,
+          "50": 0.3930421909696521
+        }
+      },
+      "rome": {
+        "n_unique_places": 293,
+        "n_video_records": 964,
+        "gini": 0.6208205287978135,
+        "top_k_concentration": {
+          "10": 0.4284232365145228,
+          "20": 0.5373443983402489,
+          "50": 0.6815352697095436
+        }
+      },
+      "zurich": {
+        "n_unique_places": 292,
+        "n_video_records": 874,
+        "gini": 0.5918466505752171,
+        "top_k_concentration": {
+          "10": 0.3718535469107552,
+          "20": 0.4954233409610984,
+          "50": 0.6762013729977117
+        }
+      }
+    }
+  },
+  "match_audit_legacy": {
+    "mode": "full_agent_verdicts_with_human_validation_subset",
+    "dedup_key": [
+      "dataset",
+      "ctt_name",
+      "ta_name"
+    ],
+    "population_size": 753,
+    "better_ta_rematch_n": 61,
+    "agent_verdict_counts": {
+      "correct": 638,
+      "unsure": 16,
+      "wrong": 33,
+      "partial": 66
+    },
+    "agent_correct_or_partial": 704,
+    "agent_wrong": 33,
+    "agent_unsure": 16,
+    "cleaning": {
+      "source_file": "ta_ctt_sanitized_matches_rescued.json",
+      "verdict_file": "ta_match_agent_verdicts_full.json",
+      "lenient_file": "ta_ctt_sanitized_matches_agent_lenient.json",
+      "strict_file": "ta_ctt_sanitized_matches_agent_strict.json",
+      "definition": {
+        "lenient": "drops agent wrong matches only; keeps correct, partial, and unsure",
+        "strict": "drops agent wrong and unsure matches; keeps correct and partial"
+      },
+      "unique_verdict_counts": {
+        "correct": 638,
+        "unsure": 16,
+        "wrong": 33,
+        "partial": 66
+      },
+      "source_row_verdict_counts": {
+        "correct": 664,
+        "wrong": 33,
+        "partial": 66,
+        "unsure": 17
+      },
+      "dataset_source_rows": {
+        "seoul": 168,
+        "rome": 138,
+        "zurich": 73,
+        "korea": 118,
+        "italy": 220,
+        "switzerland": 63
+      },
+      "dataset_lenient_rows": {
+        "seoul": 160,
+        "rome": 137,
+        "zurich": 64,
+        "korea": 118,
+        "italy": 209,
+        "switzerland": 59
+      },
+      "dataset_strict_rows": {
+        "seoul": 156,
+        "rome": 131,
+        "zurich": 63,
+        "korea": 118,
+        "italy": 204,
+        "switzerland": 58
+      },
+      "dataset_rows_dropped_lenient": {
+        "seoul": 8,
+        "rome": 1,
+        "zurich": 9,
+        "korea": 0,
+        "italy": 11,
+        "switzerland": 4
+      },
+      "dataset_rows_dropped_strict": {
+        "seoul": 12,
+        "rome": 7,
+        "zurich": 10,
+        "korea": 0,
+        "italy": 16,
+        "switzerland": 5
+      }
+    },
+    "human_validation": {
+      "labelled_n": 160,
+      "counts": {
+        "correct": 129,
+        "wrong": 17,
+        "partial": 12,
+        "unsure": 2
+      },
+      "exact_precision": {
+        "pct": 81.6,
+        "ci_lo": 74.9,
+        "ci_hi": 86.9,
+        "n": 129,
+        "denom": 158
+      },
+      "correct_or_partial_precision": {
+        "pct": 89.2,
+        "ci_lo": 83.4,
+        "ci_hi": 93.2,
+        "n": 141,
+        "denom": 158
+      },
+      "agent_human_exact_agreement_n": 156,
+      "agent_human_exact_agreement_pct": 97.5
+    }
+  },
+  "cross_platform_legacy": {
+    "seoul": {
+      "ta": {
+        "social_exclusive_pct": 61.07382550335571,
+        "n": 745,
+        "ref_set_size": 210
+      },
+      "gmaps": {
+        "social_exclusive_pct": 90.73825503355705,
+        "n": 745,
+        "ref_set_size": 138
+      }
+    },
+    "rome": {
+      "ta": {
+        "social_exclusive_pct": 46.75767918088737,
+        "n": 293,
+        "ref_set_size": 586
+      },
+      "gmaps": {
+        "social_exclusive_pct": 88.05460750853243,
+        "n": 293,
+        "ref_set_size": 133
+      }
+    },
+    "zurich": {
+      "ta": {
+        "social_exclusive_pct": 40.41095890410959,
+        "n": 292,
+        "ref_set_size": 224
+      },
+      "gmaps": {
+        "social_exclusive_pct": 83.9041095890411,
+        "n": 292,
+        "ref_set_size": 132
+      }
+    }
+  },
+  "cost_tier_concentration": {
+    "korea": {
+      "k": 42,
+      "n": 732,
+      "share_pct": 5.737704918032787,
+      "ci95": [
+        4.272634569466695,
+        7.6649177072797645
+      ]
+    },
+    "italy": {
+      "k": 70,
+      "n": 782,
+      "share_pct": 8.951406649616368,
+      "ci95": [
+        7.145994447857255,
+        11.15813766506993
+      ]
+    },
+    "switzerland": {
+      "k": 48,
+      "n": 234,
+      "share_pct": 20.512820512820515,
+      "ci95": [
+        15.835275002775584,
+        26.142881083108254
+      ]
+    },
+    "seoul": {
+      "k": 55,
+      "n": 745,
+      "share_pct": 7.382550335570469,
+      "ci95": [
+        5.715606318115075,
+        9.486738247579282
+      ]
+    },
+    "rome": {
+      "k": 29,
+      "n": 293,
+      "share_pct": 9.897610921501707,
+      "ci95": [
+        6.979984328263959,
+        13.853176600934008
+      ]
+    },
+    "zurich": {
+      "k": 59,
+      "n": 292,
+      "share_pct": 20.205479452054796,
+      "ci95": [
+        16.000518247319782,
+        25.184195790525987
+      ]
+    }
+  }
+}

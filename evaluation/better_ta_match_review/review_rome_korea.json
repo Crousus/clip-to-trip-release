@@ -1,0 +1,175 @@
+{
+  "dataset_group": "rome_korea",
+  "rows": [
+    {
+      "index": 159,
+      "dataset": "rome",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "190121",
+      "recommended_ta_name": "Piazza Navona",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Piazza Navona, and the TA entry is the same place."
+    },
+    {
+      "index": 204,
+      "dataset": "rome",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "2154770",
+      "recommended_ta_name": "Roman Forum",
+      "recommended_verdict": "partial",
+      "reason": "No TA entry for Parco archeologico del Colosseo; Roman Forum remains a partial component match."
+    },
+    {
+      "index": 214,
+      "dataset": "rome",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "9559380",
+      "recommended_ta_name": "Largo Gaetana Agnesi",
+      "recommended_verdict": "partial",
+      "reason": "It is a nearby Colosseum viewpoint, closer in intent to Ponte degli Annibaldi than the Colosseum itself."
+    },
+    {
+      "index": 227,
+      "dataset": "rome",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "192284",
+      "recommended_ta_name": "Piazza di Trevi",
+      "recommended_verdict": "partial",
+      "reason": "Hotel Fontana sits on Piazza di Trevi; the piazza is a broader containing area than the fountain."
+    },
+    {
+      "index": 234,
+      "dataset": "rome",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "190997",
+      "recommended_ta_name": "Piazza Venezia",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Piazza Venezia, and the TA entry is the same place."
+    },
+    {
+      "index": 267,
+      "dataset": "rome",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "243035",
+      "recommended_ta_name": "Villa Doria Pamphilj",
+      "recommended_verdict": "unsure",
+      "reason": "The TA name conflicts, but its address and description point to Galleria Doria Pamphilj."
+    },
+    {
+      "index": 274,
+      "dataset": "rome",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "197717",
+      "recommended_ta_name": "Spanish Steps",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Spanish Steps, and this TA entry is the same place."
+    },
+    {
+      "index": 279,
+      "dataset": "rome",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "2345994",
+      "recommended_ta_name": "Museos Vaticanos",
+      "recommended_verdict": "partial",
+      "reason": "No Vatican City-wide TA entry is present; Vatican Museums is only a component of the assigned place."
+    },
+    {
+      "index": 371,
+      "dataset": "korea",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "592495",
+      "recommended_ta_name": "Sea Life Coex Seoul Aquarium",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is COEX Aquarium, matching the Sea Life Coex Seoul Aquarium TA entry."
+    },
+    {
+      "index": 385,
+      "dataset": "korea",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "3805607",
+      "recommended_ta_name": "Gyeongju Historic Area",
+      "recommended_verdict": "partial",
+      "reason": "This broader historic-area entry fits the Gyeongju historical-sites assignment better than one tomb complex."
+    },
+    {
+      "index": 403,
+      "dataset": "korea",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "1766551",
+      "recommended_ta_name": "Ssamzigil",
+      "recommended_verdict": "partial",
+      "reason": "Hide and Seek is assigned inside Ssamziegil, making Ssamzigil a stronger broader containing match."
+    },
+    {
+      "index": 421,
+      "dataset": "korea",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "8842556",
+      "recommended_ta_name": "Lotte World Tower & Mall",
+      "recommended_verdict": "partial",
+      "reason": "The cinema is at the Lotte World Tower/Mall complex; no exact cinema TA entry is present."
+    },
+    {
+      "index": 423,
+      "dataset": "korea",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "324891",
+      "recommended_ta_name": "Lotte World",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Lotte World, and this TA entry is the same attraction complex."
+    },
+    {
+      "index": 427,
+      "dataset": "korea",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "1169465",
+      "recommended_ta_name": "N Seoul Tower",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is N Seoul Tower, and the current TA entry matches it exactly."
+    },
+    {
+      "index": 451,
+      "dataset": "korea",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "12318661",
+      "recommended_ta_name": "Songdo Skywalk",
+      "recommended_verdict": "correct",
+      "reason": "Songdo Cloud Trails appears to refer to the Songdo Skywalk attraction."
+    },
+    {
+      "index": 464,
+      "dataset": "korea",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "2344546",
+      "recommended_ta_name": "Shinsegae Dept. Store Centum City",
+      "recommended_verdict": "partial",
+      "reason": "Zooraji is inside Shinsegae Centum City; the department-store entry is a broader containing match."
+    },
+    {
+      "index": 470,
+      "dataset": "korea",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "1458553",
+      "recommended_ta_name": "Haeundae Beach",
+      "recommended_verdict": "partial",
+      "reason": "Assigned Maps place is broad Haeundae; Haeundae Beach is a better area match than the aquarium."
+    }
+  ]
+}

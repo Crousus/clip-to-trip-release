@@ -1,0 +1,90 @@
+{
+  "rule": "verified_strict := confidence == 'high' AND location_enrichment.geometry is not None",
+  "rule_alt": "verified_strict_or_medium := confidence in {'high','medium'} AND location_enrichment.geometry is not None",
+  "datasets": [
+    {
+      "total_places": 1373,
+      "legacy_verified": 1080,
+      "strict_verified": 1053,
+      "strict_or_medium": 1113,
+      "confidence_breakdown": {
+        "high": 1053,
+        "medium": 60,
+        "low": 1,
+        "missing": 259
+      },
+      "dataset": "Korea",
+      "collection": "places_korea_v2"
+    },
+    {
+      "total_places": 1772,
+      "legacy_verified": 1527,
+      "strict_verified": 1484,
+      "strict_or_medium": 1624,
+      "confidence_breakdown": {
+        "high": 1484,
+        "medium": 140,
+        "low": 56,
+        "missing": 92
+      },
+      "dataset": "Italy",
+      "collection": "places_italy"
+    },
+    {
+      "total_places": 842,
+      "legacy_verified": 478,
+      "strict_verified": 529,
+      "strict_or_medium": 718,
+      "confidence_breakdown": {
+        "high": 529,
+        "medium": 189,
+        "low": 35,
+        "missing": 89
+      },
+      "dataset": "Switzerland",
+      "collection": "places_switzerland"
+    },
+    {
+      "total_places": 1660,
+      "legacy_verified": 1398,
+      "strict_verified": 1403,
+      "strict_or_medium": 1508,
+      "confidence_breakdown": {
+        "high": 1403,
+        "medium": 105,
+        "low": 13,
+        "missing": 139
+      },
+      "dataset": "Seoul",
+      "collection": "places_seoul"
+    },
+    {
+      "total_places": 2041,
+      "legacy_verified": 1703,
+      "strict_verified": 1718,
+      "strict_or_medium": 1819,
+      "confidence_breakdown": {
+        "high": 1718,
+        "medium": 101,
+        "low": 147,
+        "missing": 75
+      },
+      "dataset": "Rome",
+      "collection": "places_rome"
+    },
+    {
+      "total_places": 1218,
+      "legacy_verified": 867,
+      "strict_verified": 884,
+      "strict_or_medium": 1113,
+      "confidence_breakdown": {
+        "high": 884,
+        "medium": 229,
+        "low": 21,
+        "missing": 84
+      },
+      "dataset": "Zurich",
+      "collection": "places_zurich"
+    }
+  ]
+}

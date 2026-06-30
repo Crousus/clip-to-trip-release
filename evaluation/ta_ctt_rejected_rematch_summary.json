@@ -1,0 +1,164 @@
+{
+  "metadata": {
+    "generated_at": "2026-06-05T12:17:58.578775+00:00",
+    "source_review_file": "/home/johannes/projects/thesis-paper/planning/ta_ctt_sanitized_match_review.json",
+    "canonical_outputs_untouched": true,
+    "note": "Strict second-pass scan for better TA candidates among rejected false positives. rescue_accept rows are intended as usable; rescue_review rows remain manual-only.",
+    "rule_version": "strict-v2-commercial-guard"
+  },
+  "datasets": {
+    "seoul": {
+      "scope": "city",
+      "rejected_input_n": 149,
+      "rematch_decision_counts": {
+        "no_rescue": 131,
+        "rescue_review": 3,
+        "rescue_accept": 15
+      },
+      "rescue_accept_by_tier_current_rank": {
+        "mainstream": 10,
+        "niche": 4,
+        "social_exclusive": 1
+      },
+      "working_rescued_match_n": 168,
+      "working_rescued_tier_counts_current_rank": {
+        "mainstream": 72,
+        "niche": 93,
+        "social_exclusive": 580
+      },
+      "working_rescued_tier_pcts_current_rank": {
+        "mainstream": 9.7,
+        "niche": 12.5,
+        "social_exclusive": 77.9
+      }
+    },
+    "rome": {
+      "scope": "city",
+      "review_method": "llm_direct_candidate_review",
+      "reviewed_input_n": 293,
+      "rejected_input_n": 158,
+      "rematch_decision_counts": {
+        "llm_match": 135,
+        "llm_no_match": 158
+      },
+      "rescue_accept_by_tier_current_rank": {
+        "mainstream": 48,
+        "niche": 56,
+        "social_exclusive": 31
+      },
+      "working_rescued_match_n": 135,
+      "working_rescued_tier_counts_current_rank": {
+        "mainstream": 48,
+        "niche": 56,
+        "social_exclusive": 189
+      },
+      "working_rescued_tier_pcts_current_rank": {
+        "mainstream": 16.4,
+        "niche": 19.1,
+        "social_exclusive": 64.5
+      },
+      "confidence_counts": {
+        "high": 115,
+        "medium": 20
+      },
+      "raw_algorithm_replaced_match_n": 42,
+      "raw_algorithm_unmatched_rescued_n": 5,
+      "raw_algorithm_matched_rejected_n": 98
+    },
+    "zurich": {
+      "scope": "city",
+      "rejected_input_n": 110,
+      "rematch_decision_counts": {
+        "no_rescue": 106,
+        "rescue_accept": 3,
+        "rescue_review": 1
+      },
+      "rescue_accept_by_tier_current_rank": {
+        "mainstream": 2,
+        "niche": 1,
+        "social_exclusive": 0
+      },
+      "working_rescued_match_n": 73,
+      "working_rescued_tier_counts_current_rank": {
+        "mainstream": 38,
+        "niche": 33,
+        "social_exclusive": 221
+      },
+      "working_rescued_tier_pcts_current_rank": {
+        "mainstream": 13.0,
+        "niche": 11.3,
+        "social_exclusive": 75.7
+      }
+    },
+    "korea": {
+      "scope": "country",
+      "rejected_input_n": 43,
+      "rematch_decision_counts": {
+        "no_rescue": 35,
+        "rescue_accept": 8
+      },
+      "rescue_accept_by_tier_current_rank": {
+        "mainstream": 5,
+        "niche": 3,
+        "social_exclusive": 0
+      },
+      "working_rescued_match_n": 118,
+      "working_rescued_tier_counts_current_rank": {
+        "mainstream": 37,
+        "niche": 59,
+        "social_exclusive": 636
+      },
+      "working_rescued_tier_pcts_current_rank": {
+        "mainstream": 5.1,
+        "niche": 8.1,
+        "social_exclusive": 86.9
+      }
+    },
+    "italy": {
+      "scope": "country",
+      "rejected_input_n": 105,
+      "rematch_decision_counts": {
+        "no_rescue": 105
+      },
+      "rescue_accept_by_tier_current_rank": {
+        "mainstream": 0,
+        "niche": 0,
+        "social_exclusive": 0
+      },
+      "working_rescued_match_n": 220,
+      "working_rescued_tier_counts_current_rank": {
+        "mainstream": 50,
+        "niche": 82,
+        "social_exclusive": 650
+      },
+      "working_rescued_tier_pcts_current_rank": {
+        "mainstream": 6.4,
+        "niche": 10.5,
+        "social_exclusive": 83.1
+      }
+    },
+    "switzerland": {
+      "scope": "country",
+      "rejected_input_n": 11,
+      "rematch_decision_counts": {
+        "no_rescue": 11
+      },
+      "rescue_accept_by_tier_current_rank": {
+        "mainstream": 0,
+        "niche": 0,
+        "social_exclusive": 0
+      },
+      "working_rescued_match_n": 63,
+      "working_rescued_tier_counts_current_rank": {
+        "mainstream": 19,
+        "niche": 28,
+        "social_exclusive": 187
+      },
+      "working_rescued_tier_pcts_current_rank": {
+        "mainstream": 8.1,
+        "niche": 12.0,
+        "social_exclusive": 79.9
+      }
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "verdicts": [
+    {
+      "index": 30,
+      "ctt_name": "Incheon International Airport (인천국제공항)",
+      "ta_name": "Incheon Airport Transit Tour",
+      "verdict": "wrong",
+      "reason": "Airport itself vs a transit tour product; different entity types."
+    },
+    {
+      "index": 31,
+      "ctt_name": "Incheon Airport Food Court (인천공항 푸드코트)",
+      "ta_name": "Incheon Airport Transit Tour",
+      "verdict": "wrong",
+      "reason": "Food court inside airport vs a tour product; different entities."
+    },
+    {
+      "index": 32,
+      "ctt_name": "Bangju Church",
+      "ta_name": "Bangju Church",
+      "verdict": "correct",
+      "reason": "Identical name, same category, 28 m, fuzzy=100."
+    },
+    {
+      "index": 33,
+      "ctt_name": "마초쉐프 천안점 (Macho Chef Cheonan Branch)",
+      "ta_name": "Arario Gallery",
+      "verdict": "wrong",
+      "reason": "Restaurant vs art gallery; different entity types, fuzzy=21."
+    },
+    {
+      "index": 34,
+      "ctt_name": "Wondae-ri Birch Forest",
+      "ta_name": "Wondaeri Birch Forest",
+      "verdict": "correct",
+      "reason": "Same forest, minor romanization difference, fuzzy=100."
+    },
+    {
+      "index": 35,
+      "ctt_name": "Koreana Hotel",
+      "ta_name": "I Love Seoul Tour",
+      "verdict": "wrong",
+      "reason": "Hotel vs tour company; co-located but different businesses."
+    },
+    {
+      "index": 36,
+      "ctt_name": "Hyuhuam Hermitage",
+      "ta_name": "Hyuhyuam",
+      "verdict": "correct",
+      "reason": "Same hermitage site; CTT adds descriptor, same cultural category, 20 m."
+    },
+    {
+      "index": 37,
+      "ctt_name": "Gyeongbokgung Palace",
+      "ta_name": "Here Korea Travel",
+      "verdict": "wrong",
+      "reason": "Famous palace vs a tour company operating near it."
+    },
+    {
+      "index": 38,
+      "ctt_name": "168 Stairs and Monorail",
+      "ta_name": "Choryang Story The Way",
+      "verdict": "partial",
+      "reason": "168 Stairs are a feature within the Choryang Story walking trail; overlapping but not identical."
+    },
+    {
+      "index": 39,
+      "ctt_name": "Handam Coastal Walking Path",
+      "ta_name": "Handam Coastal Trail",
+      "verdict": "correct",
+      "reason": "Same trail; path vs trail wording difference only, same location."
+    },
+    {
+      "index": 40,
+      "ctt_name": "St. Isidore Farm",
+      "ta_name": "Isidore Farm",
+      "verdict": "correct",
+      "reason": "Same farm; CTT adds 'St.' prefix, fuzzy=89, 73 m."
+    },
+    {
+      "index": 41,
+      "ctt_name": "우유부단 (U-U-Boo-Dan)",
+      "ta_name": "Isidore Farm",
+      "verdict": "wrong",
+      "reason": "Dairy cafe co-located at farm vs the farm itself; different businesses."
+    },
+    {
+      "index": 42,
+      "ctt_name": "Seongsu-dong Cafe Street",
+      "ta_name": "Jeongja-dong Cafe Street",
+      "verdict": "wrong",
+      "reason": "Different cafe streets 20 km apart; fuzzy matched on shared suffix only."
+    },
+    {
+      "index": 43,
+      "ctt_name": "Walking near Yeongdo at sunset",
+      "ta_name": "Yeongdodaegyo Bridge",
+      "verdict": "partial",
+      "reason": "Generic Yeongdo area walk vs specific bridge; overlapping area but not same entity."
+    },
+    {
+      "index": 44,
+      "ctt_name": "술이야 (Suliya)",
+      "ta_name": "Yeongdodaegyo Bridge",
+      "verdict": "wrong",
+      "reason": "Restaurant vs a bridge; different entity types entirely."
+    }
+  ]
+}

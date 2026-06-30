@@ -1,0 +1,5365 @@
+{
+  "meta": {
+    "n_wrong": 38
+  },
+  "rows": [
+    {
+      "index": 1,
+      "dataset": "korea",
+      "ctt_name": "탐복 (Tambok)",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Sinchon Food&drinking Tour",
+        "ranking": 305
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Anmok Beach",
+          "ta_id": "12526841",
+          "ranking": 298,
+          "ta_category": "Nature",
+          "ta_address": "286 Gyeonso-Dong, Gangneung, Gangwon-do South Korea",
+          "fuzzy": 50.0,
+          "distance_m": 178745.2
+        },
+        {
+          "ta_name": "Samcheonggak",
+          "ta_id": "502576",
+          "ranking": 206,
+          "ta_category": "Other",
+          "ta_address": "3, Daesagwan-ro, Seongbuk-gu, Seoul 02822 South Korea",
+          "fuzzy": 38.1,
+          "distance_m": 6215.3
+        },
+        {
+          "ta_name": "Gatbawi Rock",
+          "ta_id": "7622561",
+          "ranking": 442,
+          "ta_category": "Other",
+          "ta_address": "Yonghae-dong, Mokpo, Jeollanam-do South Korea",
+          "fuzzy": 38.1,
+          "distance_m": 310759.5
+        },
+        {
+          "ta_name": "Itaewon",
+          "ta_id": "2571660",
+          "ranking": 73,
+          "ta_category": "Other",
+          "ta_address": "Itaewon-dong, Yongsan-gu, Seoul South Korea",
+          "fuzzy": 37.5,
+          "distance_m": 5671.1
+        },
+        {
+          "ta_name": "Hamdeok Beach",
+          "ta_id": "550694",
+          "ranking": 38,
+          "ta_category": "Nature",
+          "ta_address": "Sinbuk-ro, Jocheon-eup, Jeju, Jeju Island South Korea",
+          "fuzzy": 36.4,
+          "distance_m": 446831.0
+        },
+        {
+          "ta_name": "Jejumok Gwana",
+          "ta_id": "3805456",
+          "ranking": 523,
+          "ta_category": "Cultural Experience",
+          "ta_address": "25, Gwandeok-ro, Jeju, Jeju Island 63166 South Korea",
+          "fuzzy": 36.4,
+          "distance_m": 451071.6
+        },
+        {
+          "ta_name": "Moak Mountain",
+          "ta_id": "3767457",
+          "ranking": 586,
+          "ta_category": "Other",
+          "ta_address": "Jeonju, Jeollabuk-do South Korea",
+          "fuzzy": 36.4,
+          "distance_m": 203546.1
+        },
+        {
+          "ta_name": "Seoul Central Mosque",
+          "ta_id": "3901265",
+          "ranking": 279,
+          "ta_category": "Cultural Experience",
+          "ta_address": "30-39, Usadan-ro 10-gil, Yongsan-gu, Seoul 04407 South Korea",
+          "fuzzy": 34.5,
+          "distance_m": 6007.2
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Sinchon Food&drinking Tour",
+          "ta_id": "553246",
+          "ranking": 305,
+          "ta_category": "Other",
+          "ta_address": "Seoul South Korea",
+          "fuzzy": 11.4,
+          "distance_m": 142.3
+        },
+        {
+          "ta_name": "Gyeongui Line Forest",
+          "ta_id": "12202187",
+          "ranking": 330,
+          "ta_category": "Nature",
+          "ta_address": "50-4, Wausan-ro 35-gil, Mapo-gu, Seoul 04052 South Korea",
+          "fuzzy": 20.7,
+          "distance_m": 646.0
+        },
+        {
+          "ta_name": "Real Escape Challenge - Hongdae",
+          "ta_id": "9715906",
+          "ranking": 465,
+          "ta_category": "Other",
+          "ta_address": "21, Wausan-ro 27-gil, Mapo-gu 4f, Seoul 04054 South Korea",
+          "fuzzy": 15.8,
+          "distance_m": 782.8
+        },
+        {
+          "ta_name": "Ewha Womans University",
+          "ta_id": "1862191",
+          "ranking": 107,
+          "ta_category": "Other",
+          "ta_address": "52, Ewhayeodae-gil, Seodaemun-gu, Seoul 03760 South Korea",
+          "fuzzy": 12.9,
+          "distance_m": 963.8
+        },
+        {
+          "ta_name": "Hongik University Street",
+          "ta_id": "1958940",
+          "ranking": 25,
+          "ta_category": "Other",
+          "ta_address": "Seogyo-dong, Seoul South Korea",
+          "fuzzy": 18.2,
+          "distance_m": 1036.3
+        },
+        {
+          "ta_name": "Seoul Pub Crawl",
+          "ta_id": "10403831",
+          "ranking": 480,
+          "ta_category": "Nightlife",
+          "ta_address": "Seoul South Korea",
+          "fuzzy": 25.0,
+          "distance_m": 1221.8
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "dataset": "korea",
+      "ctt_name": "꼬숑 돈가스 (Cochon Tonkatsu)",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Sinchon Food&drinking Tour",
+        "ranking": 305
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Cheonmachong Tomb",
+          "ta_id": "2092991",
+          "ranking": 111,
+          "ta_category": "Cultural Experience",
+          "ta_address": "89-2, Hwangnam-dong, Gyeongju, Gyeongsangbuk-do South Korea",
+          "fuzzy": 46.2,
+          "distance_m": 278609.7
+        },
+        {
+          "ta_name": "Cheonggyecheon Stream",
+          "ta_id": "1046419",
+          "ranking": 8,
+          "ta_category": "Other",
+          "ta_address": "Seoul South Korea",
+          "fuzzy": 41.9,
+          "distance_m": 4418.2
+        },
+        {
+          "ta_name": "Bucheon Natural Ecological Park",
+          "ta_id": "4427629",
+          "ranking": 415,
+          "ta_category": "Cultural Experience",
+          "ta_address": "660, Gilju-ro, Wonmi-gu, Bucheon, Gyeonggi-do 14656 South Korea",
+          "fuzzy": 41.5,
+          "distance_m": 12180.1
+        },
+        {
+          "ta_name": "Cheonjiyeon Falls",
+          "ta_id": "550714",
+          "ranking": 63,
+          "ta_category": "Nature",
+          "ta_address": "Cheonji-dong, Seogwipo, Jeju Island South Korea",
+          "fuzzy": 41.0,
+          "distance_m": 480652.8
+        },
+        {
+          "ta_name": "Incheon Jayu Park",
+          "ta_id": "4095662",
+          "ranking": 320,
+          "ta_category": "Nature",
+          "ta_address": "80, Sinpo-ro 27beon-gil, Jung-gu Songhakdong-1-ga, Incheon 22315 South Korea",
+          "fuzzy": 41.0,
+          "distance_m": 29420.3
+        },
+        {
+          "ta_name": "Choryang Story The Way",
+          "ta_id": "6420725",
+          "ranking": 486,
+          "ta_category": "Other",
+          "ta_address": "Jungang-daero 209beon-gil, Dong-gu, Busan 48816 South Korea",
+          "fuzzy": 40.9,
+          "distance_m": 330170.1
+        },
+        {
+          "ta_name": "Common Ground",
+          "ta_id": "9796664",
+          "ranking": 306,
+          "ta_category": "Shopping",
+          "ta_address": "200, Achasan-ro, Gwangjin-gu, Seoul 05071 South Korea",
+          "fuzzy": 40.0,
+          "distance_m": 11481.6
+        },
+        {
+          "ta_name": "Incheon Airport Transit Tour",
+          "ta_id": "2045868",
+          "ranking": 420,
+          "ta_category": "Other",
+          "ta_address": "Incheon South Korea",
+          "fuzzy": 40.0,
+          "distance_m": 44573.4
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Sinchon Food&drinking Tour",
+          "ta_id": "553246",
+          "ranking": 305,
+          "ta_category": "Other",
+          "ta_address": "Seoul South Korea",
+          "fuzzy": 37.5,
+          "distance_m": 116.1
+        },
+        {
+          "ta_name": "Ewha Womans University",
+          "ta_id": "1862191",
+          "ranking": 107,
+          "ta_category": "Other",
+          "ta_address": "52, Ewhayeodae-gil, Seodaemun-gu, Seoul 03760 South Korea",
+          "fuzzy": 27.3,
+          "distance_m": 753.4
+        },
+        {
+          "ta_name": "Gyeongui Line Forest",
+          "ta_id": "12202187",
+          "ranking": 330,
+          "ta_category": "Nature",
+          "ta_address": "50-4, Wausan-ro 35-gil, Mapo-gu, Seoul 04052 South Korea",
+          "fuzzy": 28.6,
+          "distance_m": 805.8
+        },
+        {
+          "ta_name": "Real Escape Challenge - Hongdae",
+          "ta_id": "9715906",
+          "ranking": 465,
+          "ta_category": "Other",
+          "ta_address": "21, Wausan-ro 27-gil, Mapo-gu 4f, Seoul 04054 South Korea",
+          "fuzzy": 31.4,
+          "distance_m": 992.9
+        },
+        {
+          "ta_name": "Hongik University Street",
+          "ta_id": "1958940",
+          "ranking": 25,
+          "ta_category": "Other",
+          "ta_address": "Seogyo-dong, Seoul South Korea",
+          "fuzzy": 30.4,
+          "distance_m": 1212.8
+        },
+        {
+          "ta_name": "Seoul Pub Crawl",
+          "ta_id": "10403831",
+          "ranking": 480,
+          "ta_category": "Nightlife",
+          "ta_address": "Seoul South Korea",
+          "fuzzy": 21.6,
+          "distance_m": 1443.7
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "dataset": "korea",
+      "ctt_name": "로스터리 클럽 (Roastery Club)",
+      "ctt_category": "Cafe",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Common Ground",
+        "ranking": 306
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Dongdaemun History & Culture Park",
+          "ta_id": "2341905",
+          "ranking": 259,
+          "ta_category": "Nature",
+          "ta_address": "15 Deoksugung-gil, Jung-gu, Seoul 04515 South Korea",
+          "fuzzy": 42.3,
+          "distance_m": 5777.8
+        },
+        {
+          "ta_name": "Choryang Story The Way",
+          "ta_id": "6420725",
+          "ranking": 486,
+          "ta_category": "Other",
+          "ta_address": "Jungang-daero 209beon-gil, Dong-gu, Busan 48816 South Korea",
+          "fuzzy": 41.9,
+          "distance_m": 322148.1
+        },
+        {
+          "ta_name": "The Blue House",
+          "ta_id": "1758805",
+          "ranking": 256,
+          "ta_category": "Other",
+          "ta_address": "1 Cheongwadae-ro, Jongno-gu, Seoul 110-820 South Korea",
+          "fuzzy": 40.0,
+          "distance_m": 9521.0
+        },
+        {
+          "ta_name": "Seoul Pub Crawl",
+          "ta_id": "10403831",
+          "ranking": 480,
+          "ta_category": "Nightlife",
+          "ta_address": "Seoul South Korea",
+          "fuzzy": 38.9,
+          "distance_m": 12663.5
+        },
+        {
+          "ta_name": "The Bay 101 Yacht Club",
+          "ta_id": "9601976",
+          "ranking": 308,
+          "ta_category": "Other",
+          "ta_address": "52, Dongbaek-ro, Haeundae-gu, Busan 48100 South Korea",
+          "fuzzy": 37.2,
+          "distance_m": 324263.8
+        },
+        {
+          "ta_name": "Starfield Library",
+          "ta_id": "12635586",
+          "ranking": 22,
+          "ta_category": "Other",
+          "ta_address": "513, Yeongdong-daero, Gangnam-gu Starfield COEX Mall, Seoul 06164 South Korea",
+          "fuzzy": 36.8,
+          "distance_m": 3430.4
+        },
+        {
+          "ta_name": "Sangumburi Crater",
+          "ta_id": "1878205",
+          "ranking": 179,
+          "ta_category": "Nature",
+          "ta_address": "San38, Gyorae-ri, Jocheon-eup, Jeju, Jeju Island South Korea",
+          "fuzzy": 36.8,
+          "distance_m": 457994.8
+        },
+        {
+          "ta_name": "Sokcho Lighthouse Observatory",
+          "ta_id": "7974032",
+          "ranking": 427,
+          "ta_category": "Other",
+          "ta_address": "8-28, Yeonggeumjeong-ro 5-gil, Sokcho, Gangwon-do 24811 South Korea",
+          "fuzzy": 36.0,
+          "distance_m": 154083.7
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Common Ground",
+          "ta_id": "9796664",
+          "ranking": 306,
+          "ta_category": "Shopping",
+          "ta_address": "200, Achasan-ro, Gwangjin-gu, Seoul 05071 South Korea",
+          "fuzzy": 23.5,
+          "distance_m": 79.3
+        },
+        {
+          "ta_name": "Seoul Children's Grand Park",
+          "ta_id": "592490",
+          "ranking": 90,
+          "ta_category": "Nature",
+          "ta_address": "216 Neungdong-ro, Gwangjin-gu, Seoul 04991 South Korea",
+          "fuzzy": 33.3,
+          "distance_m": 1765.3
+        },
+        {
+          "ta_name": "Seoul Forest",
+          "ta_id": "4798711",
+          "ranking": 44,
+          "ta_category": "Nature",
+          "ta_address": "273, Ttukseom-ro, Seongdong-gu, Seoul 04770 South Korea",
+          "fuzzy": 24.2,
+          "distance_m": 2176.2
+        },
+        {
+          "ta_name": "Bongeunsa Temple",
+          "ta_id": "592486",
+          "ranking": 26,
+          "ta_category": "Cultural Experience",
+          "ta_address": "531 Bongeunsa-ro, Gangnam-gu, Seoul 06087 South Korea",
+          "fuzzy": 27.0,
+          "distance_m": 2906.8
+        },
+        {
+          "ta_name": "COEX Center",
+          "ta_id": "1418675",
+          "ranking": 222,
+          "ta_category": "Other",
+          "ta_address": "159 Samseong 1-dong, Gangnam-gu, Seoul South Korea",
+          "fuzzy": 31.2,
+          "distance_m": 3049.2
+        },
+        {
+          "ta_name": "Wiggle Wiggle Dosan",
+          "ta_id": "25790136",
+          "ranking": 455,
+          "ta_category": "Shopping",
+          "ta_address": "31, Eonju-ro 168-gil, Gangnam-gu, Seoul 06017 South Korea",
+          "fuzzy": 20.0,
+          "distance_m": 3061.9
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "dataset": "korea",
+      "ctt_name": "터치더스카이 (Touch the Sky)",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "63 City",
+        "ranking": 323
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "BUSAN X the SKY",
+          "ta_id": "23689373",
+          "ranking": 241,
+          "ta_category": "Other",
+          "ta_address": "30, Dalmaji-gil, Haeundae-gu LCT Landmark Tower, Busan 48099 South Korea",
+          "fuzzy": 45.7,
+          "distance_m": 329796.4
+        },
+        {
+          "ta_name": "The 2nd Tunnel",
+          "ta_id": "3805466",
+          "ranking": 557,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Gwangsam-ri, Cheorwon-eup, Cheorwon-gun, Gangwon-do 269-820 South Korea",
+          "fuzzy": 41.2,
+          "distance_m": 93418.8
+        },
+        {
+          "ta_name": "Seoul City Tour",
+          "ta_id": "4492012",
+          "ranking": 299,
+          "ta_category": "Other",
+          "ta_address": "Seoul South Korea",
+          "fuzzy": 40.0,
+          "distance_m": 7038.9
+        },
+        {
+          "ta_name": "The Third Tunnel",
+          "ta_id": "3805606",
+          "ranking": 103,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Nosang-ri, Jangdan-myeon, Paju, Gyeonggi-do 10800 South Korea",
+          "fuzzy": 38.9,
+          "distance_m": 48965.7
+        },
+        {
+          "ta_name": "The Bay 101 Yacht Club",
+          "ta_id": "9601976",
+          "ranking": 308,
+          "ta_category": "Other",
+          "ta_address": "52, Dongbaek-ro, Haeundae-gu, Busan 48100 South Korea",
+          "fuzzy": 38.1,
+          "distance_m": 329051.2
+        },
+        {
+          "ta_name": "Seoul Arts Center",
+          "ta_id": "1643534",
+          "ranking": 91,
+          "ta_category": "Cultural Experience",
+          "ta_address": "2406, Nambusunhwan-ro, Seocho-gu, Seoul 06757 South Korea",
+          "fuzzy": 37.8,
+          "distance_m": 7863.1
+        },
+        {
+          "ta_name": "Yeojwacheon Stream",
+          "ta_id": "3808249",
+          "ranking": 385,
+          "ta_category": "Other",
+          "ta_address": "Yeojwa-dong, Changwon, Gyeongsangnam-do 645-250 South Korea",
+          "fuzzy": 36.8,
+          "distance_m": 304223.0
+        },
+        {
+          "ta_name": "Seokchon Lake",
+          "ta_id": "10183192",
+          "ranking": 199,
+          "ta_category": "Other",
+          "ta_address": "148, Jamsil-ro, Songpa-gu, Seoul 05608 South Korea",
+          "fuzzy": 36.4,
+          "distance_m": 14150.7
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "63 City",
+          "ta_id": "554551",
+          "ranking": 323,
+          "ta_category": "Cultural Experience",
+          "ta_address": "50, 63-ro, Yeongdeungpo-gu, Seoul 07345 South Korea",
+          "fuzzy": 14.8,
+          "distance_m": 9.0
+        },
+        {
+          "ta_name": "Noryangjin Fisheries Wholesale Market",
+          "ta_id": "7376481",
+          "ranking": 102,
+          "ta_category": "Shopping",
+          "ta_address": "674, Nodeul-ro, Dongjak-gu Metro #1 Noryangjin Station, Seoul 06900 South Korea",
+          "fuzzy": 24.6,
+          "distance_m": 563.8
+        },
+        {
+          "ta_name": "Yeouido Hangang Park",
+          "ta_id": "4798715",
+          "ranking": 48,
+          "ta_category": "Nature",
+          "ta_address": "330, Yeouidong-ro, Yeongdeungpo-gu, Seoul 07337 South Korea",
+          "fuzzy": 25.0,
+          "distance_m": 1011.9
+        },
+        {
+          "ta_name": "IFC Mall",
+          "ta_id": "3822061",
+          "ranking": 293,
+          "ta_category": "Shopping",
+          "ta_address": "10, Gukjegeumyung-ro, Yeongdeungpo-gu, Seoul 07326 South Korea",
+          "fuzzy": 14.3,
+          "distance_m": 1420.8
+        },
+        {
+          "ta_name": "The Hyundai Seoul",
+          "ta_id": "23195534",
+          "ranking": 147,
+          "ta_category": "Shopping",
+          "ta_address": "108, Yeoyi-daedro, Yeongdeungpo-gu Parc 1, Seoul South Korea",
+          "fuzzy": 32.4,
+          "distance_m": 1615.1
+        },
+        {
+          "ta_name": "Yeouido Park",
+          "ta_id": "1957627",
+          "ranking": 81,
+          "ta_category": "Nature",
+          "ta_address": "68 Yeouigongwon-ro Yeongdeungpo-gu, Seoul 07243 South Korea",
+          "fuzzy": 31.2,
+          "distance_m": 1728.2
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "dataset": "korea",
+      "ctt_name": "Gyeongui Line Book Street (경의선 책거리)",
+      "ctt_category": "Cultural Experience",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Gyeongui Line Forest",
+        "ranking": 330
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Gyeongui Line Forest",
+          "ta_id": "12202187",
+          "ranking": 330,
+          "ta_category": "Nature",
+          "ta_address": "50-4, Wausan-ro 35-gil, Mapo-gu, Seoul 04052 South Korea",
+          "fuzzy": 56.6,
+          "distance_m": 89.5
+        },
+        {
+          "ta_name": "Myeongdong Shopping Street",
+          "ta_id": "553546",
+          "ranking": 2,
+          "ta_category": "Other",
+          "ta_address": "Jung-gu, Seoul South Korea",
+          "fuzzy": 50.8,
+          "distance_m": 4953.4
+        },
+        {
+          "ta_name": "Ikseon-dong Hanok Street",
+          "ta_id": "13199013",
+          "ranking": 60,
+          "ta_category": "Other",
+          "ta_address": "Ikseon-dong, Jongno-gu, Seoul South Korea",
+          "fuzzy": 49.1,
+          "distance_m": 5689.9
+        },
+        {
+          "ta_name": "Kim You-jeong House of Literature",
+          "ta_id": "3805597",
+          "ranking": 561,
+          "ta_category": "Other",
+          "ta_address": "868-1Jeung-ri, Sindong-myeon, Chuncheon, Gangwon-do 200-812 South Korea",
+          "fuzzy": 48.5,
+          "distance_m": 75365.9
+        },
+        {
+          "ta_name": "Gungdong Rodeo Street",
+          "ta_id": "12188406",
+          "ranking": 581,
+          "ta_category": "Other",
+          "ta_address": "163, Daehak-ro, Yuseong-gu, Daejeon 34138 South Korea",
+          "fuzzy": 48.1,
+          "distance_m": null
+        },
+        {
+          "ta_name": "Bogyeongsa Temple",
+          "ta_id": "2078335",
+          "ranking": 433,
+          "ta_category": "Cultural Experience",
+          "ta_address": "622 Jungsan-ri, Songra-myon, Pohang, Gyeongsangbuk-do South Korea",
+          "fuzzy": 48.0,
+          "distance_m": 257149.2
+        },
+        {
+          "ta_name": "Gyeongju Historic Area",
+          "ta_id": "3805607",
+          "ranking": 221,
+          "ta_category": "Cultural Experience",
+          "ta_address": "162-27, Noseo-dong, Gyeongju, Gyeongsangbuk-do 780-932 South Korea",
+          "fuzzy": 47.3,
+          "distance_m": 279655.7
+        },
+        {
+          "ta_name": "Gyeonggijeon Shrine",
+          "ta_id": "3805544",
+          "ranking": 274,
+          "ta_category": "Cultural Experience",
+          "ta_address": "26, Gyo-dong 1-ga, Wansan-gu, Jeonju, Jeollabuk-do 560-070 South Korea",
+          "fuzzy": 46.2,
+          "distance_m": 194597.8
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Gyeongui Line Forest",
+          "ta_id": "12202187",
+          "ranking": 330,
+          "ta_category": "Nature",
+          "ta_address": "50-4, Wausan-ro 35-gil, Mapo-gu, Seoul 04052 South Korea",
+          "fuzzy": 56.6,
+          "distance_m": 89.5
+        },
+        {
+          "ta_name": "Real Escape Challenge - Hongdae",
+          "ta_id": "9715906",
+          "ranking": 465,
+          "ta_category": "Other",
+          "ta_address": "21, Wausan-ro 27-gil, Mapo-gu 4f, Seoul 04054 South Korea",
+          "fuzzy": 29.0,
+          "distance_m": 306.2
+        },
+        {
+          "ta_name": "Hongik University Street",
+          "ta_id": "1958940",
+          "ranking": 25,
+          "ta_category": "Other",
+          "ta_address": "Seogyo-dong, Seoul South Korea",
+          "fuzzy": 42.1,
+          "distance_m": 484.0
+        },
+        {
+          "ta_name": "Sinchon Food&drinking Tour",
+          "ta_id": "553246",
+          "ranking": 305,
+          "ta_category": "Other",
+          "ta_address": "Seoul South Korea",
+          "fuzzy": 30.5,
+          "distance_m": 666.6
+        },
+        {
+          "ta_name": "Trickeye Museum Seoul",
+          "ta_id": "2203080",
+          "ranking": 46,
+          "ta_category": "Cultural Experience",
+          "ta_address": "20, Hongik-ro 3-gil, Mapo-gu Seogyo Plaza B2, Seoul 04039 South Korea",
+          "fuzzy": 37.0,
+          "distance_m": 746.1
+        },
+        {
+          "ta_name": "Seoul Pub Crawl",
+          "ta_id": "10403831",
+          "ranking": 480,
+          "ta_category": "Nightlife",
+          "ta_address": "Seoul South Korea",
+          "fuzzy": 25.0,
+          "distance_m": 756.3
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "dataset": "korea",
+      "ctt_name": "Five Guys Burger",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Culture Station Seoul 284",
+        "ranking": 340
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Skyline Luge Tongyeong",
+          "ta_id": "10793485",
+          "ranking": 368,
+          "ta_category": "Other",
+          "ta_address": "178, Balgae-ro, Tongyeong, Gyeongsangnam-do 53078 South Korea",
+          "fuzzy": 47.4,
+          "distance_m": 330448.8
+        },
+        {
+          "ta_name": "Woljeonggyo Bridge",
+          "ta_id": "12850868",
+          "ranking": 131,
+          "ta_category": "Other",
+          "ta_address": "31 Gyochonan-gil, Gyeongju, Gyeongsangbuk-do 38170 South Korea",
+          "fuzzy": 47.1,
+          "distance_m": 277452.2
+        },
+        {
+          "ta_name": "Incheon Bridge",
+          "ta_id": "3821718",
+          "ranking": 132,
+          "ta_category": "Other",
+          "ta_address": "Jung-gu, Incheon South Korea",
+          "fuzzy": 46.7,
+          "distance_m": 41276.2
+        },
+        {
+          "ta_name": "Magpie Brewery",
+          "ta_id": "11734363",
+          "ranking": 550,
+          "ta_category": "Other",
+          "ta_address": "23, Donghoecheon 1-gil, Jeju, Jeju Island 63329 South Korea",
+          "fuzzy": 46.7,
+          "distance_m": 451739.3
+        },
+        {
+          "ta_name": "Weolyeonggyo Bridge",
+          "ta_id": "8317408",
+          "ranking": 328,
+          "ta_category": "Other",
+          "ta_address": "569 Sanga-dong, Andong, Gyeongsangbuk-do South Korea",
+          "fuzzy": 45.7,
+          "distance_m": 192436.3
+        },
+        {
+          "ta_name": "Daegu Arboretum",
+          "ta_id": "3387715",
+          "ranking": 318,
+          "ta_category": "Nature",
+          "ta_address": "342, Hwaam-ro, Dalseo-gu, Daegu 42829 South Korea",
+          "fuzzy": 45.2,
+          "distance_m": 239121.1
+        },
+        {
+          "ta_name": "Yeosu Maritime Cable Car",
+          "ta_id": "8610894",
+          "ranking": 227,
+          "ta_category": "Other",
+          "ta_address": "3600-1, Dolsan-ro, Dolsan-eup, Yeosu, Jeollanam-do 59767 South Korea",
+          "fuzzy": 45.0,
+          "distance_m": 321512.0
+        },
+        {
+          "ta_name": "Gwangandaegyo Bridge",
+          "ta_id": "4354720",
+          "ranking": 95,
+          "ta_category": "Other",
+          "ta_address": "Busan South Korea",
+          "fuzzy": 44.4,
+          "distance_m": 330249.0
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Culture Station Seoul 284",
+          "ta_id": "1960138",
+          "ranking": 340,
+          "ta_category": "Cultural Experience",
+          "ta_address": "1, Tongil-ro, Jung-gu, Seoul 04509 South Korea",
+          "fuzzy": 34.1,
+          "distance_m": 79.1
+        },
+        {
+          "ta_name": "Lotte Outlets Seoul Station",
+          "ta_id": "3901164",
+          "ranking": 192,
+          "ta_category": "Shopping",
+          "ta_address": "405, Hangang-daero, Jung-gu, Seoul 04509 South Korea",
+          "fuzzy": 27.9,
+          "distance_m": 98.3
+        },
+        {
+          "ta_name": "KTX (Korea Train Express)",
+          "ta_id": "3322253",
+          "ranking": 127,
+          "ta_category": "Other",
+          "ta_address": "Seoul South Korea",
+          "fuzzy": 25.6,
+          "distance_m": 115.0
+        },
+        {
+          "ta_name": "Seoullo 7017",
+          "ta_id": "12459260",
+          "ranking": 262,
+          "ta_category": "Nature",
+          "ta_address": "432, Cheongpa-ro, Jung-gu Near Seoul Station and Namdaemun Market, Seoul 04509 South Korea",
+          "fuzzy": 21.4,
+          "distance_m": 200.0
+        },
+        {
+          "ta_name": "Sungnyemun Gate",
+          "ta_id": "3808315",
+          "ranking": 176,
+          "ta_category": "Cultural Experience",
+          "ta_address": "40, Sejong-daero, Jung-gu, Seoul 04528 South Korea",
+          "fuzzy": 32.3,
+          "distance_m": 619.8
+        },
+        {
+          "ta_name": "Namdaemun Market",
+          "ta_id": "324907",
+          "ranking": 14,
+          "ta_category": "Shopping",
+          "ta_address": "21, Namdaemunsijang 4-gil, Jung-gu, Seoul 04529 South Korea",
+          "fuzzy": 31.2,
+          "distance_m": 777.2
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "dataset": "korea",
+      "ctt_name": "Wiggle Wiggle (위글위글)",
+      "ctt_category": "Shopping",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Myeongdong Underground Shopping Center",
+        "ranking": 349
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Wiggle Wiggle Dosan",
+          "ta_id": "25790136",
+          "ranking": 455,
+          "ta_category": "Shopping",
+          "ta_address": "31, Eonju-ro 168-gil, Gangnam-gu, Seoul 06017 South Korea",
+          "fuzzy": 70.3,
+          "distance_m": 5913.4
+        },
+        {
+          "ta_name": "Woljeonggyo Bridge",
+          "ta_id": "12850868",
+          "ranking": 131,
+          "ta_category": "Other",
+          "ta_address": "31 Gyochonan-gil, Gyeongju, Gyeongsangbuk-do 38170 South Korea",
+          "fuzzy": 38.9,
+          "distance_m": 276929.6
+        },
+        {
+          "ta_name": "Hwanglidangil",
+          "ta_id": "15674872",
+          "ranking": 378,
+          "ta_category": "Other",
+          "ta_address": "Hwangnamyuryojuchajang 1080 Poseok-ro, Gyeongju, Gyeongsangbuk-do 38166 South Korea",
+          "fuzzy": 38.7,
+          "distance_m": 275749.8
+        },
+        {
+          "ta_name": "Migliore Dongdaemun Shop",
+          "ta_id": "1383393",
+          "ranking": 344,
+          "ta_category": "Shopping",
+          "ta_address": "18-185 Euljiro 6-ga, Jung-gu, Seoul South Korea",
+          "fuzzy": 38.1,
+          "distance_m": 2119.0
+        },
+        {
+          "ta_name": "Gwangyang Maehwa Village",
+          "ta_id": "7244461",
+          "ranking": 562,
+          "ta_category": "Other",
+          "ta_address": "34-2, Mok-gil, Daap-myeon, Gwangyang, Jeollanam-do South Korea",
+          "fuzzy": 38.1,
+          "distance_m": 283565.3
+        },
+        {
+          "ta_name": "Weolyeonggyo Bridge",
+          "ta_id": "8317408",
+          "ranking": 328,
+          "ta_category": "Other",
+          "ta_address": "569 Sanga-dong, Andong, Gyeongsangbuk-do South Korea",
+          "fuzzy": 37.8,
+          "distance_m": 191693.3
+        },
+        {
+          "ta_name": "Incheon Bridge",
+          "ta_id": "3821718",
+          "ranking": 132,
+          "ta_category": "Other",
+          "ta_address": "Jung-gu, Incheon South Korea",
+          "fuzzy": 37.5,
+          "distance_m": 42759.2
+        },
+        {
+          "ta_name": "Gwangandaegyo Bridge",
+          "ta_id": "4354720",
+          "ranking": 95,
+          "ta_category": "Other",
+          "ta_address": "Busan South Korea",
+          "fuzzy": 36.8,
+          "distance_m": 329992.5
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Myeongdong Underground Shopping Center",
+          "ta_id": "11879752",
+          "ranking": 349,
+          "ta_category": "Shopping",
+          "ta_address": "B 72, Namdaemun-ro, Jung-gu, Seoul 04535 South Korea",
+          "fuzzy": 21.4,
+          "distance_m": 78.7
+        },
+        {
+          "ta_name": "Myeongdong Cat Playground",
+          "ta_id": "7149661",
+          "ranking": 377,
+          "ta_category": "Other",
+          "ta_address": "37-14, Myeongdong 8-gil 3rd Floor, Seoul 04536 South Korea",
+          "fuzzy": 18.6,
+          "distance_m": 90.9
+        },
+        {
+          "ta_name": "Adidas Brand Flagship Seoul",
+          "ta_id": "27922656",
+          "ranking": 407,
+          "ta_category": "Shopping",
+          "ta_address": "27 Myeongdong 8-gil M Plaza, Jung-gu, Seoul 04536 South Korea",
+          "fuzzy": 17.8,
+          "distance_m": 162.8
+        },
+        {
+          "ta_name": "Myeong-dong Cathedral",
+          "ta_id": "609340",
+          "ranking": 61,
+          "ta_category": "Cultural Experience",
+          "ta_address": "74 Myeongdong-gil, Jung-gu, Seoul 04537 South Korea",
+          "fuzzy": 20.5,
+          "distance_m": 246.7
+        },
+        {
+          "ta_name": "Myeongdong Shopping Street",
+          "ta_id": "553546",
+          "ranking": 2,
+          "ta_category": "Other",
+          "ta_address": "Jung-gu, Seoul South Korea",
+          "fuzzy": 27.3,
+          "distance_m": 260.1
+        },
+        {
+          "ta_name": "Myeongdong NANTA Theater",
+          "ta_id": "324915",
+          "ranking": 45,
+          "ta_category": "Other",
+          "ta_address": "26, Myeongdong-gil, Jung-gu UNESCO Hall 3F, Seoul 04536 South Korea",
+          "fuzzy": 19.0,
+          "distance_m": 319.6
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "dataset": "korea",
+      "ctt_name": "Dining at Myeongdong Kyoja",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Myeongdong Cat Playground",
+        "ranking": 377
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Samcheongdong-gil Road",
+          "ta_id": "6656879",
+          "ranking": 165,
+          "ta_category": "Other",
+          "ta_address": "107 Samcheong-dong, Jongno-gu, Seoul 03049 South Korea",
+          "fuzzy": 58.3,
+          "distance_m": 2273.4
+        },
+        {
+          "ta_name": "Myeong-dong Cathedral",
+          "ta_id": "609340",
+          "ranking": 61,
+          "ta_category": "Cultural Experience",
+          "ta_address": "74 Myeongdong-gil, Jung-gu, Seoul 04537 South Korea",
+          "fuzzy": 55.3,
+          "distance_m": 176.2
+        },
+        {
+          "ta_name": "Myeongdong Night Market",
+          "ta_id": "32811022",
+          "ranking": 116,
+          "ta_category": "Shopping",
+          "ta_address": "Chungmu-ro 2-gil 3, Seoul 04556 South Korea",
+          "fuzzy": 53.1,
+          "distance_m": 777.1
+        },
+        {
+          "ta_name": "Cookin' NANTA (Myeongdong)",
+          "ta_id": "12518697",
+          "ranking": 460,
+          "ta_category": "Other",
+          "ta_address": "7, Chungjeong-ro, Seodaemun-gu Chungjeongno NANTA Theatre, Seoul 04536 South Korea",
+          "fuzzy": 53.1,
+          "distance_m": 212.2
+        },
+        {
+          "ta_name": "Yeouido Hangang Park",
+          "ta_id": "4798715",
+          "ranking": 48,
+          "ta_category": "Nature",
+          "ta_address": "330, Yeouidong-ro, Yeongdeungpo-gu, Seoul 07337 South Korea",
+          "fuzzy": 52.2,
+          "distance_m": 6002.6
+        },
+        {
+          "ta_name": "Yangdong Folk Village",
+          "ta_id": "1315474",
+          "ranking": 117,
+          "ta_category": "Other",
+          "ta_address": "Yangdong-ri, Gangdong-myeon, Gyeongju, Gyeongsangbuk-do 780-914 South Korea",
+          "fuzzy": 51.1,
+          "distance_m": 266550.2
+        },
+        {
+          "ta_name": "Gangneung Seongyojang",
+          "ta_id": "1966433",
+          "ranking": 391,
+          "ta_category": "Cultural Experience",
+          "ta_address": "431 Unjeong-dong, Gangneung, Gangwon-do South Korea",
+          "fuzzy": 51.1,
+          "distance_m": 168995.1
+        },
+        {
+          "ta_name": "Myeongdong Cat Playground",
+          "ta_id": "7149661",
+          "ranking": 377,
+          "ta_category": "Other",
+          "ta_address": "37-14, Myeongdong 8-gil 3rd Floor, Seoul 04536 South Korea",
+          "fuzzy": 51.0,
+          "distance_m": 55.8
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Myeongdong Cat Playground",
+          "ta_id": "7149661",
+          "ranking": 377,
+          "ta_category": "Other",
+          "ta_address": "37-14, Myeongdong 8-gil 3rd Floor, Seoul 04536 South Korea",
+          "fuzzy": 51.0,
+          "distance_m": 55.8
+        },
+        {
+          "ta_name": "Adidas Brand Flagship Seoul",
+          "ta_id": "27922656",
+          "ranking": 407,
+          "ta_category": "Shopping",
+          "ta_address": "27 Myeongdong 8-gil M Plaza, Jung-gu, Seoul 04536 South Korea",
+          "fuzzy": 34.0,
+          "distance_m": 65.3
+        },
+        {
+          "ta_name": "Myeongdong Shopping Street",
+          "ta_id": "553546",
+          "ranking": 2,
+          "ta_category": "Other",
+          "ta_address": "Jung-gu, Seoul South Korea",
+          "fuzzy": 38.5,
+          "distance_m": 135.4
+        },
+        {
+          "ta_name": "Myeong-dong Cathedral",
+          "ta_id": "609340",
+          "ranking": 61,
+          "ta_category": "Cultural Experience",
+          "ta_address": "74 Myeongdong-gil, Jung-gu, Seoul 04537 South Korea",
+          "fuzzy": 55.3,
+          "distance_m": 176.2
+        },
+        {
+          "ta_name": "Myeongdong Underground Shopping Center",
+          "ta_id": "11879752",
+          "ranking": 349,
+          "ta_category": "Shopping",
+          "ta_address": "B 72, Namdaemun-ro, Jung-gu, Seoul 04535 South Korea",
+          "fuzzy": 37.5,
+          "distance_m": 194.7
+        },
+        {
+          "ta_name": "Myeongdong NANTA Theater",
+          "ta_id": "324915",
+          "ranking": 45,
+          "ta_category": "Other",
+          "ta_address": "26, Myeongdong-gil, Jung-gu UNESCO Hall 3F, Seoul 04536 South Korea",
+          "fuzzy": 40.0,
+          "distance_m": 202.8
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "dataset": "korea",
+      "ctt_name": "Myeongdong Night Market Street Food",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Myeongdong Cat Playground",
+        "ranking": 377
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Myeongdong Night Market",
+          "ta_id": "32811022",
+          "ranking": 116,
+          "ta_category": "Shopping",
+          "ta_address": "Chungmu-ro 2-gil 3, Seoul 04556 South Korea",
+          "fuzzy": 79.3,
+          "distance_m": 763.1
+        },
+        {
+          "ta_name": "Myeongdong Shopping Street",
+          "ta_id": "553546",
+          "ranking": 2,
+          "ta_category": "Other",
+          "ta_address": "Jung-gu, Seoul South Korea",
+          "fuzzy": 65.6,
+          "distance_m": 226.6
+        },
+        {
+          "ta_name": "Cookin' NANTA (Myeongdong)",
+          "ta_id": "12518697",
+          "ranking": 460,
+          "ta_category": "Other",
+          "ta_address": "7, Chungjeong-ro, Seodaemun-gu Chungjeongno NANTA Theatre, Seoul 04536 South Korea",
+          "fuzzy": 58.6,
+          "distance_m": 287.9
+        },
+        {
+          "ta_name": "Myeongdong NANTA Theater",
+          "ta_id": "324915",
+          "ranking": 45,
+          "ta_category": "Other",
+          "ta_address": "26, Myeongdong-gil, Jung-gu UNESCO Hall 3F, Seoul 04536 South Korea",
+          "fuzzy": 57.6,
+          "distance_m": 278.0
+        },
+        {
+          "ta_name": "Jeongja-dong Cafe Street",
+          "ta_id": "3805390",
+          "ranking": 556,
+          "ta_category": "Other",
+          "ta_address": "Jeongja-dong, Bundang-gu, Seongnam, Gyeonggi-do South Korea",
+          "fuzzy": 57.6,
+          "distance_m": 23871.8
+        },
+        {
+          "ta_name": "Myeongdong Cat Playground",
+          "ta_id": "7149661",
+          "ranking": 377,
+          "ta_category": "Other",
+          "ta_address": "37-14, Myeongdong 8-gil 3rd Floor, Seoul 04536 South Korea",
+          "fuzzy": 53.3,
+          "distance_m": 48.6
+        },
+        {
+          "ta_name": "Gyeongui Line Forest",
+          "ta_id": "12202187",
+          "ranking": 330,
+          "ta_category": "Nature",
+          "ta_address": "50-4, Wausan-ro 35-gil, Mapo-gu, Seoul 04052 South Korea",
+          "fuzzy": 50.9,
+          "distance_m": 5101.3
+        },
+        {
+          "ta_name": "Ikseon-dong Hanok Street",
+          "ta_id": "13199013",
+          "ranking": 60,
+          "ta_category": "Other",
+          "ta_address": "Ikseon-dong, Jongno-gu, Seoul South Korea",
+          "fuzzy": 50.8,
+          "distance_m": 1383.2
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Myeongdong Cat Playground",
+          "ta_id": "7149661",
+          "ranking": 377,
+          "ta_category": "Other",
+          "ta_address": "37-14, Myeongdong 8-gil 3rd Floor, Seoul 04536 South Korea",
+          "fuzzy": 53.3,
+          "distance_m": 48.6
+        },
+        {
+          "ta_name": "Myeongdong Underground Shopping Center",
+          "ta_id": "11879752",
+          "ranking": 349,
+          "ta_category": "Shopping",
+          "ta_address": "B 72, Namdaemun-ro, Jung-gu, Seoul 04535 South Korea",
+          "fuzzy": 49.3,
+          "distance_m": 99.9
+        },
+        {
+          "ta_name": "Adidas Brand Flagship Seoul",
+          "ta_id": "27922656",
+          "ranking": 407,
+          "ta_category": "Shopping",
+          "ta_address": "27 Myeongdong 8-gil M Plaza, Jung-gu, Seoul 04536 South Korea",
+          "fuzzy": 35.5,
+          "distance_m": 119.9
+        },
+        {
+          "ta_name": "Myeongdong Shopping Street",
+          "ta_id": "553546",
+          "ranking": 2,
+          "ta_category": "Other",
+          "ta_address": "Jung-gu, Seoul South Korea",
+          "fuzzy": 65.6,
+          "distance_m": 226.6
+        },
+        {
+          "ta_name": "Myeong-dong Cathedral",
+          "ta_id": "609340",
+          "ranking": 61,
+          "ta_category": "Cultural Experience",
+          "ta_address": "74 Myeongdong-gil, Jung-gu, Seoul 04537 South Korea",
+          "fuzzy": 35.7,
+          "distance_m": 248.1
+        },
+        {
+          "ta_name": "Myeongdong NANTA Theater",
+          "ta_id": "324915",
+          "ranking": 45,
+          "ta_category": "Other",
+          "ta_address": "26, Myeongdong-gil, Jung-gu UNESCO Hall 3F, Seoul 04536 South Korea",
+          "fuzzy": 57.6,
+          "distance_m": 278.0
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "dataset": "korea",
+      "ctt_name": "순천미향 (Suncheon Mihyang)",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Sanbanggulsa Temple",
+        "ranking": 381
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Suncheon Bay Garden",
+          "ta_id": "7244490",
+          "ranking": 236,
+          "ta_category": "Nature",
+          "ta_address": "Suncheonmangukjeseupjisenteo 47 Gukgajeongwon1ho-Gil, Suncheon, Jeollanam-do 58026 South Korea",
+          "fuzzy": 60.0,
+          "distance_m": 217607.4
+        },
+        {
+          "ta_name": "Damyang Juknokwon",
+          "ta_id": "2546638",
+          "ranking": 171,
+          "ta_category": "Nature",
+          "ta_address": "282 Hyanggyo-ri, Damyang-eup, Damyang-gun, Jeollanam-do 517-802 South Korea",
+          "fuzzy": 52.6,
+          "distance_m": 240507.9
+        },
+        {
+          "ta_name": "Incheon Bridge",
+          "ta_id": "3821718",
+          "ranking": 132,
+          "ta_category": "Other",
+          "ta_address": "Jung-gu, Incheon South Korea",
+          "fuzzy": 51.4,
+          "distance_m": 470592.2
+        },
+        {
+          "ta_name": "Incheon Grand Park",
+          "ta_id": "3682086",
+          "ranking": 232,
+          "ta_category": "Nature",
+          "ta_address": "Jangsu-dong, Namdong-gu 238, Munemi-ro, Incheon South Korea",
+          "fuzzy": 51.3,
+          "distance_m": 471261.0
+        },
+        {
+          "ta_name": "Suncheon Open Film Set",
+          "ta_id": "6787152",
+          "ranking": 358,
+          "ta_category": "Other",
+          "ta_address": "24, Biryegol-gil, Suncheon, Jeollanam-do South Korea",
+          "fuzzy": 51.2,
+          "distance_m": 222166.6
+        },
+        {
+          "ta_name": "Hwaseong Haenggung Palace",
+          "ta_id": "2255313",
+          "ranking": 185,
+          "ta_category": "Cultural Experience",
+          "ta_address": "825, Jeongjo-ro, Paldal-gu, Suwon, Gyeonggi-do 16258 South Korea",
+          "fuzzy": 47.8,
+          "distance_m": 454401.5
+        },
+        {
+          "ta_name": "Sinchon Food&drinking Tour",
+          "ta_id": "553246",
+          "ranking": 305,
+          "ta_category": "Other",
+          "ta_address": "Seoul South Korea",
+          "fuzzy": 46.8,
+          "distance_m": 483821.3
+        },
+        {
+          "ta_name": "Choryang Story The Way",
+          "ta_id": "6420725",
+          "ranking": 486,
+          "ta_category": "Other",
+          "ta_address": "Jungang-daero 209beon-gil, Dong-gu, Busan 48816 South Korea",
+          "fuzzy": 46.5,
+          "distance_m": 326337.6
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Sanbanggulsa Temple",
+          "ta_id": "1675960",
+          "ranking": 381,
+          "ta_category": "Cultural Experience",
+          "ta_address": "181-1 sagae-ri, Anduck-myun, Seogwipo, Jeju Island South Korea",
+          "fuzzy": 25.0,
+          "distance_m": 128.2
+        },
+        {
+          "ta_name": "Yongmeori Beach",
+          "ta_id": "2487434",
+          "ranking": 108,
+          "ta_category": "Nature",
+          "ta_address": "181-1 Sagye-ri, Andeok-myeon, Seogwipo, Jeju Island South Korea",
+          "fuzzy": 33.3,
+          "distance_m": 317.7
+        },
+        {
+          "ta_name": "Sanbangsan Mountain",
+          "ta_id": "6669874",
+          "ranking": 331,
+          "ta_category": "Nature",
+          "ta_address": "Andeok-myeon, Seogwipo, Jeju Island South Korea",
+          "fuzzy": 35.0,
+          "distance_m": 608.4
+        },
+        {
+          "ta_name": "Songaksan Mountain",
+          "ta_id": "4223908",
+          "ranking": 228,
+          "ta_category": "Nature",
+          "ta_address": "421-1, Songakgwangwang-ro, Daejeong-eup, Seogwipo, Jeju Island 63512 South Korea",
+          "fuzzy": 35.9,
+          "distance_m": 3695.9
+        },
+        {
+          "ta_name": "Museum of Sex and Health",
+          "ta_id": "2203355",
+          "ranking": 191,
+          "ta_category": "Cultural Experience",
+          "ta_address": "1736 Gamsan-ri, Andeok-myeon The Museum of Sex & Health, Seogwipo, Jeju Island 699-920 South Korea",
+          "fuzzy": 31.1,
+          "distance_m": 3841.1
+        },
+        {
+          "ta_name": "Hello Kitty Island",
+          "ta_id": "6160806",
+          "ranking": 219,
+          "ta_category": "Cultural Experience",
+          "ta_address": "340, Hanchang-ro Andeok-myeon, Jeju, Jeju Island South Korea",
+          "fuzzy": 25.6,
+          "distance_m": 7077.1
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "dataset": "korea",
+      "ctt_name": "Sung Sim Dang (성심당)",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Skyroad",
+        "ranking": 382
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Yi Sun-Shin Park",
+          "ta_id": "7939819",
+          "ranking": 458,
+          "ta_category": "Nature",
+          "ta_address": "205 Mendehaean-Gil, Tongyeong, Gyeongsangnam-do 53048 South Korea",
+          "fuzzy": 54.5,
+          "distance_m": 188851.6
+        },
+        {
+          "ta_name": "Samsung Innovation Museum",
+          "ta_id": "7102203",
+          "ranking": 180,
+          "ta_category": "Cultural Experience",
+          "ta_address": "130 Samseonglo, Yeongtong-Gu, Suwon, Gyeonggi-do 16677 South Korea",
+          "fuzzy": 47.6,
+          "distance_m": 108602.0
+        },
+        {
+          "ta_name": "Shinsegae Gangnam",
+          "ta_id": "9755552",
+          "ranking": 138,
+          "ta_category": "Shopping",
+          "ta_address": "176, Sinbanpo-ro, Seocho-gu, Seoul 06546 South Korea",
+          "fuzzy": 47.1,
+          "distance_m": 136220.1
+        },
+        {
+          "ta_name": "Insadong Spa & Sauna",
+          "ta_id": "7061496",
+          "ranking": 110,
+          "ta_category": "Other",
+          "ta_address": "36, Yulgok-ro 6-gil World Officetel Basement 1st Floor, Jongno-gu, Seoul South Korea",
+          "fuzzy": 45.7,
+          "distance_m": 144129.8
+        },
+        {
+          "ta_name": "Yi Sun Shin Square",
+          "ta_id": "3164603",
+          "ranking": 447,
+          "ta_category": "Nature",
+          "ta_address": "중앙동, Yeosu, Jeollanam-do South Korea",
+          "fuzzy": 45.7,
+          "distance_m": 178819.0
+        },
+        {
+          "ta_name": "Dongmun Market",
+          "ta_id": "2238839",
+          "ranking": 58,
+          "ta_category": "Shopping",
+          "ta_address": "1329-6 Ido 1-dong, Jeju, Jeju Island South Korea",
+          "fuzzy": 45.2,
+          "distance_m": 323689.7
+        },
+        {
+          "ta_name": "Statue of Admiral Yi Sun-Sin",
+          "ta_id": "592484",
+          "ranking": 218,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Sejing-ro, Jongno-gu, Seoul South Korea",
+          "fuzzy": 44.4,
+          "distance_m": 143892.4
+        },
+        {
+          "ta_name": "Seoul Daehangno",
+          "ta_id": "553213",
+          "ranking": 384,
+          "ta_category": "Other",
+          "ta_address": "Hyehwa-dong, Jongno-gu, Seoul South Korea",
+          "fuzzy": 43.8,
+          "distance_m": 144375.8
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Skyroad",
+          "ta_id": "10821864",
+          "ranking": 382,
+          "ta_category": "Other",
+          "ta_address": "83, Junggyo-ro, Jung-gu, Daejeon 34924 South Korea",
+          "fuzzy": 8.3,
+          "distance_m": 135.7
+        },
+        {
+          "ta_name": "Daejeon Jungang Market",
+          "ta_id": "10898029",
+          "ranking": 582,
+          "ta_category": "Shopping",
+          "ta_address": "783, Daejeon-ro, Dong-gu, Daejeon 34628 South Korea",
+          "fuzzy": 41.0,
+          "distance_m": 366.8
+        },
+        {
+          "ta_name": "Uam historical Park",
+          "ta_id": "7353799",
+          "ranking": 394,
+          "ta_category": "Cultural Experience",
+          "ta_address": "53, Chungjeong-ro, Dong-gu, Daejeon South Korea",
+          "fuzzy": 22.2,
+          "distance_m": 3576.6
+        },
+        {
+          "ta_name": "Daejeon O-World",
+          "ta_id": "6904739",
+          "ranking": 319,
+          "ta_category": "Other",
+          "ta_address": "70, Sajeonggongwon-ro, Jung-gu, Daejeon South Korea",
+          "fuzzy": 31.2,
+          "distance_m": 5120.6
+        },
+        {
+          "ta_name": "Hanbat Arboretum",
+          "ta_id": "4095625",
+          "ranking": 158,
+          "ta_category": "Nature",
+          "ta_address": "169, Dunsan-daero, Seo-gu, Daejeon 35204 South Korea",
+          "fuzzy": 24.2,
+          "distance_m": 5722.1
+        },
+        {
+          "ta_name": "National Science Museum",
+          "ta_id": "11543217",
+          "ranking": 398,
+          "ta_category": "Cultural Experience",
+          "ta_address": "481, Daedeok-daero, Yuseong-gu, Daejeon 34143 South Korea",
+          "fuzzy": 30.0,
+          "distance_m": 6986.9
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "dataset": "korea",
+      "ctt_name": "Dwaeji Gukbap (Pork Soup)",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Bupyeong Kkangtong Market",
+        "ranking": 383
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Jeju Stone Park",
+          "ta_id": "2204929",
+          "ranking": 120,
+          "ta_category": "Nature",
+          "ta_address": "San119 Gyorae-ri, Jocheon-eup, Jeju, Jeju Island 695-961 South Korea",
+          "fuzzy": 52.6,
+          "distance_m": 284839.2
+        },
+        {
+          "ta_name": "Yongin Daejanggeum Park",
+          "ta_id": "3161586",
+          "ranking": 172,
+          "ta_category": "Other",
+          "ta_address": "25, Yongcheon drama-gil, Baegam-myeon, Cheoin-gu, Yongin, Gyeonggi-do 17182 South Korea",
+          "fuzzy": 52.2,
+          "distance_m": 270869.1
+        },
+        {
+          "ta_name": "Seoul Children's Grand Park",
+          "ta_id": "592490",
+          "ranking": 90,
+          "ta_category": "Nature",
+          "ta_address": "216 Neungdong-ro, Gwangjin-gu, Seoul 04991 South Korea",
+          "fuzzy": 52.0,
+          "distance_m": 322997.3
+        },
+        {
+          "ta_name": "Seoul Grand Park",
+          "ta_id": "2041648",
+          "ranking": 115,
+          "ta_category": "Nature",
+          "ta_address": "102, Daegongwongwangjang-ro, Gwacheon, Gyeonggi-do 13829 South Korea",
+          "fuzzy": 51.3,
+          "distance_m": 315102.2
+        },
+        {
+          "ta_name": "Daewangam Park",
+          "ta_id": "3694532",
+          "ranking": 129,
+          "ta_category": "Nature",
+          "ta_address": "Ilsan-dong, Dong-gu, Ulsan South Korea",
+          "fuzzy": 48.6,
+          "distance_m": 57352.9
+        },
+        {
+          "ta_name": "Daepo Port",
+          "ta_id": "6208671",
+          "ranking": 456,
+          "ta_category": "Other",
+          "ta_address": "Daepo-dong, Sokcho, Gangwon-do South Korea",
+          "fuzzy": 48.5,
+          "distance_m": 343567.3
+        },
+        {
+          "ta_name": "Seoul Daehangno",
+          "ta_id": "553213",
+          "ranking": 384,
+          "ta_category": "Other",
+          "ta_address": "Hyehwa-dong, Jongno-gu, Seoul South Korea",
+          "fuzzy": 47.4,
+          "distance_m": 329866.5
+        },
+        {
+          "ta_name": "Migliore Dongdaemun Shop",
+          "ta_id": "1383393",
+          "ranking": 344,
+          "ta_category": "Shopping",
+          "ta_address": "18-185 Euljiro 6-ga, Jung-gu, Seoul South Korea",
+          "fuzzy": 46.8,
+          "distance_m": 328351.5
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Bupyeong Kkangtong Market",
+          "ta_id": "8591964",
+          "ranking": 383,
+          "ta_category": "Shopping",
+          "ta_address": "32, Junggu-ro 33beon-gil, Jung-gu, Busan 48977 South Korea",
+          "fuzzy": 29.2,
+          "distance_m": 104.5
+        },
+        {
+          "ta_name": "Gukje Market",
+          "ta_id": "1718638",
+          "ranking": 71,
+          "ta_category": "Shopping",
+          "ta_address": "38, Gukjesijang 2-gil, Jung-gu, Busan 48946 South Korea",
+          "fuzzy": 34.3,
+          "distance_m": 398.1
+        },
+        {
+          "ta_name": "BIFF Square",
+          "ta_id": "1605555",
+          "ranking": 53,
+          "ta_category": "Other",
+          "ta_address": "Nampo-dong, Jung-gu, Busan South Korea",
+          "fuzzy": 29.4,
+          "distance_m": 459.6
+        },
+        {
+          "ta_name": "Busan Tower",
+          "ta_id": "12932545",
+          "ranking": 149,
+          "ta_category": "Other",
+          "ta_address": "37-30, Yongdusan-gil, Jung-gu, Busan 48950 South Korea",
+          "fuzzy": 29.4,
+          "distance_m": 572.6
+        },
+        {
+          "ta_name": "Yongdusan Park",
+          "ta_id": "1632406",
+          "ranking": 143,
+          "ta_category": "Nature",
+          "ta_address": "37-55, Yongdusan-gil, Busan 48950 South Korea",
+          "fuzzy": 32.4,
+          "distance_m": 649.5
+        },
+        {
+          "ta_name": "Busan Port",
+          "ta_id": "2168903",
+          "ranking": 200,
+          "ta_category": "Other",
+          "ta_address": "Jung-gu, Busan South Korea",
+          "fuzzy": 36.4,
+          "distance_m": 679.0
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "dataset": "korea",
+      "ctt_name": "밀양집 (Miryangjip)",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Bupyeong Kkangtong Market",
+        "ranking": 383
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Hyangiram Hermitage",
+          "ta_id": "3164609",
+          "ranking": 184,
+          "ta_category": "Cultural Experience",
+          "ta_address": "60, Hyangiram-ro, Dolsan-eup, Yeosu, Jeollanam-do 59778 South Korea",
+          "fuzzy": 42.4,
+          "distance_m": 125134.2
+        },
+        {
+          "ta_name": "Daraengi Village",
+          "ta_id": "5971968",
+          "ranking": 431,
+          "ta_category": "Other",
+          "ta_address": "21, Nammyeon-ro 679beon-gil, Nam-myeon, Namhae-gun, Gyeongsangnam-do 52436 South Korea",
+          "fuzzy": 40.0,
+          "distance_m": 111292.9
+        },
+        {
+          "ta_name": "Soyang River Sky Walk",
+          "ta_id": "12962929",
+          "ranking": 446,
+          "ta_category": "Nature",
+          "ta_address": "2663 Yeongseo-ro, Chuncheon, Gangwon-do 24239 South Korea",
+          "fuzzy": 40.0,
+          "distance_m": 331455.8
+        },
+        {
+          "ta_name": "Hanji Theme Park",
+          "ta_id": "1886991",
+          "ranking": 490,
+          "ta_category": "Other",
+          "ta_address": "151, Hanjigongwon-gil, Wonju, Gangwon-do South Korea",
+          "fuzzy": 40.0,
+          "distance_m": 266817.8
+        },
+        {
+          "ta_name": "Ilyoung Yoowonji",
+          "ta_id": "4087317",
+          "ranking": 594,
+          "ta_category": "Other",
+          "ta_address": "176-16, Samsang-ri, Jangheung-myeon, Yangju, Gyeonggi-do South Korea",
+          "fuzzy": 40.0,
+          "distance_m": 349572.0
+        },
+        {
+          "ta_name": "Adidas Brand Flagship Seoul",
+          "ta_id": "27922656",
+          "ranking": 407,
+          "ta_category": "Shopping",
+          "ta_address": "27 Myeongdong 8-gil M Plaza, Jung-gu, Seoul 04536 South Korea",
+          "fuzzy": 39.0,
+          "distance_m": 329022.9
+        },
+        {
+          "ta_name": "Damyang Juknokwon",
+          "ta_id": "2546638",
+          "ranking": 171,
+          "ta_category": "Nature",
+          "ta_address": "282 Hyanggyo-ri, Damyang-eup, Damyang-gun, Jeollanam-do 517-802 South Korea",
+          "fuzzy": 38.7,
+          "distance_m": 186864.6
+        },
+        {
+          "ta_name": "Dongpirang Village",
+          "ta_id": "4505779",
+          "ranking": 387,
+          "ta_category": "Other",
+          "ta_address": "6-18 Dongpirang 1-gil, Jeongryang-dong, Tongyeong, Gyeongsangnam-do 53052 South Korea",
+          "fuzzy": 37.5,
+          "distance_m": 61556.4
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Bupyeong Kkangtong Market",
+          "ta_id": "8591964",
+          "ranking": 383,
+          "ta_category": "Shopping",
+          "ta_address": "32, Junggu-ro 33beon-gil, Jung-gu, Busan 48977 South Korea",
+          "fuzzy": 25.6,
+          "distance_m": 84.0
+        },
+        {
+          "ta_name": "Gukje Market",
+          "ta_id": "1718638",
+          "ranking": 71,
+          "ta_category": "Shopping",
+          "ta_address": "38, Gukjesijang 2-gil, Jung-gu, Busan 48946 South Korea",
+          "fuzzy": 23.1,
+          "distance_m": 409.4
+        },
+        {
+          "ta_name": "BIFF Square",
+          "ta_id": "1605555",
+          "ranking": 53,
+          "ta_category": "Other",
+          "ta_address": "Nampo-dong, Jung-gu, Busan South Korea",
+          "fuzzy": 16.0,
+          "distance_m": 468.3
+        },
+        {
+          "ta_name": "Busan Tower",
+          "ta_id": "12932545",
+          "ranking": 149,
+          "ta_category": "Other",
+          "ta_address": "37-30, Yongdusan-gil, Jung-gu, Busan 48950 South Korea",
+          "fuzzy": 24.0,
+          "distance_m": 603.1
+        },
+        {
+          "ta_name": "Yongdusan Park",
+          "ta_id": "1632406",
+          "ranking": 143,
+          "ta_category": "Nature",
+          "ta_address": "37-55, Yongdusan-gil, Busan 48950 South Korea",
+          "fuzzy": 28.6,
+          "distance_m": 677.4
+        },
+        {
+          "ta_name": "Busan Port",
+          "ta_id": "2168903",
+          "ranking": 200,
+          "ta_category": "Other",
+          "ta_address": "Jung-gu, Busan South Korea",
+          "fuzzy": 25.0,
+          "distance_m": 678.5
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "dataset": "korea",
+      "ctt_name": "Exploring a bustling shopping district",
+      "ctt_category": "Shopping",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Adidas Brand Flagship Seoul",
+        "ranking": 407
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Yuseong Hot Springs Public Foot Bath",
+          "ta_id": "2478925",
+          "ranking": 159,
+          "ta_category": "Other",
+          "ta_address": "574, Bongmyeong-dong, Yuseong-gu, Daejeon 34186 South Korea",
+          "fuzzy": 48.6,
+          "distance_m": 137959.3
+        },
+        {
+          "ta_name": "Seodaemun Prison History Hall",
+          "ta_id": "1440196",
+          "ranking": 105,
+          "ta_category": "Cultural Experience",
+          "ta_address": "251 Tongil-Ro, Seodaemun-Gu, Seoul 03628 South Korea",
+          "fuzzy": 47.8,
+          "distance_m": 2880.2
+        },
+        {
+          "ta_name": "Myeongdong Shopping Street",
+          "ta_id": "553546",
+          "ranking": 2,
+          "ta_category": "Other",
+          "ta_address": "Jung-gu, Seoul South Korea",
+          "fuzzy": 46.9,
+          "distance_m": 164.5
+        },
+        {
+          "ta_name": "Dongdaemun Shopping Complex",
+          "ta_id": "1478599",
+          "ranking": 157,
+          "ta_category": "Shopping",
+          "ta_address": "289-3 Jongno 6-ga, Jongno-gu, Seoul South Korea",
+          "fuzzy": 46.2,
+          "distance_m": 2251.5
+        },
+        {
+          "ta_name": "Museum of Contemporary Art Busan",
+          "ta_id": "14789638",
+          "ranking": 406,
+          "ta_category": "Cultural Experience",
+          "ta_address": "1191, Nakdongnam-ro, Saha-gu, Busan 49300 South Korea",
+          "fuzzy": 45.7,
+          "distance_m": 324235.6
+        },
+        {
+          "ta_name": "Jeondong Catholic Church",
+          "ta_id": "3805436",
+          "ranking": 426,
+          "ta_category": "Cultural Experience",
+          "ta_address": "200-1, Jeon-dong, Wansan-gu, Jeonju, Jeollabuk-do 560-040 South Korea",
+          "fuzzy": 45.2,
+          "distance_m": 194967.3
+        },
+        {
+          "ta_name": "Lotte Department Store Busan Main",
+          "ta_id": "12269268",
+          "ranking": 267,
+          "ta_category": "Shopping",
+          "ta_address": "772, Gaya-daero, Busanjin-gu Lotte department store Gwangbok, Busan 47285 South Korea",
+          "fuzzy": 45.1,
+          "distance_m": 329873.7
+        },
+        {
+          "ta_name": "Hyundai Premium Outlet Songdo",
+          "ta_id": "10412262",
+          "ranking": 164,
+          "ta_category": "Shopping",
+          "ta_address": "123, Songdogukje-daero, Yeonsu-gu, Incheon 21984 South Korea",
+          "fuzzy": 44.8,
+          "distance_m": 35133.8
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Adidas Brand Flagship Seoul",
+          "ta_id": "27922656",
+          "ranking": 407,
+          "ta_category": "Shopping",
+          "ta_address": "27 Myeongdong 8-gil M Plaza, Jung-gu, Seoul 04536 South Korea",
+          "fuzzy": 33.8,
+          "distance_m": 44.9
+        },
+        {
+          "ta_name": "Myeongdong Cat Playground",
+          "ta_id": "7149661",
+          "ranking": 377,
+          "ta_category": "Other",
+          "ta_address": "37-14, Myeongdong 8-gil 3rd Floor, Seoul 04536 South Korea",
+          "fuzzy": 34.9,
+          "distance_m": 53.2
+        },
+        {
+          "ta_name": "Myeongdong Shopping Street",
+          "ta_id": "553546",
+          "ranking": 2,
+          "ta_category": "Other",
+          "ta_address": "Jung-gu, Seoul South Korea",
+          "fuzzy": 46.9,
+          "distance_m": 164.5
+        },
+        {
+          "ta_name": "Myeongdong Underground Shopping Center",
+          "ta_id": "11879752",
+          "ranking": 349,
+          "ta_category": "Shopping",
+          "ta_address": "B 72, Namdaemun-ro, Jung-gu, Seoul 04535 South Korea",
+          "fuzzy": 44.7,
+          "distance_m": 180.6
+        },
+        {
+          "ta_name": "Myeongdong NANTA Theater",
+          "ta_id": "324915",
+          "ranking": 45,
+          "ta_category": "Other",
+          "ta_address": "26, Myeongdong-gil, Jung-gu UNESCO Hall 3F, Seoul 04536 South Korea",
+          "fuzzy": 25.8,
+          "distance_m": 194.6
+        },
+        {
+          "ta_name": "Cookin' NANTA (Myeongdong)",
+          "ta_id": "12518697",
+          "ranking": 460,
+          "ta_category": "Other",
+          "ta_address": "7, Chungjeong-ro, Seodaemun-gu Chungjeongno NANTA Theatre, Seoul 04536 South Korea",
+          "fuzzy": 32.8,
+          "distance_m": 204.5
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "dataset": "korea",
+      "ctt_name": "Incheon International Airport (인천국제공항)",
+      "ctt_category": "Cultural Experience",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Incheon Airport Transit Tour",
+        "ranking": 420
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Incheon Airport Transit Tour",
+          "ta_id": "2045868",
+          "ranking": 420,
+          "ta_category": "Other",
+          "ta_address": "Incheon South Korea",
+          "fuzzy": 62.5,
+          "distance_m": 47.4
+        },
+        {
+          "ta_name": "Chuncheon International Mime Festival",
+          "ta_id": "10020503",
+          "ranking": 537,
+          "ta_category": "Other",
+          "ta_address": "13, Munyehoegwan-gil, Hyoja 1-dong,, Chuncheon, Gangwon-do South Korea",
+          "fuzzy": 57.5,
+          "distance_m": 121975.9
+        },
+        {
+          "ta_name": "Gimhae Airport Tourist Information Center (International Terminal)",
+          "ta_id": "8121598",
+          "ranking": 545,
+          "ta_category": "Other",
+          "ta_address": "108, Gonghangjinip-ro, Daejeo 2-dong, Gangseo-gu, Busan South Korea",
+          "fuzzy": 56.0,
+          "distance_m": 337752.1
+        },
+        {
+          "ta_name": "Busan International Film Festival",
+          "ta_id": "10020502",
+          "ranking": 580,
+          "ta_category": "Other",
+          "ta_address": "120, Suyeonggangbyeon-daero, Haeundae-gu Busan Cinema Center, Busan 48058 South Korea",
+          "fuzzy": 52.2,
+          "distance_m": 348639.6
+        },
+        {
+          "ta_name": "National Gwacheon Science Museum",
+          "ta_id": "3164771",
+          "ranking": 376,
+          "ta_category": "Cultural Experience",
+          "ta_address": "706 Gwacheon-dong, Gwacheon, Gyeonggi-do South Korea",
+          "fuzzy": 50.0,
+          "distance_m": 48967.9
+        },
+        {
+          "ta_name": "AREX (Airport Railroad Express)",
+          "ta_id": "2058117",
+          "ranking": 205,
+          "ta_category": "Other",
+          "ta_address": "46, Geombawi-ro, Seo-gu Incheon International Airport Station ~ Seoul Station, Incheon 22694 South Korea",
+          "fuzzy": 49.2,
+          "distance_m": 241.4
+        },
+        {
+          "ta_name": "Jirisan National Park",
+          "ta_id": "3694433",
+          "ranking": 280,
+          "ta_category": "Other",
+          "ta_address": "전라남도 구례군, 전라북도 남원시, 경상남도 산청군, Hadong-gun, Gyeongsangnam-do South Korea",
+          "fuzzy": 49.1,
+          "distance_m": 258042.7
+        },
+        {
+          "ta_name": "Korean National Maritime Museum",
+          "ta_id": "2686903",
+          "ranking": 437,
+          "ta_category": "Cultural Experience",
+          "ta_address": "136 Namnong-ro, Mokpo, Jeollanam-do South Korea",
+          "fuzzy": 47.8,
+          "distance_m": 295488.7
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Incheon Airport Transit Tour",
+          "ta_id": "2045868",
+          "ranking": 420,
+          "ta_category": "Other",
+          "ta_address": "Incheon South Korea",
+          "fuzzy": 62.5,
+          "distance_m": 47.4
+        },
+        {
+          "ta_name": "AREX (Airport Railroad Express)",
+          "ta_id": "2058117",
+          "ranking": 205,
+          "ta_category": "Other",
+          "ta_address": "46, Geombawi-ro, Seo-gu Incheon International Airport Station ~ Seoul Station, Incheon 22694 South Korea",
+          "fuzzy": 49.2,
+          "distance_m": 241.4
+        },
+        {
+          "ta_name": "Cimer",
+          "ta_id": "15758010",
+          "ranking": 154,
+          "ta_category": "Entertainment",
+          "ta_address": "186, Yeongjonghaeannam-ro 321beon-gil, Jung-gu, Incheon 22382 South Korea",
+          "fuzzy": 19.5,
+          "distance_m": 1527.0
+        },
+        {
+          "ta_name": "Masian Beach",
+          "ta_id": "7738841",
+          "ranking": 529,
+          "ta_category": "Nature",
+          "ta_address": "118, Masiran-ro, Jung-gu, Incheon 22385 South Korea",
+          "fuzzy": 29.2,
+          "distance_m": 3682.3
+        },
+        {
+          "ta_name": "Incheon Bridge",
+          "ta_id": "3821718",
+          "ranking": 132,
+          "ta_category": "Other",
+          "ta_address": "Jung-gu, Incheon South Korea",
+          "fuzzy": 36.0,
+          "distance_m": 6099.8
+        },
+        {
+          "ta_name": "Muuido Island",
+          "ta_id": "4412910",
+          "ranking": 317,
+          "ta_category": "Other",
+          "ta_address": "Muui-dong, Jung-gu, Incheon South Korea",
+          "fuzzy": 20.4,
+          "distance_m": 6789.9
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "dataset": "korea",
+      "ctt_name": "Incheon Airport Food Court (인천공항 푸드코트)",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Incheon Airport Transit Tour",
+        "ranking": 420
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Incheon Airport Transit Tour",
+          "ta_id": "2045868",
+          "ranking": 420,
+          "ta_category": "Other",
+          "ta_address": "Incheon South Korea",
+          "fuzzy": 53.1,
+          "distance_m": 114.3
+        },
+        {
+          "ta_name": "Sinchon Food&drinking Tour",
+          "ta_id": "553246",
+          "ranking": 305,
+          "ta_category": "Other",
+          "ta_address": "Seoul South Korea",
+          "fuzzy": 45.2,
+          "distance_m": 44616.7
+        },
+        {
+          "ta_name": "Hongcheon Ginkgo Forest",
+          "ta_id": "11695367",
+          "ranking": 493,
+          "ta_category": "Nature",
+          "ta_address": "686-4 Gwangwon-ri, Nae-myeon, Hongcheon-gun, Gangwon-do South Korea",
+          "fuzzy": 44.1,
+          "distance_m": 182873.2
+        },
+        {
+          "ta_name": "Gimhae Airport Tourist Information Center (International Terminal)",
+          "ta_id": "8121598",
+          "ranking": 545,
+          "ta_category": "Other",
+          "ta_address": "108, Gonghangjinip-ro, Daejeo 2-dong, Gangseo-gu, Busan South Korea",
+          "fuzzy": 44.0,
+          "distance_m": 337754.2
+        },
+        {
+          "ta_name": "Pocheon Art Valley",
+          "ta_id": "3822080",
+          "ranking": 202,
+          "ta_category": "Nature",
+          "ta_address": "234, Art valley-ro, Sinbuk-myeon, Pocheon, Gyeonggi-do 11139 South Korea",
+          "fuzzy": 40.7,
+          "distance_m": 87103.6
+        },
+        {
+          "ta_name": "Incheon Grand Park",
+          "ta_id": "3682086",
+          "ranking": 232,
+          "ta_category": "Nature",
+          "ta_address": "Jangsu-dong, Namdong-gu 238, Munemi-ro, Incheon South Korea",
+          "fuzzy": 40.7,
+          "distance_m": 26962.7
+        },
+        {
+          "ta_name": "Incheon Bridge",
+          "ta_id": "3821718",
+          "ranking": 132,
+          "ta_category": "Other",
+          "ta_address": "Jung-gu, Incheon South Korea",
+          "fuzzy": 40.0,
+          "distance_m": 6211.9
+        },
+        {
+          "ta_name": "AREX (Airport Railroad Express)",
+          "ta_id": "2058117",
+          "ranking": 205,
+          "ta_category": "Other",
+          "ta_address": "46, Geombawi-ro, Seo-gu Incheon International Airport Station ~ Seoul Station, Incheon 22694 South Korea",
+          "fuzzy": 40.0,
+          "distance_m": 255.1
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Incheon Airport Transit Tour",
+          "ta_id": "2045868",
+          "ranking": 420,
+          "ta_category": "Other",
+          "ta_address": "Incheon South Korea",
+          "fuzzy": 53.1,
+          "distance_m": 114.3
+        },
+        {
+          "ta_name": "AREX (Airport Railroad Express)",
+          "ta_id": "2058117",
+          "ranking": 205,
+          "ta_category": "Other",
+          "ta_address": "46, Geombawi-ro, Seo-gu Incheon International Airport Station ~ Seoul Station, Incheon 22694 South Korea",
+          "fuzzy": 40.0,
+          "distance_m": 255.1
+        },
+        {
+          "ta_name": "Cimer",
+          "ta_id": "15758010",
+          "ranking": 154,
+          "ta_category": "Entertainment",
+          "ta_address": "186, Yeongjonghaeannam-ro 321beon-gil, Jung-gu, Incheon 22382 South Korea",
+          "fuzzy": 14.6,
+          "distance_m": 1481.7
+        },
+        {
+          "ta_name": "Masian Beach",
+          "ta_id": "7738841",
+          "ranking": 529,
+          "ta_category": "Nature",
+          "ta_address": "118, Masiran-ro, Jung-gu, Incheon 22385 South Korea",
+          "fuzzy": 20.8,
+          "distance_m": 3558.9
+        },
+        {
+          "ta_name": "Incheon Bridge",
+          "ta_id": "3821718",
+          "ranking": 132,
+          "ta_category": "Other",
+          "ta_address": "Jung-gu, Incheon South Korea",
+          "fuzzy": 40.0,
+          "distance_m": 6211.9
+        },
+        {
+          "ta_name": "Muuido Island",
+          "ta_id": "4412910",
+          "ranking": 317,
+          "ta_category": "Other",
+          "ta_address": "Muui-dong, Jung-gu, Incheon South Korea",
+          "fuzzy": 20.4,
+          "distance_m": 6674.2
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "dataset": "korea",
+      "ctt_name": "마초쉐프 천안점 (Macho Chef Cheonan Branch)",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Arario Gallery",
+        "ranking": 461
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Cheongok Golden Bat Cave",
+          "ta_id": "6208732",
+          "ranking": 527,
+          "ta_category": "Other",
+          "ta_address": "50 Donggul-ro, Donghae, Gangwon-do South Korea",
+          "fuzzy": 44.8,
+          "distance_m": 189838.9
+        },
+        {
+          "ta_name": "Busan Gamcheon Culture Village",
+          "ta_id": "3901349",
+          "ranking": 12,
+          "ta_category": "Shopping",
+          "ta_address": "203, Gamnae 2-ro, Saha-gu, Busan 49368 South Korea",
+          "fuzzy": 43.8,
+          "distance_m": 253835.9
+        },
+        {
+          "ta_name": "Heogyun and Heonanseolheon Memorial Hall",
+          "ta_id": "6732922",
+          "ranking": 547,
+          "ta_category": "Cultural Experience",
+          "ta_address": "477-8, Chodang-dong, Gangneung, Gangwon-do South Korea",
+          "fuzzy": 43.2,
+          "distance_m": 189136.6
+        },
+        {
+          "ta_name": "Cheonmachong Tomb",
+          "ta_id": "2092991",
+          "ranking": 111,
+          "ta_category": "Cultural Experience",
+          "ta_address": "89-2, Hwangnam-dong, Gyeongju, Gyeongsangbuk-do South Korea",
+          "fuzzy": 43.1,
+          "distance_m": 213888.8
+        },
+        {
+          "ta_name": "Laveniche March Avenue",
+          "ta_id": "14789738",
+          "ranking": 386,
+          "ta_category": "Nature",
+          "ta_address": "12, Gimpohangang 4-ro, Gimpo, Gyeonggi-do 10090 South Korea",
+          "fuzzy": 42.9,
+          "distance_m": 100622.6
+        },
+        {
+          "ta_name": "Dacheon Beach",
+          "ta_id": "4504783",
+          "ranking": 335,
+          "ta_category": "Nature",
+          "ta_address": "Sinheuk-dong, Boryeong, Chungcheongnam-do South Korea",
+          "fuzzy": 42.6,
+          "distance_m": 80678.7
+        },
+        {
+          "ta_name": "Incheon Grand Park",
+          "ta_id": "3682086",
+          "ranking": 232,
+          "ta_category": "Nature",
+          "ta_address": "Jangsu-dong, Namdong-gu 238, Munemi-ro, Incheon South Korea",
+          "fuzzy": 42.3,
+          "distance_m": 79546.4
+        },
+        {
+          "ta_name": "Bucheon Botanical Garden",
+          "ta_id": "4798693",
+          "ranking": 551,
+          "ta_category": "Nature",
+          "ta_address": "660 Gilju-ro, Bucheon, Gyeonggi-do 14656 South Korea",
+          "fuzzy": 41.4,
+          "distance_m": 82090.6
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Arario Gallery",
+          "ta_id": "8077001",
+          "ranking": 461,
+          "ta_category": "Shopping",
+          "ta_address": "43, Mannam-ro, Dongnam-gu, Cheonan, Chungcheongnam-do 31120 South Korea",
+          "fuzzy": 20.8,
+          "distance_m": 129.8
+        },
+        {
+          "ta_name": "Gagwonsa Temple",
+          "ta_id": "3805391",
+          "ranking": 353,
+          "ta_category": "Cultural Experience",
+          "ta_address": "San 98-83, Anseo-dong, Cheonan, Chungcheongnam-do 330-180 South Korea",
+          "fuzzy": 24.5,
+          "distance_m": 4074.2
+        },
+        {
+          "ta_name": "The Independence Hall of Korea",
+          "ta_id": "2069142",
+          "ranking": 321,
+          "ta_category": "Cultural Experience",
+          "ta_address": "95, Sambang-ro, Mokcheon-eup, Dongnam-gu, Cheonan, Chungcheongnam-do 31232 South Korea",
+          "fuzzy": 31.2,
+          "distance_m": 7316.5
+        },
+        {
+          "ta_name": "Hyeonchungsa Shrine",
+          "ta_id": "3805441",
+          "ranking": 438,
+          "ta_category": "Cultural Experience",
+          "ta_address": "126, Hyeonchungsa-gil, Yeomchi-eup, Asan, Chungcheongnam-do 31451 South Korea",
+          "fuzzy": 30.2,
+          "distance_m": 10974.4
+        },
+        {
+          "ta_name": "Gingko Tree Road",
+          "ta_id": "13399821",
+          "ranking": 554,
+          "ta_category": "Nature",
+          "ta_address": "502-3, Baegam-ri, Yeomchi-eup Gokgyocheon Stream, Asan, Chungcheongnam-do South Korea",
+          "fuzzy": 20.0,
+          "distance_m": 12936.3
+        },
+        {
+          "ta_name": "Oeam Folk Village",
+          "ta_id": "3805622",
+          "ranking": 410,
+          "ta_category": "Other",
+          "ta_address": "Oeam-ri, Songak-myeon, Asan, Chungcheongnam-do 336-921 South Korea",
+          "fuzzy": 23.5,
+          "distance_m": 15967.4
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "dataset": "korea",
+      "ctt_name": "Koreana Hotel",
+      "ctt_category": "Accommodation",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "I Love Seoul Tour",
+        "ranking": 467
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Korea House",
+          "ta_id": "1958930",
+          "ranking": 207,
+          "ta_category": "Other",
+          "ta_address": "80-2 Pildong 2-ga, Jung-gu, Seoul South Korea",
+          "fuzzy": 75.0,
+          "distance_m": 1813.6
+        },
+        {
+          "ta_name": "Korean Folk Village",
+          "ta_id": "554342",
+          "ranking": 42,
+          "ta_category": "Cultural Experience",
+          "ta_address": "90, Minsokchon-ro, Giheung-gu, Yongin, Gyeonggi-do 17075 South Korea",
+          "fuzzy": 62.5,
+          "distance_m": 36497.3
+        },
+        {
+          "ta_name": "Here Korea Travel",
+          "ta_id": "7240298",
+          "ranking": 478,
+          "ta_category": "Other",
+          "ta_address": "Seoul South Korea",
+          "fuzzy": 60.0,
+          "distance_m": 1134.0
+        },
+        {
+          "ta_name": "Woljeongsa Temple",
+          "ta_id": "1887049",
+          "ranking": 332,
+          "ta_category": "Cultural Experience",
+          "ta_address": "374-8, Odaesan-ro, Dongsan-ri, Jinbu-myeon, Pyeongchang-gun, Gangwon-do 25318 South Korea",
+          "fuzzy": 53.3,
+          "distance_m": 143452.5
+        },
+        {
+          "ta_name": "Lotte World",
+          "ta_id": "324891",
+          "ranking": 16,
+          "ta_category": "Other",
+          "ta_address": "240, Olympic-ro, Songpa-gu, Seoul 138-721 South Korea",
+          "fuzzy": 50.0,
+          "distance_m": 12448.1
+        },
+        {
+          "ta_name": "Tongdosa Temple",
+          "ta_id": "1231030",
+          "ranking": 252,
+          "ta_category": "Cultural Experience",
+          "ta_address": "108, Tongdosa-ro, Habuk-myeon, Yangsan, Gyeongsangnam-do 50501 South Korea",
+          "fuzzy": 50.0,
+          "distance_m": 297118.9
+        },
+        {
+          "ta_name": "Wawoojeongsa Temple",
+          "ta_id": "6494456",
+          "ranking": 423,
+          "ta_category": "Cultural Experience",
+          "ta_address": "89-19, Haesil-ro, Cheoin-gu, Yongin, Gyeonggi-do 17142 South Korea",
+          "fuzzy": 50.0,
+          "distance_m": 50643.6
+        },
+        {
+          "ta_name": "Yakchunsa Temple",
+          "ta_id": "1675959",
+          "ranking": 230,
+          "ta_category": "Cultural Experience",
+          "ta_address": "1165 Daepo-dong, Seogwipo, Jeju Island 697-320 South Korea",
+          "fuzzy": 48.3,
+          "distance_m": 482988.7
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "I Love Seoul Tour",
+          "ta_id": "7306122",
+          "ranking": 467,
+          "ta_category": "Other",
+          "ta_address": "Seoul South Korea",
+          "fuzzy": 40.0,
+          "distance_m": 3.5
+        },
+        {
+          "ta_name": "Seoul City Hall",
+          "ta_id": "4084344",
+          "ranking": 155,
+          "ta_category": "Other",
+          "ta_address": "31 Taepyeongno 1-ga, Jung-gu, Seoul South Korea",
+          "fuzzy": 28.6,
+          "distance_m": 231.5
+        },
+        {
+          "ta_name": "Louis Vuitton Visionary Journeys Seoul",
+          "ta_id": "34148009",
+          "ranking": 339,
+          "ta_category": "Shopping",
+          "ta_address": "63, Sogong-ro, Jung-gu, Seoul, Republic of Korea 63, Sogong-ro, Jung-gu, Seoul 04530 South Korea",
+          "fuzzy": 27.5,
+          "distance_m": 284.3
+        },
+        {
+          "ta_name": "Statue of Admiral Yi Sun-Sin",
+          "ta_id": "592484",
+          "ranking": 218,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Sejing-ro, Jongno-gu, Seoul South Korea",
+          "fuzzy": 24.4,
+          "distance_m": 292.8
+        },
+        {
+          "ta_name": "Deoksugung",
+          "ta_id": "324887",
+          "ranking": 68,
+          "ta_category": "Cultural Experience",
+          "ta_address": "99 Sejong-daero, Jung-gu, Seoul 04519 South Korea",
+          "fuzzy": 26.1,
+          "distance_m": 294.6
+        },
+        {
+          "ta_name": "Cosmo. Jin Tour - Day Tours",
+          "ta_id": "5302822",
+          "ranking": 479,
+          "ta_category": "Other",
+          "ta_address": "#205, 16, Eulji-ro Jung-gu, Seoul 04533 South Korea",
+          "fuzzy": 27.0,
+          "distance_m": 373.4
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "dataset": "korea",
+      "ctt_name": "Gyeongbokgung Palace",
+      "ctt_category": "Cultural Experience",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Here Korea Travel",
+        "ranking": 478
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Gyeongbokgung Palace",
+          "ta_id": "324888",
+          "ranking": 1,
+          "ta_category": "Cultural Experience",
+          "ta_address": "161 Sajik-ro, Jongno-gu, Seoul South Korea",
+          "fuzzy": 100.0,
+          "distance_m": 192.0
+        },
+        {
+          "ta_name": "Changgyeonggung Palace",
+          "ta_id": "1554603",
+          "ranking": 72,
+          "ta_category": "Other",
+          "ta_address": "185 Changgyeonggung-ro Jongno-gu, Seoul 03072 South Korea",
+          "fuzzy": 81.0,
+          "distance_m": 1572.9
+        },
+        {
+          "ta_name": "Changdeokgung Palace",
+          "ta_id": "320359",
+          "ranking": 9,
+          "ta_category": "Cultural Experience",
+          "ta_address": "99, Yulgok-ro Jongno-gu, Seoul 03072 South Korea",
+          "fuzzy": 75.0,
+          "distance_m": 1875.5
+        },
+        {
+          "ta_name": "Hwaseong Haenggung Palace",
+          "ta_id": "2255313",
+          "ranking": 185,
+          "ta_category": "Cultural Experience",
+          "ta_address": "825, Jeongjo-ro, Paldal-gu, Suwon, Gyeonggi-do 16258 South Korea",
+          "fuzzy": 62.2,
+          "distance_m": 33046.8
+        },
+        {
+          "ta_name": "Cheongpyeong Lake",
+          "ta_id": "4504784",
+          "ranking": 487,
+          "ta_category": "Other",
+          "ta_address": "Hoegok-ri, Seorak-myeon, Gapyeong-gun, Gyeonggi-do South Korea",
+          "fuzzy": 59.5,
+          "distance_m": 44552.3
+        },
+        {
+          "ta_name": "Gyeongpodae",
+          "ta_id": "1966434",
+          "ranking": 362,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Jeo-dong, Gangneung, Gangwon-do South Korea",
+          "fuzzy": 58.1,
+          "distance_m": 170536.6
+        },
+        {
+          "ta_name": "Gyeongamdong Railroad Town",
+          "ta_id": "12257371",
+          "ranking": 468,
+          "ta_category": "Other",
+          "ta_address": "14 Gyeongchon 4-Gil, Gunsan, Jeollabuk-do 54033 South Korea",
+          "fuzzy": 56.5,
+          "distance_m": 178806.6
+        },
+        {
+          "ta_name": "Donggung Palace and Wolji Pond",
+          "ta_id": "1554895",
+          "ranking": 54,
+          "ta_category": "Other",
+          "ta_address": "Inwang-dong, Gyeongju, Gyeongsangbuk-do 38163 South Korea",
+          "fuzzy": 56.0,
+          "distance_m": 278829.0
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Here Korea Travel",
+          "ta_id": "7240298",
+          "ranking": 478,
+          "ta_category": "Other",
+          "ta_address": "Seoul South Korea",
+          "fuzzy": 27.0,
+          "distance_m": 91.9
+        },
+        {
+          "ta_name": "National Palace Museum of Korea",
+          "ta_id": "1836198",
+          "ranking": 198,
+          "ta_category": "Cultural Experience",
+          "ta_address": "12 Hyoja-ro, Jongno-gu, Seoul 03045 South Korea",
+          "fuzzy": 43.1,
+          "distance_m": 169.7
+        },
+        {
+          "ta_name": "Gyeongbokgung Palace",
+          "ta_id": "324888",
+          "ranking": 1,
+          "ta_category": "Cultural Experience",
+          "ta_address": "161 Sajik-ro, Jongno-gu, Seoul South Korea",
+          "fuzzy": 100.0,
+          "distance_m": 192.0
+        },
+        {
+          "ta_name": "Gwanghwamun Gate",
+          "ta_id": "590748",
+          "ranking": 67,
+          "ta_category": "Cultural Experience",
+          "ta_address": "161 Sajik-ro, Jongno-gu, Seoul 03045 South Korea",
+          "fuzzy": 33.3,
+          "distance_m": 200.5
+        },
+        {
+          "ta_name": "National Museum of Modern and Contemporary Art Seoul",
+          "ta_id": "3871936",
+          "ranking": 93,
+          "ta_category": "Cultural Experience",
+          "ta_address": "30, Samcheong-ro, Jongno-gu, Seoul 03062 South Korea",
+          "fuzzy": 22.2,
+          "distance_m": 365.4
+        },
+        {
+          "ta_name": "Gwanghwamun Square",
+          "ta_id": "6847900",
+          "ranking": 77,
+          "ta_category": "Other",
+          "ta_address": "Sejongdaelo 172, Seoul South Korea",
+          "fuzzy": 42.1,
+          "distance_m": 394.6
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "dataset": "korea",
+      "ctt_name": "우유부단 (U-U-Boo-Dan)",
+      "ctt_category": "Cafe",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Isidore Farm",
+        "ranking": 534
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Cosmo. Jin Tour - Day Tours",
+          "ta_id": "5302822",
+          "ranking": 479,
+          "ta_category": "Other",
+          "ta_address": "#205, 16, Eulji-ro Jung-gu, Seoul 04533 South Korea",
+          "fuzzy": 50.0,
+          "distance_m": 472708.4
+        },
+        {
+          "ta_name": "Busan Museum",
+          "ta_id": "1758083",
+          "ranking": 307,
+          "ta_category": "Cultural Experience",
+          "ta_address": "948-1 Daeyeon-4dong Nam-gu, Busan 48529 South Korea",
+          "fuzzy": 42.9,
+          "distance_m": 322279.0
+        },
+        {
+          "ta_name": "Bonte Museum",
+          "ta_id": "10088727",
+          "ranking": 432,
+          "ta_category": "Cultural Experience",
+          "ta_address": "69, Sallongnam-ro 762beon-gil, Andeok-myeon, Seogwipo, Jeju Island 63525 South Korea",
+          "fuzzy": 42.9,
+          "distance_m": 7706.7
+        },
+        {
+          "ta_name": "Bangju Church",
+          "ta_id": "9586402",
+          "ranking": 434,
+          "ta_category": "Cultural Experience",
+          "ta_address": "113, Sallongnam-ro 762beon-gil, Andeok-myeon, Jeju, Jeju Island 63525 South Korea",
+          "fuzzy": 41.4,
+          "distance_m": 7241.1
+        },
+        {
+          "ta_name": "Goseong Tal Museum",
+          "ta_id": "4067999",
+          "ranking": 573,
+          "ta_category": "Cultural Experience",
+          "ta_address": "666-18, Yuldae-ri, Goseong-eup, Gyeongsangnam-do South Korea",
+          "fuzzy": 41.2,
+          "distance_m": null
+        },
+        {
+          "ta_name": "Busan Museum of Art",
+          "ta_id": "1891507",
+          "ranking": 348,
+          "ta_category": "Cultural Experience",
+          "ta_address": "58 APEC-ro, Haeundae-gu, Busan 48060 South Korea",
+          "fuzzy": 40.0,
+          "distance_m": 327939.3
+        },
+        {
+          "ta_name": "Busan Premium Outlet",
+          "ta_id": "7002038",
+          "ranking": 395,
+          "ta_category": "Shopping",
+          "ta_address": "1133 Jungwan-lo, Jangan-eup, Gijang-gun, Busan 1644-4001 South Korea",
+          "fuzzy": 38.9,
+          "distance_m": 345526.8
+        },
+        {
+          "ta_name": "BUSAN X the SKY",
+          "ta_id": "23689373",
+          "ranking": 241,
+          "ta_category": "Other",
+          "ta_address": "30, Dalmaji-gil, Haeundae-gu LCT Landmark Tower, Busan 48099 South Korea",
+          "fuzzy": 38.7,
+          "distance_m": 329853.5
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Isidore Farm",
+          "ta_id": "9710217",
+          "ranking": 534,
+          "ta_category": "Other",
+          "ta_address": "53, Sallongnam-ro, Hallim-eup, Jeju, Jeju Island 63021 South Korea",
+          "fuzzy": 14.3,
+          "distance_m": 17.1
+        },
+        {
+          "ta_name": "Saebyeol Oreum",
+          "ta_id": "10464444",
+          "ranking": 402,
+          "ta_category": "Nature",
+          "ta_address": "San 59-8, Bongseong-ri, Ayeol-eup, Jeju, Jeju Island South Korea",
+          "fuzzy": 20.0,
+          "distance_m": 3634.2
+        },
+        {
+          "ta_name": "Shinhwa Theme Park",
+          "ta_id": "12788893",
+          "ranking": 364,
+          "ta_category": "Other",
+          "ta_address": "38 Sinhwayeoksa-Ro 304 Beon-Gil Andeok-myeon, Seogwipo, Jeju Island 63522 South Korea",
+          "fuzzy": 17.6,
+          "distance_m": 4909.8
+        },
+        {
+          "ta_name": "Jeju Aerospace Museum",
+          "ta_id": "8368637",
+          "ranking": 436,
+          "ta_category": "Cultural Experience",
+          "ta_address": "218, Nokchabunjae-ro, Andeok-myeon, Seogwipo, Jeju Island 63521 South Korea",
+          "fuzzy": 32.4,
+          "distance_m": 5500.3
+        },
+        {
+          "ta_name": "ARTE MUSEUM JEJU",
+          "ta_id": "21331654",
+          "ranking": 281,
+          "ta_category": "Shopping",
+          "ta_address": "478 Eorimbi-ro, Aewol-eup, Jeju Island 63038 South Korea",
+          "fuzzy": 31.2,
+          "distance_m": 5676.1
+        },
+        {
+          "ta_name": "O’sulloc Tea Museum",
+          "ta_id": "646087",
+          "ranking": 70,
+          "ta_category": "Cultural Experience",
+          "ta_address": "15, Sinhwayeoksa-ro, Andeok-myeon, Seogwipo, Jeju Island 63521 South Korea",
+          "fuzzy": 22.9,
+          "distance_m": 5869.5
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "dataset": "korea",
+      "ctt_name": "Seongsu-dong Cafe Street",
+      "ctt_category": "Cafe",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Jeongja-dong Cafe Street",
+        "ranking": 556
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Jeongja-dong Cafe Street",
+          "ta_id": "3805390",
+          "ranking": 556,
+          "ta_category": "Other",
+          "ta_address": "Jeongja-dong, Bundang-gu, Seongnam, Gyeonggi-do South Korea",
+          "fuzzy": 87.5,
+          "distance_m": 19738.8
+        },
+        {
+          "ta_name": "Myeongdong Shopping Street",
+          "ta_id": "553546",
+          "ranking": 2,
+          "ta_category": "Other",
+          "ta_address": "Jung-gu, Seoul South Korea",
+          "fuzzy": 68.0,
+          "distance_m": 6739.7
+        },
+        {
+          "ta_name": "Ikseon-dong Hanok Street",
+          "ta_id": "13199013",
+          "ranking": 60,
+          "ta_category": "Other",
+          "ta_address": "Ikseon-dong, Jongno-gu, Seoul South Korea",
+          "fuzzy": 66.7,
+          "distance_m": 6809.0
+        },
+        {
+          "ta_name": "Gungdong Rodeo Street",
+          "ta_id": "12188406",
+          "ranking": 581,
+          "ta_category": "Other",
+          "ta_address": "163, Daehak-ro, Yuseong-gu, Daejeon 34138 South Korea",
+          "fuzzy": 62.2,
+          "distance_m": null
+        },
+        {
+          "ta_name": "Cheonggyecheon Stream",
+          "ta_id": "1046419",
+          "ranking": 8,
+          "ta_category": "Other",
+          "ta_address": "Seoul South Korea",
+          "fuzzy": 57.8,
+          "distance_m": 6897.4
+        },
+        {
+          "ta_name": "Myeong-dong Cathedral",
+          "ta_id": "609340",
+          "ranking": 61,
+          "ta_category": "Cultural Experience",
+          "ta_address": "74 Myeongdong-gil, Jung-gu, Seoul 04537 South Korea",
+          "fuzzy": 57.8,
+          "distance_m": 6570.5
+        },
+        {
+          "ta_name": "Jeju Chilsung Fashion Street",
+          "ta_id": "10427993",
+          "ranking": 492,
+          "ta_category": "Shopping",
+          "ta_address": "Jeju, Jeju Island South Korea",
+          "fuzzy": 57.7,
+          "distance_m": null
+        },
+        {
+          "ta_name": "Haedong Yonggungsa",
+          "ta_id": "21302089",
+          "ranking": 20,
+          "ta_category": "Cultural Experience",
+          "ta_address": "86, Yonggung-gil, Gijang-gun, Busan 46083 South Korea",
+          "fuzzy": 57.1,
+          "distance_m": 325766.8
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Common Ground",
+          "ta_id": "9796664",
+          "ranking": 306,
+          "ta_category": "Shopping",
+          "ta_address": "200, Achasan-ro, Gwangjin-gu, Seoul 05071 South Korea",
+          "fuzzy": 32.4,
+          "distance_m": 842.5
+        },
+        {
+          "ta_name": "Seoul Forest",
+          "ta_id": "4798711",
+          "ranking": 44,
+          "ta_category": "Nature",
+          "ta_address": "273, Ttukseom-ro, Seongdong-gu, Seoul 04770 South Korea",
+          "fuzzy": 38.9,
+          "distance_m": 1319.6
+        },
+        {
+          "ta_name": "Seoul Children's Grand Park",
+          "ta_id": "592490",
+          "ranking": 90,
+          "ta_category": "Nature",
+          "ta_address": "216 Neungdong-ro, Gwangjin-gu, Seoul 04991 South Korea",
+          "fuzzy": 35.3,
+          "distance_m": 2435.2
+        },
+        {
+          "ta_name": "Wiggle Wiggle Dosan",
+          "ta_id": "25790136",
+          "ranking": 455,
+          "ta_category": "Shopping",
+          "ta_address": "31, Eonju-ro 168-gil, Gangnam-gu, Seoul 06017 South Korea",
+          "fuzzy": 32.6,
+          "distance_m": 2539.6
+        },
+        {
+          "ta_name": "Spa Gogyeol",
+          "ta_id": "25234709",
+          "ranking": 229,
+          "ta_category": "Other",
+          "ta_address": "13, Seolleung-Ro 132-Gil, Gangnam-Gu J&C Bldg. 4F, Seoul 06065 South Korea",
+          "fuzzy": 34.3,
+          "distance_m": 2966.1
+        },
+        {
+          "ta_name": "Bongeunsa Temple",
+          "ta_id": "592486",
+          "ranking": 26,
+          "ta_category": "Cultural Experience",
+          "ta_address": "531 Bongeunsa-ro, Gangnam-gu, Seoul 06087 South Korea",
+          "fuzzy": 50.0,
+          "distance_m": 3026.4
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "dataset": "korea",
+      "ctt_name": "술이야 (Suliya)",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Yeongdodaegyo Bridge",
+        "ranking": 587
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Seoul Sky",
+          "ta_id": "12309166",
+          "ranking": 74,
+          "ta_category": "Other",
+          "ta_address": "300, Olympic-ro, Songpa-gu Lotte World Tower 117-123F, Seoul 05551 South Korea",
+          "fuzzy": 42.1,
+          "distance_m": 319653.4
+        },
+        {
+          "ta_name": "Seokbulsa Temple",
+          "ta_id": "5040365",
+          "ranking": 169,
+          "ta_category": "Other",
+          "ta_address": "San 2, Mandeok 1-dong, Buk-gu, Busan South Korea",
+          "fuzzy": 38.5,
+          "distance_m": 13948.4
+        },
+        {
+          "ta_name": "Nami Island",
+          "ta_id": "597358",
+          "ranking": 476,
+          "ta_category": "Other",
+          "ta_address": "1, Namiseom-gil, Namsan-myeon, Chuncheon, Gangwon-do 24464 South Korea",
+          "fuzzy": 38.1,
+          "distance_m": 328712.0
+        },
+        {
+          "ta_name": "Skyroad",
+          "ta_id": "10821864",
+          "ranking": 382,
+          "ta_category": "Other",
+          "ta_address": "83, Junggyo-ro, Jung-gu, Daejeon 34924 South Korea",
+          "fuzzy": 35.3,
+          "distance_m": 199444.6
+        },
+        {
+          "ta_name": "N Seoul Tower",
+          "ta_id": "1169465",
+          "ranking": 3,
+          "ta_category": "Other",
+          "ta_address": "105, Namsangongwon-gil, Yongsan-gu, Seoul 04340 South Korea",
+          "fuzzy": 34.8,
+          "distance_m": 328836.6
+        },
+        {
+          "ta_name": "Guinsa Temple",
+          "ta_id": "4097380",
+          "ranking": 269,
+          "ta_category": "Other",
+          "ta_address": "132-1 Baekja-ri, Yeongchun-myeon, Danyang-gun, Chungcheongbuk-do South Korea",
+          "fuzzy": 34.8,
+          "distance_m": 220946.8
+        },
+        {
+          "ta_name": "Camellia Hill",
+          "ta_id": "9736316",
+          "ranking": 288,
+          "ta_category": "Nature",
+          "ta_address": "166, Byeongang-ro, Andeok-myeon, Seogwipo, Jeju Island 63526 South Korea",
+          "fuzzy": 34.8,
+          "distance_m": 316887.0
+        },
+        {
+          "ta_name": "Muuido Island",
+          "ta_id": "4412910",
+          "ranking": 317,
+          "ta_category": "Other",
+          "ta_address": "Muui-dong, Jung-gu, Incheon South Korea",
+          "fuzzy": 34.8,
+          "distance_m": 347273.4
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Yeongdodaegyo Bridge",
+          "ta_id": "7372651",
+          "ranking": 587,
+          "ta_category": "Other",
+          "ta_address": "46, Taejong-ro, Yeongdo-gu, Busan 49042 South Korea",
+          "fuzzy": 20.0,
+          "distance_m": 59.1
+        },
+        {
+          "ta_name": "Lotte Department Store Busan Main",
+          "ta_id": "12269268",
+          "ranking": 267,
+          "ta_category": "Shopping",
+          "ta_address": "772, Gaya-daero, Busanjin-gu Lotte department store Gwangbok, Busan 47285 South Korea",
+          "fuzzy": 18.6,
+          "distance_m": 197.2
+        },
+        {
+          "ta_name": "Gwangbokro Culture and Fashion street",
+          "ta_id": "1954398",
+          "ranking": 208,
+          "ta_category": "Other",
+          "ta_address": "Gwangbok-dong 1-ga, Jung-gu, Busan 48946 South Korea",
+          "fuzzy": 21.3,
+          "distance_m": 321.6
+        },
+        {
+          "ta_name": "Jagalchi Market",
+          "ta_id": "1372972",
+          "ranking": 41,
+          "ta_category": "Shopping",
+          "ta_address": "52 Jagalchihaean-ro, Busan South Korea",
+          "fuzzy": 24.0,
+          "distance_m": 457.7
+        },
+        {
+          "ta_name": "Yongdusan Park",
+          "ta_id": "1632406",
+          "ranking": 143,
+          "ta_category": "Nature",
+          "ta_address": "37-55, Yongdusan-gil, Busan 48950 South Korea",
+          "fuzzy": 16.7,
+          "distance_m": 491.9
+        },
+        {
+          "ta_name": "Trickeye Museum Busan",
+          "ta_id": "3957014",
+          "ranking": 416,
+          "ta_category": "Cultural Experience",
+          "ta_address": "85, Nampo-dong 6-ga, Jung-gu Nampo Plaza 9F, Busan South Korea",
+          "fuzzy": 25.8,
+          "distance_m": 593.2
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "dataset": "switzerland",
+      "ctt_name": "Exploring the Old Town (Altstadt) of Zurich",
+      "ctt_category": "Cultural Experience",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "WOW Museum - Room for Illusions",
+        "ranking": 319
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Burgdorfer Altstadt",
+          "ta_id": "12825623",
+          "ranking": 568,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Kronenplatz, Burgdorf 3400 Switzerland",
+          "fuzzy": 50.0,
+          "distance_m": 77469.1
+        },
+        {
+          "ta_name": "Observation Decks at Zurich Airport",
+          "ta_id": "8603212",
+          "ranking": 588,
+          "ta_category": "Other",
+          "ta_address": "Zuschauerterrasse Dock B, Level 2 Zurich Airport, Kloten 8058 Switzerland",
+          "fuzzy": 50.0,
+          "distance_m": 8670.8
+        },
+        {
+          "ta_name": "Old Town of Montreux",
+          "ta_id": "546444",
+          "ranking": 204,
+          "ta_category": "Cultural Experience",
+          "ta_address": "rue du Pont, Montreux 1820 Switzerland",
+          "fuzzy": 49.2,
+          "distance_m": 161685.3
+        },
+        {
+          "ta_name": "Basel's Old Town",
+          "ta_id": "3253822",
+          "ranking": 45,
+          "ta_category": "Other",
+          "ta_address": "Altstadt, Basel 4000 Switzerland",
+          "fuzzy": 49.1,
+          "distance_m": 74435.8
+        },
+        {
+          "ta_name": "Railway main station Zurich & ShopVille",
+          "ta_id": "33420736",
+          "ranking": 395,
+          "ta_category": "Other",
+          "ta_address": "Bahnhofplatz Zürich Hauptbahnhof, Zurich 8001 Switzerland",
+          "fuzzy": 48.7,
+          "distance_m": 429.6
+        },
+        {
+          "ta_name": "Jardin Chino De Zurich",
+          "ta_id": "2345271",
+          "ranking": 232,
+          "ta_category": "Nature",
+          "ta_address": "Bellerivestrasse 138, Zurich 8008 Switzerland",
+          "fuzzy": 47.6,
+          "distance_m": 2368.7
+        },
+        {
+          "ta_name": "Rhaetian Railway (RhB) Administration Building",
+          "ta_id": "4226875",
+          "ranking": 574,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Bahnhofstrasse 25, Chur 7000 Switzerland",
+          "fuzzy": 47.1,
+          "distance_m": 94972.1
+        },
+        {
+          "ta_name": "Fox Town Factory Stores",
+          "ta_id": "2238267",
+          "ranking": 66,
+          "ta_category": "Shopping",
+          "ta_address": "Via Angelo Maspoli 18, Mendrisio 6850 Switzerland",
+          "fuzzy": 46.9,
+          "distance_m": 170061.9
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "WOW Museum - Room for Illusions",
+          "ta_id": "20076345",
+          "ranking": 319,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Werdmuhlestrasse 10, Zurich 8001 Switzerland",
+          "fuzzy": 28.6,
+          "distance_m": 121.0
+        },
+        {
+          "ta_name": "Lindenhof Hill",
+          "ta_id": "2201693",
+          "ranking": 46,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Lindenhof, Zurich 8001 Switzerland",
+          "fuzzy": 32.7,
+          "distance_m": 153.3
+        },
+        {
+          "ta_name": "Augusto Giacometti Entrance Hall",
+          "ta_id": "6869112",
+          "ranking": 242,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Bahnhofquai 3, Zurich 8001 Switzerland",
+          "fuzzy": 35.6,
+          "distance_m": 181.4
+        },
+        {
+          "ta_name": "Limmatquai",
+          "ta_id": "8684653",
+          "ranking": 374,
+          "ta_category": "Other",
+          "ta_address": "Zurich 8001 Switzerland",
+          "fuzzy": 19.6,
+          "distance_m": 246.8
+        },
+        {
+          "ta_name": "Bahnhofstrasse",
+          "ta_id": "196026",
+          "ranking": 41,
+          "ta_category": "Other",
+          "ta_address": "Zurich 8001 Switzerland",
+          "fuzzy": 21.8,
+          "distance_m": 262.0
+        },
+        {
+          "ta_name": "St. Peter's Church",
+          "ta_id": "196029",
+          "ranking": 295,
+          "ta_category": "Cultural Experience",
+          "ta_address": "St. Peterhofstatt 1, Zurich 8001 Switzerland",
+          "fuzzy": 20.7,
+          "distance_m": 344.3
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "dataset": "switzerland",
+      "ctt_name": "Relaxing in a park near Bahnhofstrasse",
+      "ctt_category": "Nature",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "WOW Museum - Room for Illusions",
+        "ranking": 319
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Bahnhofstrasse",
+          "ta_id": "196026",
+          "ranking": 41,
+          "ta_category": "Other",
+          "ta_address": "Zurich 8001 Switzerland",
+          "fuzzy": 53.8,
+          "distance_m": 390.9
+        },
+        {
+          "ta_name": "Paragliding Interlaken",
+          "ta_id": "1841736",
+          "ranking": 474,
+          "ta_category": "Other",
+          "ta_address": "Interlaken 3800 Switzerland",
+          "fuzzy": 46.7,
+          "distance_m": 92018.6
+        },
+        {
+          "ta_name": "Botanischen Garten der Universitat Basel",
+          "ta_id": "3247428",
+          "ranking": 255,
+          "ta_category": "Nature",
+          "ta_address": "Spalengraben 8, Basel 4051 Switzerland",
+          "fuzzy": 46.2,
+          "distance_m": 74779.2
+        },
+        {
+          "ta_name": "Cathedrale Saint Pierre",
+          "ta_id": "310772",
+          "ranking": 53,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Cour St-Pierre, Geneva 1204 Switzerland",
+          "fuzzy": 45.9,
+          "distance_m": 223961.1
+        },
+        {
+          "ta_name": "Jardin Botanique Alpin de Meyrin",
+          "ta_id": "2216746",
+          "ranking": 625,
+          "ta_category": "Nature",
+          "ta_address": "Chemin du Jardin Alpin 9, Meyrin, Geneva 1217 Switzerland",
+          "fuzzy": 45.7,
+          "distance_m": 226492.5
+        },
+        {
+          "ta_name": "Nature Park Blausee",
+          "ta_id": "4115284",
+          "ranking": 97,
+          "ta_category": "Nature",
+          "ta_address": "Blausee-Mitholz 3717 Switzerland",
+          "fuzzy": 45.6,
+          "distance_m": 114626.4
+        },
+        {
+          "ta_name": "Nestle Headquarters (Palais Nestle)",
+          "ta_id": "246806",
+          "ranking": 444,
+          "ta_category": "Cultural Experience",
+          "ta_address": "avenue Nestle 55, Vevey 1800 Switzerland",
+          "fuzzy": 45.1,
+          "distance_m": 164207.9
+        },
+        {
+          "ta_name": "Aquabasilea Pratteln",
+          "ta_id": "2445454",
+          "ranking": 309,
+          "ta_category": "Entertainment",
+          "ta_address": "Hardstrasse 57, Pratteln 4133 Switzerland",
+          "fuzzy": 44.8,
+          "distance_m": 66535.7
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "WOW Museum - Room for Illusions",
+          "ta_id": "20076345",
+          "ranking": 319,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Werdmuhlestrasse 10, Zurich 8001 Switzerland",
+          "fuzzy": 29.9,
+          "distance_m": 134.2
+        },
+        {
+          "ta_name": "Augusto Giacometti Entrance Hall",
+          "ta_id": "6869112",
+          "ranking": 242,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Bahnhofquai 3, Zurich 8001 Switzerland",
+          "fuzzy": 37.1,
+          "distance_m": 212.9
+        },
+        {
+          "ta_name": "Railway main station Zurich & ShopVille",
+          "ta_id": "33420736",
+          "ranking": 395,
+          "ta_category": "Other",
+          "ta_address": "Bahnhofplatz Zürich Hauptbahnhof, Zurich 8001 Switzerland",
+          "fuzzy": 34.7,
+          "distance_m": 290.7
+        },
+        {
+          "ta_name": "Lindenhof Hill",
+          "ta_id": "2201693",
+          "ranking": 46,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Lindenhof, Zurich 8001 Switzerland",
+          "fuzzy": 23.1,
+          "distance_m": 308.2
+        },
+        {
+          "ta_name": "Limmatquai",
+          "ta_id": "8684653",
+          "ranking": 374,
+          "ta_category": "Other",
+          "ta_address": "Zurich 8001 Switzerland",
+          "fuzzy": 16.7,
+          "distance_m": 358.8
+        },
+        {
+          "ta_name": "Bahnhofstrasse",
+          "ta_id": "196026",
+          "ranking": 41,
+          "ta_category": "Other",
+          "ta_address": "Zurich 8001 Switzerland",
+          "fuzzy": 53.8,
+          "distance_m": 390.9
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "dataset": "switzerland",
+      "ctt_name": "Zermatt",
+      "ctt_category": "Nature",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Mountaineers' Cemetery",
+        "ranking": 364
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Gameorama",
+          "ta_id": "21053989",
+          "ranking": 69,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Hirschengraben 49, Lucerne 6003 Switzerland",
+          "fuzzy": 50.0,
+          "distance_m": 122288.6
+        },
+        {
+          "ta_name": "Glatt",
+          "ta_id": "2179483",
+          "ranking": 150,
+          "ta_category": "Shopping",
+          "ta_address": "Neue Winterthurerstrasse 99, Wallisellen, Zurich 8304 Switzerland",
+          "fuzzy": 50.0,
+          "distance_m": 167455.6
+        },
+        {
+          "ta_name": "Kornmarkt",
+          "ta_id": "6965763",
+          "ranking": 439,
+          "ta_category": "Other",
+          "ta_address": "Kornmarkt 10, Lucerne 6008 Switzerland",
+          "fuzzy": 50.0,
+          "distance_m": 122538.0
+        },
+        {
+          "ta_name": "Pilatus Luzern",
+          "ta_id": "3233666",
+          "ranking": 4,
+          "ta_category": "Nature",
+          "ta_address": "Schlossweg 1, Kriens, Lucerne 6010 Switzerland",
+          "fuzzy": 47.6,
+          "distance_m": 119559.3
+        },
+        {
+          "ta_name": "Hohematte Park",
+          "ta_id": "8581043",
+          "ranking": 286,
+          "ta_category": "Nature",
+          "ta_address": "Peter-Ober-Allee, Interlaken 3800 Switzerland",
+          "fuzzy": 47.6,
+          "distance_m": 74682.8
+        },
+        {
+          "ta_name": "Gornergrat",
+          "ta_id": "531608",
+          "ranking": 7,
+          "ta_category": "Nature",
+          "ta_address": "Zermatt 3920 Switzerland",
+          "fuzzy": 47.1,
+          "distance_m": 4851.4
+        },
+        {
+          "ta_name": "Marktplatz",
+          "ta_id": "11707048",
+          "ranking": 287,
+          "ta_category": "Shopping",
+          "ta_address": "Basel 4001 Switzerland",
+          "fuzzy": 47.1,
+          "distance_m": 171602.7
+        },
+        {
+          "ta_name": "Limmat",
+          "ta_id": "5526408",
+          "ranking": 115,
+          "ta_category": "Other",
+          "ta_address": "Zurich 8038 Switzerland",
+          "fuzzy": 46.2,
+          "distance_m": 161959.1
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Mountaineers' Cemetery",
+          "ta_id": "3291999",
+          "ranking": 364,
+          "ta_category": "Other",
+          "ta_address": "Kirchstrasse Chiesa di San Maurizio, Zermatt 3920 Switzerland",
+          "fuzzy": 28.6,
+          "distance_m": 56.4
+        },
+        {
+          "ta_name": "Matterhorn Museum - Zermatlantis",
+          "ta_id": "3259431",
+          "ranking": 185,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Kirchplatz 11, Zermatt 3920 Switzerland",
+          "fuzzy": 37.8,
+          "distance_m": 155.5
+        },
+        {
+          "ta_name": "Alpine Ski School",
+          "ta_id": "5973185",
+          "ranking": 463,
+          "ta_category": "Other",
+          "ta_address": "Metzggasse 9 Church Square, Zermatt 3920 Switzerland",
+          "fuzzy": 8.3,
+          "distance_m": 186.2
+        },
+        {
+          "ta_name": "Hinterdorfstrasse",
+          "ta_id": "631803",
+          "ranking": 238,
+          "ta_category": "Nature",
+          "ta_address": "Zermatt 3920 Switzerland",
+          "fuzzy": 25.0,
+          "distance_m": 211.6
+        },
+        {
+          "ta_name": "Summit Ski & Snowboard School",
+          "ta_id": "5993721",
+          "ranking": 476,
+          "ta_category": "Other",
+          "ta_address": "Bahnhofplatz 2, Zermatt 3920 Switzerland",
+          "fuzzy": 17.6,
+          "distance_m": 518.9
+        },
+        {
+          "ta_name": "Sunnegga",
+          "ta_id": "2405210",
+          "ranking": 248,
+          "ta_category": "Other",
+          "ta_address": "Zermatt 3920 Switzerland",
+          "fuzzy": 26.7,
+          "distance_m": 1706.7
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "dataset": "switzerland",
+      "ctt_name": "Brasserie Uno",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Mountaineers' Cemetery",
+        "ranking": 364
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Zoo Basel",
+          "ta_id": "1878118",
+          "ranking": 50,
+          "ta_category": "Other",
+          "ta_address": "Binningerstrasse 40, Basel 4054 Switzerland",
+          "fuzzy": 54.5,
+          "distance_m": 170396.3
+        },
+        {
+          "ta_name": "Berner Munster",
+          "ta_id": "196121",
+          "ranking": 78,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Munsterplatz 1, Bern 3000 Switzerland",
+          "fuzzy": 51.9,
+          "distance_m": 105653.3
+        },
+        {
+          "ta_name": "Basler Papiermuhle",
+          "ta_id": "2390455",
+          "ranking": 58,
+          "ta_category": "Cultural Experience",
+          "ta_address": "St. Alban-Tal 37, Basel 4052 Switzerland",
+          "fuzzy": 51.6,
+          "distance_m": 171095.3
+        },
+        {
+          "ta_name": "Rosengarten",
+          "ta_id": "314751",
+          "ranking": 55,
+          "ta_category": "Nature",
+          "ta_address": "Alter Aargauerstalden 31B, Bern 3006 Switzerland",
+          "fuzzy": 50.0,
+          "distance_m": 105975.9
+        },
+        {
+          "ta_name": "Thun Castle",
+          "ta_id": "314757",
+          "ranking": 133,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Schlossberg 1 Thunplatz, Thun 3600 Switzerland",
+          "fuzzy": 50.0,
+          "distance_m": 82847.1
+        },
+        {
+          "ta_name": "Rheinufer Basel",
+          "ta_id": "4750376",
+          "ranking": 294,
+          "ta_category": "Other",
+          "ta_address": "Unterer Rheinweg, Basel 4000 Switzerland",
+          "fuzzy": 50.0,
+          "distance_m": 172513.0
+        },
+        {
+          "ta_name": "Confiserie Sprungli",
+          "ta_id": "196053",
+          "ranking": 458,
+          "ta_category": "Shopping",
+          "ta_address": "Bahnhofstrasse 21 Paradeplatz, Zurich 8001 Switzerland",
+          "fuzzy": 50.0,
+          "distance_m": 161830.9
+        },
+        {
+          "ta_name": "Seebad Seeliken",
+          "ta_id": "8649648",
+          "ranking": 482,
+          "ta_category": "Nature",
+          "ta_address": "Artherstrasse 2, Zug 6300 Switzerland",
+          "fuzzy": 50.0,
+          "distance_m": 140128.2
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Mountaineers' Cemetery",
+          "ta_id": "3291999",
+          "ranking": 364,
+          "ta_category": "Other",
+          "ta_address": "Kirchstrasse Chiesa di San Maurizio, Zermatt 3920 Switzerland",
+          "fuzzy": 29.4,
+          "distance_m": 11.4
+        },
+        {
+          "ta_name": "Matterhorn Museum - Zermatlantis",
+          "ta_id": "3259431",
+          "ranking": 185,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Kirchplatz 11, Zermatt 3920 Switzerland",
+          "fuzzy": 27.9,
+          "distance_m": 103.8
+        },
+        {
+          "ta_name": "Alpine Ski School",
+          "ta_id": "5973185",
+          "ranking": 463,
+          "ta_category": "Other",
+          "ta_address": "Metzggasse 9 Church Square, Zermatt 3920 Switzerland",
+          "fuzzy": 33.3,
+          "distance_m": 137.5
+        },
+        {
+          "ta_name": "Hinterdorfstrasse",
+          "ta_id": "631803",
+          "ranking": 238,
+          "ta_category": "Nature",
+          "ta_address": "Zermatt 3920 Switzerland",
+          "fuzzy": 33.3,
+          "distance_m": 183.8
+        },
+        {
+          "ta_name": "Summit Ski & Snowboard School",
+          "ta_id": "5993721",
+          "ranking": 476,
+          "ta_category": "Other",
+          "ta_address": "Bahnhofplatz 2, Zermatt 3920 Switzerland",
+          "fuzzy": 30.0,
+          "distance_m": 492.4
+        },
+        {
+          "ta_name": "Sunnegga",
+          "ta_id": "2405210",
+          "ranking": 248,
+          "ta_category": "Other",
+          "ta_address": "Zermatt 3920 Switzerland",
+          "fuzzy": 28.6,
+          "distance_m": 1752.1
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "dataset": "switzerland",
+      "ctt_name": "Driving a luxury car through the Swiss Alps",
+      "ctt_category": "Nature",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Rhone Glacier",
+        "ranking": 404
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Swiss Science Center Technorama",
+          "ta_id": "196039",
+          "ranking": 37,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Technoramastrasse 1, Winterthur 8404 Switzerland",
+          "fuzzy": 43.2,
+          "distance_m": 107988.0
+        },
+        {
+          "ta_name": "Swiss National Park (Parc Naziunal Svizzer)",
+          "ta_id": "531578",
+          "ranking": 408,
+          "ta_category": "Other",
+          "ta_address": "Zernez 7530 Switzerland",
+          "fuzzy": 42.9,
+          "distance_m": 136737.4
+        },
+        {
+          "ta_name": "Cascade de la Pissevache",
+          "ta_id": "8657936",
+          "ranking": 582,
+          "ta_category": "Nature",
+          "ta_address": "Cascade de Pissevache I, Vernayaz 1904 Switzerland",
+          "fuzzy": 41.8,
+          "distance_m": 116401.8
+        },
+        {
+          "ta_name": "Sentier Panoramique de Tracouet",
+          "ta_id": "6538756",
+          "ranking": 485,
+          "ta_category": "Other",
+          "ta_address": "Tracouet, Nendaz 1997 Switzerland",
+          "fuzzy": 40.5,
+          "distance_m": 98098.4
+        },
+        {
+          "ta_name": "Swiss Vapeur Parc",
+          "ta_id": "314918",
+          "ranking": 75,
+          "ta_category": "Other",
+          "ta_address": "Route Du Port 10 Opposite of Route de la Plage, Le Bouveret 1897 Switzerland",
+          "fuzzy": 40.0,
+          "distance_m": 121095.0
+        },
+        {
+          "ta_name": "Ballenberg Swiss Open-Air Museum",
+          "ta_id": "196838",
+          "ranking": 107,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Museumsstrasse 100, Hofstetten bei Brienz 3858 Switzerland",
+          "fuzzy": 40.0,
+          "distance_m": 32490.5
+        },
+        {
+          "ta_name": "Railway main station Zurich & ShopVille",
+          "ta_id": "33420736",
+          "ranking": 395,
+          "ta_category": "Other",
+          "ta_address": "Bahnhofplatz Zürich Hauptbahnhof, Zurich 8001 Switzerland",
+          "fuzzy": 40.0,
+          "distance_m": 90075.5
+        },
+        {
+          "ta_name": "St. Beatus-Hohlen, Swiss Caves",
+          "ta_id": "1848997",
+          "ranking": 87,
+          "ta_category": "Other",
+          "ta_address": "Seestrasse 30, Sundlauenen 3800 Switzerland",
+          "fuzzy": 39.4,
+          "distance_m": 49972.6
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Rhone Glacier",
+          "ta_id": "4476418",
+          "ranking": 404,
+          "ta_category": "Other",
+          "ta_address": "Gletsch 3999 Switzerland",
+          "fuzzy": 25.0,
+          "distance_m": 98.7
+        },
+        {
+          "ta_name": "Grimsel Pass",
+          "ta_id": "7001114",
+          "ranking": 272,
+          "ta_category": "Other",
+          "ta_address": "Grimselstrasse, Oberwald 3999 Switzerland",
+          "fuzzy": 21.8,
+          "distance_m": 6013.6
+        },
+        {
+          "ta_name": "Furka Pass",
+          "ta_id": "314802",
+          "ranking": 122,
+          "ta_category": "Other",
+          "ta_address": "Furkastrasse, Oberwald 3999 Switzerland",
+          "fuzzy": 22.6,
+          "distance_m": 6704.2
+        },
+        {
+          "ta_name": "Gotthardpass",
+          "ta_id": "12644959",
+          "ranking": 305,
+          "ta_category": "Nature",
+          "ta_address": "Passo del S. Gottardo, Airolo 6780 Switzerland",
+          "fuzzy": 18.2,
+          "distance_m": 11373.0
+        },
+        {
+          "ta_name": "Sasso San Gottardo",
+          "ta_id": "3458218",
+          "ranking": 332,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Passo del S. Gottardo, Airolo 6781 Switzerland",
+          "fuzzy": 32.8,
+          "distance_m": 11681.6
+        },
+        {
+          "ta_name": "Trift Bridge",
+          "ta_id": "1517046",
+          "ranking": 227,
+          "ta_category": "Other",
+          "ta_address": "Triftsee, Gadmen 3863 Switzerland",
+          "fuzzy": 25.5,
+          "distance_m": 14231.9
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "dataset": "switzerland",
+      "ctt_name": "Taking the Eat and Chill Food Tour in Geneva",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "MB&F M.A.D.Gallery",
+        "ranking": 436
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Child Eater Fountain (Kindlifresserbrunnen)",
+          "ta_id": "6419768",
+          "ranking": 434,
+          "ta_category": "Other",
+          "ta_address": "Kornhauspl. 18, Bern 3011 Switzerland",
+          "fuzzy": 49.4,
+          "distance_m": 129447.1
+        },
+        {
+          "ta_name": "Site archeologique de la Cathedrale Saint-Pierre de Geneve",
+          "ta_id": "3419752",
+          "ranking": 402,
+          "ta_category": "Cultural Experience",
+          "ta_address": "cour de Saint-Pierre 6, Geneva 1204 Switzerland",
+          "fuzzy": 49.0,
+          "distance_m": 162.6
+        },
+        {
+          "ta_name": "Office de tourisme de Crans-Montana",
+          "ta_id": "1025731",
+          "ranking": 340,
+          "ta_category": "Other",
+          "ta_address": "rue du Prado 29 Informations Crans, Crans-Montana 3963 Switzerland",
+          "fuzzy": 48.1,
+          "distance_m": 102061.2
+        },
+        {
+          "ta_name": "Tamina Therme Bad Ragaz",
+          "ta_id": "1547836",
+          "ranking": 291,
+          "ta_category": "Nightlife",
+          "ta_address": "Hans Albrecht-Strasse, Bad Ragaz 7310 Switzerland",
+          "fuzzy": 47.8,
+          "distance_m": 271232.9
+        },
+        {
+          "ta_name": "The Monte Tamaro - Monte Lema Traverse",
+          "ta_id": "8786528",
+          "ranking": 520,
+          "ta_category": "Other",
+          "ta_address": "Alpe Foppa, Rivera Switzerland",
+          "fuzzy": 47.5,
+          "distance_m": null
+        },
+        {
+          "ta_name": "Bioparc Geneve Pierre Challandes",
+          "ta_id": "4770634",
+          "ranking": 254,
+          "ta_category": "Other",
+          "ta_address": "Route de Valavran 33, Bellevue, Geneva 1293 Switzerland",
+          "fuzzy": 47.4,
+          "distance_m": 6421.6
+        },
+        {
+          "ta_name": "Jardin botanique de Geneve",
+          "ta_id": "7072743",
+          "ranking": 73,
+          "ta_category": "Nature",
+          "ta_address": "Chemin de l_Imperatrice 1, Pregny-Chambesy, Geneva 1292 Switzerland",
+          "fuzzy": 45.7,
+          "distance_m": 3003.7
+        },
+        {
+          "ta_name": "KKL Luzern - Lucerne Culture and Convention Centre",
+          "ta_id": "1420832",
+          "ranking": 316,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Europaplatz 1, Lucerne 6005 Switzerland",
+          "fuzzy": 45.7,
+          "distance_m": 190231.6
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "MB&F M.A.D.Gallery",
+          "ta_id": "9851650",
+          "ranking": 436,
+          "ta_category": "Shopping",
+          "ta_address": "Rue Verdaine 11, Geneva 1204 Switzerland",
+          "fuzzy": 29.0,
+          "distance_m": 82.5
+        },
+        {
+          "ta_name": "Cathedrale Saint Pierre",
+          "ta_id": "310772",
+          "ranking": 53,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Cour St-Pierre, Geneva 1204 Switzerland",
+          "fuzzy": 35.8,
+          "distance_m": 91.9
+        },
+        {
+          "ta_name": "Chapel of the Maccabees",
+          "ta_id": "7227011",
+          "ranking": 209,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Rue Guillaume-Farel 8 Cathédrale Saint-Pierre, Geneva 1204 Switzerland",
+          "fuzzy": 35.8,
+          "distance_m": 109.7
+        },
+        {
+          "ta_name": "Site archeologique de la Cathedrale Saint-Pierre de Geneve",
+          "ta_id": "3419752",
+          "ranking": 402,
+          "ta_category": "Cultural Experience",
+          "ta_address": "cour de Saint-Pierre 6, Geneva 1204 Switzerland",
+          "fuzzy": 49.0,
+          "distance_m": 162.6
+        },
+        {
+          "ta_name": "Maison Tavel",
+          "ta_id": "195989",
+          "ranking": 103,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Rue Du Puits Saint Pierre 6, Geneva 1204 Switzerland",
+          "fuzzy": 28.6,
+          "distance_m": 202.4
+        },
+        {
+          "ta_name": "Musee d'art et d'histoire (MAH)",
+          "ta_id": "195986",
+          "ranking": 142,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Rue Charles-Galland 2, Geneva 1206 Switzerland",
+          "fuzzy": 38.4,
+          "distance_m": 230.0
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "dataset": "switzerland",
+      "ctt_name": "Walking across the Chapel Bridge (Kapellbrücke)",
+      "ctt_category": "Cultural Experience",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Kornmarkt",
+        "ranking": 439
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Charles Kuonen Suspension Bridge",
+          "ta_id": "12801197",
+          "ranking": 288,
+          "ta_category": "Other",
+          "ta_address": "Randa 3928 Switzerland",
+          "fuzzy": 49.4,
+          "distance_m": 112576.3
+        },
+        {
+          "ta_name": "AXERS Lancer de Hache - Crissier",
+          "ta_id": "23138590",
+          "ranking": 128,
+          "ta_category": "Other",
+          "ta_address": "Chemin Des Lentillieres, 5G, Crissier, Lausanne 1023 Switzerland",
+          "fuzzy": 45.3,
+          "distance_m": 143199.9
+        },
+        {
+          "ta_name": "Wooden Bridge from Rapperswil to Hurden",
+          "ta_id": "3343536",
+          "ranking": 277,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Rapperswil Switzerland",
+          "fuzzy": 45.2,
+          "distance_m": 42815.6
+        },
+        {
+          "ta_name": "Axvetik Helvetic Axe Throwing",
+          "ta_id": "23752876",
+          "ranking": 361,
+          "ta_category": "Other",
+          "ta_address": "Rue Saint-Laurent 15, Geneva 1207 Switzerland",
+          "fuzzy": 43.2,
+          "distance_m": 189519.3
+        },
+        {
+          "ta_name": "Site archeologique de la Cathedrale Saint-Pierre de Geneve",
+          "ta_id": "3419752",
+          "ranking": 402,
+          "ta_category": "Cultural Experience",
+          "ta_address": "cour de Saint-Pierre 6, Geneva 1204 Switzerland",
+          "fuzzy": 42.7,
+          "distance_m": 190116.6
+        },
+        {
+          "ta_name": "Plage de Port-Choiseul",
+          "ta_id": "10788719",
+          "ranking": 547,
+          "ta_category": "Nature",
+          "ta_address": "chemin des Graviers 31, Versoix, Geneva 1290 Switzerland",
+          "fuzzy": 41.8,
+          "distance_m": 183854.8
+        },
+        {
+          "ta_name": "Cathedrale Saint Pierre",
+          "ta_id": "310772",
+          "ranking": 53,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Cour St-Pierre, Geneva 1204 Switzerland",
+          "fuzzy": 41.2,
+          "distance_m": 190059.2
+        },
+        {
+          "ta_name": "KKL Luzern Concert Hall",
+          "ta_id": "1071585",
+          "ranking": 138,
+          "ta_category": "Other",
+          "ta_address": "Europaplatz 1, Lucerne 6003 Switzerland",
+          "fuzzy": 41.2,
+          "distance_m": 357.4
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Kornmarkt",
+          "ta_id": "6965763",
+          "ranking": 439,
+          "ta_category": "Other",
+          "ta_address": "Kornmarkt 10, Lucerne 6008 Switzerland",
+          "fuzzy": 18.5,
+          "distance_m": 137.1
+        },
+        {
+          "ta_name": "Lake Lucerne",
+          "ta_id": "246215",
+          "ranking": 1,
+          "ta_category": "Other",
+          "ta_address": "Lucerne Switzerland",
+          "fuzzy": 28.1,
+          "distance_m": 200.4
+        },
+        {
+          "ta_name": "Museum Rosengart Collection",
+          "ta_id": "244425",
+          "ranking": 71,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Pilatusstrasse 10, Lucerne 6003 Switzerland",
+          "fuzzy": 30.6,
+          "distance_m": 220.5
+        },
+        {
+          "ta_name": "Lucerne Station",
+          "ta_id": "1892393",
+          "ranking": 275,
+          "ta_category": "Shopping",
+          "ta_address": "Zentralstrasse 1, Lucerne 6003 Switzerland",
+          "fuzzy": 30.0,
+          "distance_m": 322.8
+        },
+        {
+          "ta_name": "KKL Luzern Concert Hall",
+          "ta_id": "1071585",
+          "ranking": 138,
+          "ta_category": "Other",
+          "ta_address": "Europaplatz 1, Lucerne 6003 Switzerland",
+          "fuzzy": 41.2,
+          "distance_m": 357.4
+        },
+        {
+          "ta_name": "KKL Luzern - Lucerne Culture and Convention Centre",
+          "ta_id": "1420832",
+          "ranking": 316,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Europaplatz 1, Lucerne 6005 Switzerland",
+          "fuzzy": 40.9,
+          "distance_m": 357.4
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "dataset": "switzerland",
+      "ctt_name": "Restaurant Balances",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Kornmarkt",
+        "ranking": 439
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Mont-Blanc Express",
+          "ta_id": "676870",
+          "ranking": 213,
+          "ta_category": "Other",
+          "ta_address": "Avenue de la Gare 66, Martigny 1950 Switzerland",
+          "fuzzy": 59.5,
+          "distance_m": 140846.1
+        },
+        {
+          "ta_name": "Porte St. Alban",
+          "ta_id": "7189252",
+          "ranking": 576,
+          "ta_category": "Other",
+          "ta_address": "St. Alban-Vorstadt 101, Basel 4052 Switzerland",
+          "fuzzy": 54.5,
+          "distance_m": 76888.4
+        },
+        {
+          "ta_name": "Lucerne Station",
+          "ta_id": "1892393",
+          "ranking": 275,
+          "ta_category": "Shopping",
+          "ta_address": "Zentralstrasse 1, Lucerne 6003 Switzerland",
+          "fuzzy": 52.9,
+          "distance_m": 496.7
+        },
+        {
+          "ta_name": "Morteratsch Glacier",
+          "ta_id": "2304792",
+          "ranking": 88,
+          "ta_category": "Other",
+          "ta_address": "Pontresina 7504 Switzerland",
+          "fuzzy": 52.6,
+          "distance_m": 142203.1
+        },
+        {
+          "ta_name": "Abbaye de Saint-Maurice",
+          "ta_id": "8511268",
+          "ranking": 498,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Avenue d' Agaune 19, Saint-Maurice 1890 Switzerland",
+          "fuzzy": 52.4,
+          "distance_m": 135695.2
+        },
+        {
+          "ta_name": "Bains des Paquis",
+          "ta_id": "3203924",
+          "ranking": 59,
+          "ta_category": "Nature",
+          "ta_address": "Quai du Mont-Blanc 30, Geneva 1201 Switzerland",
+          "fuzzy": 51.4,
+          "distance_m": 188951.3
+        },
+        {
+          "ta_name": "Bains de Saillon",
+          "ta_id": "4749753",
+          "ranking": 118,
+          "ta_category": "Other",
+          "ta_address": "Route du Centre Thermal 16, Saillon 1913 Switzerland",
+          "fuzzy": 51.4,
+          "distance_m": 129251.4
+        },
+        {
+          "ta_name": "Basel SBB Station",
+          "ta_id": "4997669",
+          "ranking": 230,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Centralbahnstrasse 22, Basel 4051 Switzerland",
+          "fuzzy": 50.0,
+          "distance_m": 77063.6
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Kornmarkt",
+          "ta_id": "6965763",
+          "ranking": 439,
+          "ta_category": "Other",
+          "ta_address": "Kornmarkt 10, Lucerne 6008 Switzerland",
+          "fuzzy": 28.6,
+          "distance_m": 103.7
+        },
+        {
+          "ta_name": "Gameorama",
+          "ta_id": "21053989",
+          "ranking": 69,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Hirschengraben 49, Lucerne 6003 Switzerland",
+          "fuzzy": 35.7,
+          "distance_m": 281.9
+        },
+        {
+          "ta_name": "Museum Rosengart Collection",
+          "ta_id": "244425",
+          "ranking": 71,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Pilatusstrasse 10, Lucerne 6003 Switzerland",
+          "fuzzy": 39.1,
+          "distance_m": 297.7
+        },
+        {
+          "ta_name": "Musegg Wall",
+          "ta_id": "1849045",
+          "ranking": 140,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Schirmertorweg, Lucerne 6004 Switzerland",
+          "fuzzy": 20.0,
+          "distance_m": 357.3
+        },
+        {
+          "ta_name": "Musegg Towers",
+          "ta_id": "542497",
+          "ranking": 282,
+          "ta_category": "Other",
+          "ta_address": "Museggmauer Weg, Lucerne 6004 Switzerland",
+          "fuzzy": 25.0,
+          "distance_m": 360.0
+        },
+        {
+          "ta_name": "Lake Lucerne",
+          "ta_id": "246215",
+          "ranking": 1,
+          "ta_category": "Other",
+          "ta_address": "Lucerne Switzerland",
+          "fuzzy": 45.2,
+          "distance_m": 422.5
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "dataset": "switzerland",
+      "ctt_name": "Walking along Höheweg and Höhematte Park",
+      "ctt_category": "Nature",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Paragliding Interlaken",
+        "ranking": 474
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Hohematte Park",
+          "ta_id": "8581043",
+          "ranking": 286,
+          "ta_category": "Nature",
+          "ta_address": "Peter-Ober-Allee, Interlaken 3800 Switzerland",
+          "fuzzy": 48.1,
+          "distance_m": 264.9
+        },
+        {
+          "ta_name": "Matterhorn Glacier Paradise",
+          "ta_id": "2314066",
+          "ranking": 31,
+          "ta_category": "Other",
+          "ta_address": "Glacier Paradise, Zermatt 3920 Switzerland",
+          "fuzzy": 44.8,
+          "distance_m": 83913.3
+        },
+        {
+          "ta_name": "Axvetik Helvetic Axe Throwing",
+          "ta_id": "23752876",
+          "ranking": 361,
+          "ta_category": "Other",
+          "ta_address": "Rue Saint-Laurent 15, Geneva 1207 Switzerland",
+          "fuzzy": 43.5,
+          "distance_m": 141419.2
+        },
+        {
+          "ta_name": "Site archeologique de la Cathedrale Saint-Pierre de Geneve",
+          "ta_id": "3419752",
+          "ranking": 402,
+          "ta_category": "Cultural Experience",
+          "ta_address": "cour de Saint-Pierre 6, Geneva 1204 Switzerland",
+          "fuzzy": 42.9,
+          "distance_m": 142070.7
+        },
+        {
+          "ta_name": "Paragliding Interlaken",
+          "ta_id": "1841736",
+          "ranking": 474,
+          "ta_category": "Other",
+          "ta_address": "Interlaken 3800 Switzerland",
+          "fuzzy": 41.9,
+          "distance_m": 28.9
+        },
+        {
+          "ta_name": "Jardin Botanique Alpin de Meyrin",
+          "ta_id": "2216746",
+          "ranking": 625,
+          "ta_category": "Nature",
+          "ta_address": "Chemin du Jardin Alpin 9, Meyrin, Geneva 1217 Switzerland",
+          "fuzzy": 41.7,
+          "distance_m": 145749.2
+        },
+        {
+          "ta_name": "Matterhorn Ski Paradise",
+          "ta_id": "1992774",
+          "ranking": 460,
+          "ta_category": "Other",
+          "ta_address": "Zermatt 3920 Switzerland",
+          "fuzzy": 41.3,
+          "distance_m": 83876.2
+        },
+        {
+          "ta_name": "Wildpark Peter & Paul",
+          "ta_id": "2331929",
+          "ranking": 360,
+          "ta_category": "Other",
+          "ta_address": "Kirchlistrasse 92, St. Gallen 9010 Switzerland",
+          "fuzzy": 40.7,
+          "distance_m": 143096.2
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Paragliding Interlaken",
+          "ta_id": "1841736",
+          "ranking": 474,
+          "ta_category": "Other",
+          "ta_address": "Interlaken 3800 Switzerland",
+          "fuzzy": 41.9,
+          "distance_m": 28.9
+        },
+        {
+          "ta_name": "Hohematte Park",
+          "ta_id": "8581043",
+          "ranking": 286,
+          "ta_category": "Nature",
+          "ta_address": "Peter-Ober-Allee, Interlaken 3800 Switzerland",
+          "fuzzy": 48.1,
+          "distance_m": 264.9
+        },
+        {
+          "ta_name": "Kunsthaus",
+          "ta_id": "6434950",
+          "ranking": 621,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Jungfraustrasse 55, Interlaken 3800 Switzerland",
+          "fuzzy": 16.3,
+          "distance_m": 545.1
+        },
+        {
+          "ta_name": "Funky Chocolate Club",
+          "ta_id": "7219954",
+          "ranking": 445,
+          "ta_category": "Shopping",
+          "ta_address": "Postgasse 10, Interlaken 3800 Switzerland",
+          "fuzzy": 23.3,
+          "distance_m": 589.1
+        },
+        {
+          "ta_name": "Interlaken Tourismus",
+          "ta_id": "12213666",
+          "ranking": 454,
+          "ta_category": "Other",
+          "ta_address": "Marktgasse 1, Interlaken 3800 Switzerland",
+          "fuzzy": 23.3,
+          "distance_m": 731.0
+        },
+        {
+          "ta_name": "Tellfestspiele",
+          "ta_id": "12806036",
+          "ranking": 487,
+          "ta_category": "Other",
+          "ta_address": "Tellweg 5, Matten bei Interlaken, Interlaken 3800 Switzerland",
+          "fuzzy": 18.5,
+          "distance_m": 878.6
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "dataset": "switzerland",
+      "ctt_name": "Interlaken",
+      "ctt_category": "Nature",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Paragliding Interlaken",
+        "ranking": 474
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Interlaken Tourismus",
+          "ta_id": "12213666",
+          "ranking": 454,
+          "ta_category": "Other",
+          "ta_address": "Marktgasse 1, Interlaken 3800 Switzerland",
+          "fuzzy": 66.7,
+          "distance_m": 745.5
+        },
+        {
+          "ta_name": "Lake Biel",
+          "ta_id": "7188188",
+          "ranking": 281,
+          "ta_category": "Other",
+          "ta_address": "Biel 2503 Switzerland",
+          "fuzzy": 63.2,
+          "distance_m": 68854.0
+        },
+        {
+          "ta_name": "Paragliding Interlaken",
+          "ta_id": "1841736",
+          "ranking": 474,
+          "ta_category": "Other",
+          "ta_address": "Interlaken 3800 Switzerland",
+          "fuzzy": 62.5,
+          "distance_m": 21.4
+        },
+        {
+          "ta_name": "Lake Geneva",
+          "ta_id": "523224",
+          "ranking": 10,
+          "ta_category": "Other",
+          "ta_address": "Geneva Switzerland",
+          "fuzzy": 57.1,
+          "distance_m": 141517.5
+        },
+        {
+          "ta_name": "Lake Brienz",
+          "ta_id": "1012407",
+          "ranking": 54,
+          "ta_category": "Other",
+          "ta_address": "Brienz 3855 Switzerland",
+          "fuzzy": 57.1,
+          "distance_m": 7641.1
+        },
+        {
+          "ta_name": "Munsterfahre",
+          "ta_id": "3227755",
+          "ranking": 72,
+          "ta_category": "Other",
+          "ta_address": "Oberer Rheinweg 95, Basel 4058 Switzerland",
+          "fuzzy": 54.5,
+          "distance_m": 98823.9
+        },
+        {
+          "ta_name": "Muensterplatz",
+          "ta_id": "6437692",
+          "ranking": 327,
+          "ta_category": "Other",
+          "ta_address": "Munsterpl., Basel 4001 Switzerland",
+          "fuzzy": 52.2,
+          "distance_m": 98680.3
+        },
+        {
+          "ta_name": "Hinterdorfstrasse",
+          "ta_id": "631803",
+          "ranking": 238,
+          "ta_category": "Nature",
+          "ta_address": "Zermatt 3920 Switzerland",
+          "fuzzy": 51.9,
+          "distance_m": 74729.7
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Paragliding Interlaken",
+          "ta_id": "1841736",
+          "ranking": 474,
+          "ta_category": "Other",
+          "ta_address": "Interlaken 3800 Switzerland",
+          "fuzzy": 62.5,
+          "distance_m": 21.4
+        },
+        {
+          "ta_name": "Hohematte Park",
+          "ta_id": "8581043",
+          "ranking": 286,
+          "ta_category": "Nature",
+          "ta_address": "Peter-Ober-Allee, Interlaken 3800 Switzerland",
+          "fuzzy": 33.3,
+          "distance_m": 280.3
+        },
+        {
+          "ta_name": "Kunsthaus",
+          "ta_id": "6434950",
+          "ranking": 621,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Jungfraustrasse 55, Interlaken 3800 Switzerland",
+          "fuzzy": 31.6,
+          "distance_m": 560.7
+        },
+        {
+          "ta_name": "Funky Chocolate Club",
+          "ta_id": "7219954",
+          "ranking": 445,
+          "ta_category": "Shopping",
+          "ta_address": "Postgasse 10, Interlaken 3800 Switzerland",
+          "fuzzy": 26.7,
+          "distance_m": 602.9
+        },
+        {
+          "ta_name": "Interlaken Tourismus",
+          "ta_id": "12213666",
+          "ranking": 454,
+          "ta_category": "Other",
+          "ta_address": "Marktgasse 1, Interlaken 3800 Switzerland",
+          "fuzzy": 66.7,
+          "distance_m": 745.5
+        },
+        {
+          "ta_name": "Tellfestspiele",
+          "ta_id": "12806036",
+          "ranking": 487,
+          "ta_category": "Other",
+          "ta_address": "Tellweg 5, Matten bei Interlaken, Interlaken 3800 Switzerland",
+          "fuzzy": 33.3,
+          "distance_m": 888.9
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "dataset": "switzerland",
+      "ctt_name": "Eating a Lebanese feast at Balila",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Pont de Lausanne",
+        "ranking": 475
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Collection de l'Art Brut",
+          "ta_id": "215386",
+          "ranking": 86,
+          "ta_category": "Cultural Experience",
+          "ta_address": "avenue Bergieres 11, Lausanne 1004 Switzerland",
+          "fuzzy": 49.1,
+          "distance_m": 51104.2
+        },
+        {
+          "ta_name": "Aquabasilea Pratteln",
+          "ta_id": "2445454",
+          "ranking": 309,
+          "ta_category": "Entertainment",
+          "ta_address": "Hardstrasse 57, Pratteln 4133 Switzerland",
+          "fuzzy": 49.1,
+          "distance_m": 187270.5
+        },
+        {
+          "ta_name": "Musee Cantonal des Beaux-Arts",
+          "ta_id": "534613",
+          "ranking": 375,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Place de la Gare 16 Platform 10, Lausanne 1003 Switzerland",
+          "fuzzy": 48.4,
+          "distance_m": 50429.0
+        },
+        {
+          "ta_name": "Ghisla Art Collection",
+          "ta_id": "6878377",
+          "ranking": 527,
+          "ta_category": "Cultural Experience",
+          "ta_address": "via Antonio Ciseri 3, Locarno 6600 Switzerland",
+          "fuzzy": 48.1,
+          "distance_m": 204234.0
+        },
+        {
+          "ta_name": "Luftseilbahn Adliswil-Felsenegg LAF",
+          "ta_id": "10235064",
+          "ranking": 183,
+          "ta_category": "Other",
+          "ta_address": "Zelgstrasse 80, Adliswil, Zurich 8134 Switzerland",
+          "fuzzy": 47.1,
+          "distance_m": 218621.7
+        },
+        {
+          "ta_name": "Ancienne Poste des Planches",
+          "ta_id": "4551418",
+          "ranking": 509,
+          "ta_category": "Other",
+          "ta_address": "place des Planches 4 Face à l'Hotel Tra La La..., Montreux 1820 Switzerland",
+          "fuzzy": 46.7,
+          "distance_m": 64228.4
+        },
+        {
+          "ta_name": "Ballenberg Swiss Open-Air Museum",
+          "ta_id": "196838",
+          "ranking": 107,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Museumsstrasse 100, Hofstetten bei Brienz 3858 Switzerland",
+          "fuzzy": 46.2,
+          "distance_m": 159722.8
+        },
+        {
+          "ta_name": "Flims Laax Falera Ski Resort",
+          "ta_id": "2042893",
+          "ranking": 331,
+          "ta_category": "Other",
+          "ta_address": "Laax 7153 Switzerland",
+          "fuzzy": 45.9,
+          "distance_m": 244956.2
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Pont de Lausanne",
+          "ta_id": "6942920",
+          "ranking": 475,
+          "ta_category": "Other",
+          "ta_address": "Rue du Mont-Blanc, Geneva 1204 Switzerland",
+          "fuzzy": 32.7,
+          "distance_m": 149.1
+        },
+        {
+          "ta_name": "Local Flavours Tours",
+          "ta_id": "12770467",
+          "ranking": 466,
+          "ta_category": "Other",
+          "ta_address": "Quai des Bergues 23, Geneva Switzerland",
+          "fuzzy": 26.4,
+          "distance_m": 165.2
+        },
+        {
+          "ta_name": "Lake Geneva",
+          "ta_id": "523224",
+          "ranking": 10,
+          "ta_category": "Other",
+          "ta_address": "Geneva Switzerland",
+          "fuzzy": 36.4,
+          "distance_m": 354.0
+        },
+        {
+          "ta_name": "Manor Geneve",
+          "ta_id": "8762123",
+          "ranking": 199,
+          "ta_category": "Shopping",
+          "ta_address": "Rue de Cornavin 6, Geneva 1201 Switzerland",
+          "fuzzy": 26.7,
+          "distance_m": 364.4
+        },
+        {
+          "ta_name": "Basilique Notre-Dame",
+          "ta_id": "3643148",
+          "ranking": 452,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Pl. de Cornavin, Geneva 1201 Switzerland",
+          "fuzzy": 37.7,
+          "distance_m": 412.6
+        },
+        {
+          "ta_name": "The Flower Clock",
+          "ta_id": "2662521",
+          "ranking": 188,
+          "ta_category": "Other",
+          "ta_address": "Quai du General-Guisan 28 Jardin Anglais, Geneva 1204 Switzerland",
+          "fuzzy": 24.5,
+          "distance_m": 431.3
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "dataset": "switzerland",
+      "ctt_name": "Gornergrat Bahn",
+      "ctt_category": "Cultural Experience",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Summit Ski & Snowboard School",
+        "ranking": 476
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Gornergrat",
+          "ta_id": "531608",
+          "ranking": 7,
+          "ta_category": "Nature",
+          "ta_address": "Zermatt 3920 Switzerland",
+          "fuzzy": 80.0,
+          "distance_m": 5297.5
+        },
+        {
+          "ta_name": "Zugerberg bahn",
+          "ta_id": "6755793",
+          "ranking": 324,
+          "ta_category": "Other",
+          "ta_address": "An der Aa 6, Zug 6300 Switzerland",
+          "fuzzy": 69.0,
+          "distance_m": 140419.1
+        },
+        {
+          "ta_name": "Bains Geronde",
+          "ta_id": "9826419",
+          "ranking": 626,
+          "ta_category": "Other",
+          "ta_address": "Chemin du Grand Lac 27, Sierre 3960 Switzerland",
+          "fuzzy": 57.1,
+          "distance_m": 33669.1
+        },
+        {
+          "ta_name": "Porte St. Alban",
+          "ta_id": "7189252",
+          "ranking": 576,
+          "ta_category": "Other",
+          "ta_address": "St. Alban-Vorstadt 101, Basel 4052 Switzerland",
+          "fuzzy": 55.2,
+          "distance_m": 170437.3
+        },
+        {
+          "ta_name": "Brienz Rothorn Bahn",
+          "ta_id": "2270746",
+          "ranking": 99,
+          "ta_category": "Other",
+          "ta_address": "Hauptstrasse 149, Brienz 3855 Switzerland",
+          "fuzzy": 52.9,
+          "distance_m": 84294.7
+        },
+        {
+          "ta_name": "CabriO Stanserhorn-Bahn",
+          "ta_id": "2072021",
+          "ranking": 100,
+          "ta_category": "Other",
+          "ta_address": "Stansstaderstrasse 19, Stans 6370 Switzerland",
+          "fuzzy": 52.6,
+          "distance_m": 114081.8
+        },
+        {
+          "ta_name": "Etang de la Gruere",
+          "ta_id": "4943256",
+          "ranking": 190,
+          "ta_category": "Nature",
+          "ta_address": "Saignelegier 2530 Switzerland",
+          "fuzzy": 48.5,
+          "distance_m": 145419.8
+        },
+        {
+          "ta_name": "Bahnhofstrasse",
+          "ta_id": "196026",
+          "ranking": 41,
+          "ta_category": "Other",
+          "ta_address": "Zurich 8001 Switzerland",
+          "fuzzy": 48.3,
+          "distance_m": 161541.6
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Summit Ski & Snowboard School",
+          "ta_id": "5993721",
+          "ranking": 476,
+          "ta_category": "Other",
+          "ta_address": "Bahnhofplatz 2, Zermatt 3920 Switzerland",
+          "fuzzy": 23.8,
+          "distance_m": 40.8
+        },
+        {
+          "ta_name": "Hinterdorfstrasse",
+          "ta_id": "631803",
+          "ranking": 238,
+          "ta_category": "Nature",
+          "ta_address": "Zermatt 3920 Switzerland",
+          "fuzzy": 37.5,
+          "distance_m": 349.6
+        },
+        {
+          "ta_name": "Matterhorn Museum - Zermatlantis",
+          "ta_id": "3259431",
+          "ranking": 185,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Kirchplatz 11, Zermatt 3920 Switzerland",
+          "fuzzy": 40.0,
+          "distance_m": 491.4
+        },
+        {
+          "ta_name": "Mountaineers' Cemetery",
+          "ta_id": "3291999",
+          "ranking": 364,
+          "ta_category": "Other",
+          "ta_address": "Kirchstrasse Chiesa di San Maurizio, Zermatt 3920 Switzerland",
+          "fuzzy": 27.8,
+          "distance_m": 521.9
+        },
+        {
+          "ta_name": "Alpine Ski School",
+          "ta_id": "5973185",
+          "ranking": 463,
+          "ta_category": "Other",
+          "ta_address": "Metzggasse 9 Church Square, Zermatt 3920 Switzerland",
+          "fuzzy": 25.0,
+          "distance_m": 539.1
+        },
+        {
+          "ta_name": "Sunnegga",
+          "ta_id": "2405210",
+          "ranking": 248,
+          "ta_category": "Other",
+          "ta_address": "Zermatt 3920 Switzerland",
+          "fuzzy": 43.5,
+          "distance_m": 1828.0
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "dataset": "switzerland",
+      "ctt_name": "General travel tips for Switzerland",
+      "ctt_category": "N/A",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Alps2Alps Transfers",
+        "ranking": 479
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Best Of Switzerland Tours",
+          "ta_id": "1987439",
+          "ranking": 465,
+          "ta_category": "Nature",
+          "ta_address": "Sihlquai Car Park Webereistrasse 55, Zurich 8134 Switzerland",
+          "fuzzy": 53.3,
+          "distance_m": 66774.0
+        },
+        {
+          "ta_name": "Maennlichen Romantic Trail",
+          "ta_id": "8561094",
+          "ranking": 278,
+          "ta_category": "Other",
+          "ta_address": "Grindelwald 3818 Switzerland",
+          "fuzzy": 49.2,
+          "distance_m": 31531.1
+        },
+        {
+          "ta_name": "Gurdwara Sahib Switzerland",
+          "ta_id": "2641667",
+          "ranking": 541,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Dennliweg 31a, Langenthal 4900 Switzerland",
+          "fuzzy": 49.2,
+          "distance_m": 54602.6
+        },
+        {
+          "ta_name": "Swiss Science Center Technorama",
+          "ta_id": "196039",
+          "ranking": 37,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Technoramastrasse 1, Winterthur 8404 Switzerland",
+          "fuzzy": 48.5,
+          "distance_m": 87360.5
+        },
+        {
+          "ta_name": "Central Railroad Station",
+          "ta_id": "196125",
+          "ranking": 349,
+          "ta_category": "Shopping",
+          "ta_address": "Bahnhofplatz, Bern 3000 Switzerland",
+          "fuzzy": 47.5,
+          "distance_m": 54303.8
+        },
+        {
+          "ta_name": "Dreilaendereck Border Triangle",
+          "ta_id": "2147213",
+          "ranking": 335,
+          "ta_category": "Other",
+          "ta_address": "Westquaistrasse 75, Basel 4057 Switzerland",
+          "fuzzy": 46.2,
+          "distance_m": 98276.1
+        },
+        {
+          "ta_name": "Freie Strasse",
+          "ta_id": "562359",
+          "ranking": 544,
+          "ta_category": "Other",
+          "ta_address": "Freie Strasse, Basel 4000 Switzerland",
+          "fuzzy": 45.8,
+          "distance_m": 95216.2
+        },
+        {
+          "ta_name": "Mineralbad & Spa Samedan",
+          "ta_id": "1796978",
+          "ranking": 345,
+          "ta_category": "Other",
+          "ta_address": "San Bastiaun 1, Samedan 7503 Switzerland",
+          "fuzzy": 45.6,
+          "distance_m": 129271.1
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Alps2Alps Transfers",
+          "ta_id": "7695189",
+          "ranking": 479,
+          "ta_category": "Other",
+          "ta_address": "Geneva Switzerland",
+          "fuzzy": 40.7,
+          "distance_m": 0.0
+        },
+        {
+          "ta_name": "Lake Lungern",
+          "ta_id": "8559884",
+          "ranking": 396,
+          "ta_category": "Other",
+          "ta_address": "Lungern 6078 Switzerland",
+          "fuzzy": 21.3,
+          "distance_m": 5370.3
+        },
+        {
+          "ta_name": "Sherlock Holmes Museum",
+          "ta_id": "196863",
+          "ranking": 391,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Bahnhofstr 26, Meiringen 3860 Switzerland",
+          "fuzzy": 31.6,
+          "distance_m": 10598.1
+        },
+        {
+          "ta_name": "Aareschlucht",
+          "ta_id": "2284314",
+          "ranking": 52,
+          "ta_category": "Other",
+          "ta_address": "Aareschluchtstrasse 16, Meiringen 3860 Switzerland",
+          "fuzzy": 21.3,
+          "distance_m": 11072.7
+        },
+        {
+          "ta_name": "Reichenbach Waterfall",
+          "ta_id": "196841",
+          "ranking": 149,
+          "ta_category": "Nature",
+          "ta_address": "Meiringen 3860 Switzerland",
+          "fuzzy": 39.3,
+          "distance_m": 12023.2
+        },
+        {
+          "ta_name": "Swiss Ski School Engelberg",
+          "ta_id": "3767476",
+          "ranking": 501,
+          "ta_category": "Other",
+          "ta_address": "Dorfstrasse 41, Engelberg 6390 Switzerland",
+          "fuzzy": 36.1,
+          "distance_m": 13295.8
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "dataset": "switzerland",
+      "ctt_name": "Enjoying the panoramic view of Fribourg's Old Town",
+      "ctt_category": "Cultural Experience",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Musee d'art et d'histoire MAHF",
+        "ranking": 533
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Chaumont Panoramic Funicular Railway",
+          "ta_id": "3421651",
+          "ranking": 189,
+          "ta_category": "Other",
+          "ta_address": "Chem. de la Tour 26, Neuchatel 2067 Switzerland",
+          "fuzzy": 46.5,
+          "distance_m": 28865.4
+        },
+        {
+          "ta_name": "Old Town of Montreux",
+          "ta_id": "546444",
+          "ranking": 204,
+          "ta_category": "Cultural Experience",
+          "ta_address": "rue du Pont, Montreux 1820 Switzerland",
+          "fuzzy": 45.7,
+          "distance_m": 45382.3
+        },
+        {
+          "ta_name": "Signal de Bougy Parc Pre Vert",
+          "ta_id": "592758",
+          "ranking": 368,
+          "ta_category": "Other",
+          "ta_address": "route du Signal 16, Bougy-Villars 1172 Switzerland",
+          "fuzzy": 45.6,
+          "distance_m": 71166.8
+        },
+        {
+          "ta_name": "Sentier Panoramique de Tracouet",
+          "ta_id": "6538756",
+          "ranking": 485,
+          "ta_category": "Other",
+          "ta_address": "Tracouet, Nendaz 1997 Switzerland",
+          "fuzzy": 44.4,
+          "distance_m": 72359.0
+        },
+        {
+          "ta_name": "Funiculaire Fribourg",
+          "ta_id": "2514420",
+          "ranking": 222,
+          "ta_category": "Other",
+          "ta_address": "Neuveville-St Pierre, Fribourg 1701 Switzerland",
+          "fuzzy": 42.9,
+          "distance_m": 297.0
+        },
+        {
+          "ta_name": "Swiss Ski School Engelberg",
+          "ta_id": "3767476",
+          "ranking": 501,
+          "ta_category": "Other",
+          "ta_address": "Dorfstrasse 41, Engelberg 6390 Switzerland",
+          "fuzzy": 42.1,
+          "distance_m": 94624.5
+        },
+        {
+          "ta_name": "Fox Town Factory Stores",
+          "ta_id": "2238267",
+          "ranking": 66,
+          "ta_category": "Shopping",
+          "ta_address": "Via Angelo Maspoli 18, Mendrisio 6850 Switzerland",
+          "fuzzy": 41.1,
+          "distance_m": 173960.0
+        },
+        {
+          "ta_name": "Wooden Bridge from Rapperswil to Hurden",
+          "ta_id": "3343536",
+          "ranking": 277,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Rapperswil Switzerland",
+          "fuzzy": 40.4,
+          "distance_m": 133790.5
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Musee d'art et d'histoire MAHF",
+          "ta_id": "6975939",
+          "ranking": 533,
+          "ta_category": "Cultural Experience",
+          "ta_address": "rue de Morat 12, Fribourg 1700 Switzerland",
+          "fuzzy": 30.0,
+          "distance_m": 149.4
+        },
+        {
+          "ta_name": "Funiculaire Fribourg",
+          "ta_id": "2514420",
+          "ranking": 222,
+          "ta_category": "Other",
+          "ta_address": "Neuveville-St Pierre, Fribourg 1701 Switzerland",
+          "fuzzy": 42.9,
+          "distance_m": 297.0
+        },
+        {
+          "ta_name": "Musee suisse de la machine a coudre et des objets insolites (Musee Wassmer)",
+          "ta_id": "2492389",
+          "ranking": 555,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Grand-Rue 58 Musée Wassmer, Fribourg 1700 Switzerland",
+          "fuzzy": 37.4,
+          "distance_m": 315.7
+        },
+        {
+          "ta_name": "Cathedrale St-Nicolas",
+          "ta_id": "542484",
+          "ranking": 196,
+          "ta_category": "Cultural Experience",
+          "ta_address": "rue des Chanoines 3 The Old Town, Fribourg 1700 Switzerland",
+          "fuzzy": 28.2,
+          "distance_m": 323.7
+        },
+        {
+          "ta_name": "Fribourg Centre",
+          "ta_id": "7613164",
+          "ranking": 388,
+          "ta_category": "Shopping",
+          "ta_address": "Avenue de la Gare 12, Fribourg 1700 Switzerland",
+          "fuzzy": 33.8,
+          "distance_m": 640.1
+        },
+        {
+          "ta_name": "Bernbrucke",
+          "ta_id": "7038584",
+          "ranking": 418,
+          "ta_category": "Other",
+          "ta_address": "Pont de Berne, Fribourg 1700 Switzerland",
+          "fuzzy": 20.0,
+          "distance_m": 795.3
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "dataset": "switzerland",
+      "ctt_name": "Hotel Restaurant Hirschen",
+      "ctt_category": "Food",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Altitude Ski & Snowboard School",
+        "ranking": 540
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Cloitre de St-Ursanne",
+          "ta_id": "11604171",
+          "ranking": 505,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Rue du 23 Juin Derrière la Collégiale, Saint-Ursanne 2882 Switzerland",
+          "fuzzy": 52.2,
+          "distance_m": 106314.6
+        },
+        {
+          "ta_name": "Museum Kloster Sankt Georgen",
+          "ta_id": "8434682",
+          "ranking": 524,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Fischmarkt 3, Stein am Rhein 8260 Switzerland",
+          "fuzzy": 49.1,
+          "distance_m": 130797.0
+        },
+        {
+          "ta_name": "Roche Towers",
+          "ta_id": "8809104",
+          "ranking": 427,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Grenzacherstrasse 124 Hoffmann-La Roche, Basel 4070 Switzerland",
+          "fuzzy": 48.6,
+          "distance_m": 109014.9
+        },
+        {
+          "ta_name": "Swiss Chocolate Train",
+          "ta_id": "577936",
+          "ranking": 192,
+          "ta_category": "Other",
+          "ta_address": "Rue de la Gare 22, Montreux 1820 Switzerland",
+          "fuzzy": 47.8,
+          "distance_m": 88701.6
+        },
+        {
+          "ta_name": "Hinterdorfstrasse",
+          "ta_id": "631803",
+          "ranking": 238,
+          "ta_category": "Nature",
+          "ta_address": "Zermatt 3920 Switzerland",
+          "fuzzy": 47.6,
+          "distance_m": 70616.1
+        },
+        {
+          "ta_name": "St. Peter's Church",
+          "ta_id": "196029",
+          "ranking": 295,
+          "ta_category": "Cultural Experience",
+          "ta_address": "St. Peterhofstatt 1, Zurich 8001 Switzerland",
+          "fuzzy": 47.6,
+          "distance_m": 91458.9
+        },
+        {
+          "ta_name": "Maennlichen Romantic Trail",
+          "ta_id": "8561094",
+          "ranking": 278,
+          "ta_category": "Other",
+          "ta_address": "Grindelwald 3818 Switzerland",
+          "fuzzy": 47.1,
+          "distance_m": 7397.8
+        },
+        {
+          "ta_name": "Charlie Chaplin Statue",
+          "ta_id": "246799",
+          "ranking": 260,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Quai Perdonnet, Vevey 1800 Switzerland",
+          "fuzzy": 46.8,
+          "distance_m": 92942.4
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Altitude Ski & Snowboard School",
+          "ta_id": "9978769",
+          "ranking": 540,
+          "ta_category": "Other",
+          "ta_address": "Dorfstrasse 128, Grindelwald 3818 Switzerland",
+          "fuzzy": 37.0,
+          "distance_m": 93.9
+        },
+        {
+          "ta_name": "Pfingstegg",
+          "ta_id": "1577336",
+          "ranking": 110,
+          "ta_category": "Other",
+          "ta_address": "Rybigaessli, 25, Grindelwald 3818 Switzerland",
+          "fuzzy": 22.9,
+          "distance_m": 656.5
+        },
+        {
+          "ta_name": "Glacier Canyon - Gletscherschlucht",
+          "ta_id": "314827",
+          "ranking": 134,
+          "ta_category": "Other",
+          "ta_address": "Grindelwald 3818 Switzerland",
+          "fuzzy": 35.1,
+          "distance_m": 1275.4
+        },
+        {
+          "ta_name": "Faulhorn",
+          "ta_id": "1577343",
+          "ranking": 443,
+          "ta_category": "Nature",
+          "ta_address": "Grindelwald 3818 Switzerland",
+          "fuzzy": 24.2,
+          "distance_m": 1450.4
+        },
+        {
+          "ta_name": "Eiger Express",
+          "ta_id": "23085943",
+          "ranking": 410,
+          "ta_category": "Other",
+          "ta_address": "Grundstrasse 54 Bahnhof Grindelwald Terminal, Grindelwald 3818 Switzerland",
+          "fuzzy": 36.8,
+          "distance_m": 1491.3
+        },
+        {
+          "ta_name": "First Cliff Walk by Tissot",
+          "ta_id": "10901148",
+          "ranking": 38,
+          "ta_category": "Other",
+          "ta_address": "Dorfstrasse 187, Grindelwald 3818 Switzerland",
+          "fuzzy": 31.4,
+          "distance_m": 4271.3
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "dataset": "switzerland",
+      "ctt_name": "Visiting the Lauterbrunnen Valley and Jungfraujoch",
+      "ctt_category": "Nature",
+      "ctt_description": null,
+      "wrong_match": {
+        "ta_name": "Talmuseum Lauterbrunnen",
+        "ranking": 542
+      },
+      "candidates_by_name": [
+        {
+          "ta_name": "Lauterbrunnen Church",
+          "ta_id": "12516149",
+          "ranking": 572,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Kirchenparkplatz, Lauterbrunnen 3822 Switzerland",
+          "fuzzy": 51.4,
+          "distance_m": null
+        },
+        {
+          "ta_name": "Lauterbrunnen Village",
+          "ta_id": "10751586",
+          "ranking": 92,
+          "ta_category": "Nature",
+          "ta_address": "Lauterbrunnen 3822 Switzerland",
+          "fuzzy": 50.7,
+          "distance_m": 418.4
+        },
+        {
+          "ta_name": "Talmuseum Lauterbrunnen",
+          "ta_id": "7137414",
+          "ranking": 542,
+          "ta_category": "Cultural Experience",
+          "ta_address": "In Ey 184, Lauterbrunnen 3822 Switzerland",
+          "fuzzy": 49.3,
+          "distance_m": 18.8
+        },
+        {
+          "ta_name": "Ice Palace - Jungfraujoch",
+          "ta_id": "6895386",
+          "ranking": 226,
+          "ta_category": "Other",
+          "ta_address": "Jungfraujoch Switzerland",
+          "fuzzy": 46.6,
+          "distance_m": 7545.8
+        },
+        {
+          "ta_name": "Verein Militar- und Festungsmuseum Full-Reuenthal",
+          "ta_id": "3581654",
+          "ranking": 488,
+          "ta_category": "Cultural Experience",
+          "ta_address": "Industriestrasse 170 Full-Reuenthal, Bad Zurzach 5324 Switzerland",
+          "fuzzy": 42.9,
+          "distance_m": 115044.3
+        },
+        {
+          "ta_name": "Railway main station Zurich & ShopVille",
+          "ta_id": "33420736",
+          "ranking": 395,
+          "ta_category": "Other",
+          "ta_address": "Bahnhofplatz Zürich Hauptbahnhof, Zurich 8001 Switzerland",
+          "fuzzy": 41.4,
+          "distance_m": 99473.5
+        },
+        {
+          "ta_name": "Vallee du Gotteron",
+          "ta_id": "8630713",
+          "ranking": 562,
+          "ta_category": "Nature",
+          "ta_address": "Fribourg 1700 Switzerland",
+          "fuzzy": 41.2,
+          "distance_m": null
+        },
+        {
+          "ta_name": "Nestle Headquarters (Palais Nestle)",
+          "ta_id": "246806",
+          "ranking": 444,
+          "ta_category": "Cultural Experience",
+          "ta_address": "avenue Nestle 55, Vevey 1800 Switzerland",
+          "fuzzy": 41.0,
+          "distance_m": 83365.2
+        }
+      ],
+      "candidates_by_distance": [
+        {
+          "ta_name": "Talmuseum Lauterbrunnen",
+          "ta_id": "7137414",
+          "ranking": 542,
+          "ta_category": "Cultural Experience",
+          "ta_address": "In Ey 184, Lauterbrunnen 3822 Switzerland",
+          "fuzzy": 49.3,
+          "distance_m": 18.8
+        },
+        {
+          "ta_name": "Lauterbrunnen Village",
+          "ta_id": "10751586",
+          "ranking": 92,
+          "ta_category": "Nature",
+          "ta_address": "Lauterbrunnen 3822 Switzerland",
+          "fuzzy": 50.7,
+          "distance_m": 418.4
+        },
+        {
+          "ta_name": "Staubbach Waterfall",
+          "ta_id": "2138225",
+          "ranking": 123,
+          "ta_category": "Nature",
+          "ta_address": "Lauterbrunnen 3822 Switzerland",
+          "fuzzy": 37.7,
+          "distance_m": 523.1
+        },
+        {
+          "ta_name": "Luftseilbahn Wengen-Mannlichen",
+          "ta_id": "3579507",
+          "ranking": 121,
+          "ta_category": "Other",
+          "ta_address": "Wengiboden 1350 F, Wengen, Lauterbrunnen 3823 Switzerland",
+          "fuzzy": 35.0,
+          "distance_m": 1709.9
+        },
+        {
+          "ta_name": "Maennlichen Romantic Trail",
+          "ta_id": "8561094",
+          "ranking": 278,
+          "ta_category": "Other",
+          "ta_address": "Grindelwald 3818 Switzerland",
+          "fuzzy": 31.6,
+          "distance_m": 3330.4
+        },
+        {
+          "ta_name": "Maennlichen Royal Walk",
+          "ta_id": "8592983",
+          "ranking": 456,
+          "ta_category": "Other",
+          "ta_address": "Grindelwald 3818 Switzerland",
+          "fuzzy": 30.6,
+          "distance_m": 3330.4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "dataset_group": "seoul",
+  "rows": [
+    {
+      "index": 1,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "553546",
+      "recommended_ta_name": "Myeongdong Shopping Street",
+      "recommended_verdict": "correct",
+      "reason": "No Daiso TA entry; Myeongdong Shopping Street is the broader shopping area for the assigned Myeongdong Daiso. Human review: Seoul partial verdict accepted as correct."
+    },
+    {
+      "index": 3,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "1958940",
+      "recommended_ta_name": "Hongik University Street",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Hongdae; Hongik University Street is the closest TA area match, unlike Hongdae NANTA Theatre. Human review: Seoul partial verdict accepted as correct."
+    },
+    {
+      "index": 10,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "1379963",
+      "recommended_ta_name": "Bukchon Hanok Village",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Bukchon Hanok Village area; this TA entry is the same area."
+    },
+    {
+      "index": 12,
+      "dataset": "seoul",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "1379963",
+      "recommended_ta_name": "Bukchon Hanok Village",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Bukchon Hanok Village; this is an exact TA match."
+    },
+    {
+      "index": 16,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "9755552",
+      "recommended_ta_name": "Shinsegae Gangnam",
+      "recommended_verdict": "partial",
+      "reason": "No Central City Terminal TA entry; Shinsegae Gangnam is a close compound-place match in the Central City complex."
+    },
+    {
+      "index": 20,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "1046419",
+      "recommended_ta_name": "Cheonggyecheon Stream",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Cheonggyecheon; this TA entry is the same stream."
+    },
+    {
+      "index": 25,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "554303",
+      "recommended_ta_name": "Starfield COEX Mall",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Starfield COEX Mall; this TA entry matches it exactly."
+    },
+    {
+      "index": 28,
+      "dataset": "seoul",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "3694539",
+      "recommended_ta_name": "Daelim Museum",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Daelim Museum and the current TA entry already matches it."
+    },
+    {
+      "index": 29,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "553546",
+      "recommended_ta_name": "Myeongdong Shopping Street",
+      "recommended_verdict": "correct",
+      "reason": "No Daiso TA entry; Myeongdong Shopping Street is the broader area for the assigned Myeongdong store. Human review: Seoul partial verdict accepted as correct."
+    },
+    {
+      "index": 31,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "26359628",
+      "recommended_ta_name": "Deoksugung Palace",
+      "recommended_verdict": "correct",
+      "reason": "The assigned stone-wall road is tied to Deoksugung Palace; the palace is a stronger compound match than Jeongdong Observatory. Human review: Seoul partial verdict accepted as correct."
+    },
+    {
+      "index": 32,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "4492012",
+      "recommended_ta_name": "Seoul City Tour",
+      "recommended_verdict": "wrong",
+      "reason": "The reference has no DMZ TA entry; Seoul City Tour is only a nearby/proxy tour listing."
+    },
+    {
+      "index": 41,
+      "dataset": "seoul",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "553546",
+      "recommended_ta_name": "Myeongdong Shopping Street",
+      "recommended_verdict": "partial",
+      "reason": "No Acorn Caricature TA entry; the current Myeongdong area match is the best broader match."
+    },
+    {
+      "index": 42,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "324888",
+      "recommended_ta_name": "Gyeongbokgung Palace",
+      "recommended_verdict": "correct",
+      "reason": "Geunjeongjeon is inside Gyeongbokgung Palace; the palace is the correct containing TA entry. Human review: Seoul partial verdict accepted as correct."
+    },
+    {
+      "index": 44,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "1552278",
+      "recommended_ta_name": "Kwangjang Market",
+      "recommended_verdict": "partial",
+      "reason": "No Gohyang Kalguksu TA entry; Kwangjang Market is the containing market and already the best available match."
+    },
+    {
+      "index": 46,
+      "dataset": "seoul",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "324888",
+      "recommended_ta_name": "Gyeongbokgung Palace",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Gyeongbokgung Palace; this TA entry is the exact palace match."
+    },
+    {
+      "index": 49,
+      "dataset": "seoul",
+      "current_verdict": "partial",
+      "better_match": true,
+      "recommended_ta_id": "6847900",
+      "recommended_ta_name": "Gwanghwamun Square",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Gwanghwamun Square; this TA entry matches the assigned place."
+    },
+    {
+      "index": 53,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "324888",
+      "recommended_ta_name": "Gyeongbokgung Palace",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Gyeongbokgung Palace; current TA is a different palace."
+    },
+    {
+      "index": 59,
+      "dataset": "seoul",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "4094809",
+      "recommended_ta_name": "Ttukseom Hangang Park",
+      "recommended_verdict": "partial",
+      "reason": "Assigned Hangang Park coordinates align with Ttukseom; no more exact TA entry is available for that mapped section."
+    },
+    {
+      "index": 60,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "1766551",
+      "recommended_ta_name": "Ssamzigil",
+      "recommended_verdict": "correct",
+      "reason": "Assigned place is Hide and Seek in Ssamzigil B2; Ssamzigil is the containing complex. Human review: Seoul partial verdict accepted as correct."
+    },
+    {
+      "index": 62,
+      "dataset": "seoul",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "1958940",
+      "recommended_ta_name": "Hongik University Street",
+      "recommended_verdict": "partial",
+      "reason": "No exact Hongdae TA entry; Hongik University Street is the established area-level match."
+    },
+    {
+      "index": 70,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "592506",
+      "recommended_ta_name": "Insadong",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Insadong; this TA entry is the exact area match."
+    },
+    {
+      "index": 76,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "553546",
+      "recommended_ta_name": "Myeongdong Shopping Street",
+      "recommended_verdict": "correct",
+      "reason": "No Missha TA entry; Myeongdong Shopping Street is the broader shopping-area match. Human review: Seoul partial verdict accepted as correct."
+    },
+    {
+      "index": 77,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "4492012",
+      "recommended_ta_name": "Seoul City Tour",
+      "recommended_verdict": "unsure",
+      "reason": "Assigned Maps place is N/A, so the local fields do not identify a real-world place to validate."
+    },
+    {
+      "index": 79,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "8842556",
+      "recommended_ta_name": "Lotte World Tower & Mall",
+      "recommended_verdict": "correct",
+      "reason": "Lotte Cinema World Tower is in the Lotte World Tower/Mall complex; this is a stronger compound match than the aquarium. Human review: Seoul partial verdict accepted as correct."
+    },
+    {
+      "index": 82,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "324891",
+      "recommended_ta_name": "Lotte World",
+      "recommended_verdict": "correct",
+      "reason": "The assigned address is 240 Olympic-ro, matching the Lotte World TA entry."
+    },
+    {
+      "index": 87,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "8842556",
+      "recommended_ta_name": "Lotte World Tower & Mall",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Lotte World Tower; Tower & Mall is the closest TA compound match. Human review: Seoul partial verdict accepted as correct."
+    },
+    {
+      "index": 90,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "1958940",
+      "recommended_ta_name": "Hongik University Street",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps label is Hongdae; Hongik University Street is a better area match than Myeongdong shops. Human review: Seoul partial verdict accepted as correct."
+    },
+    {
+      "index": 92,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "8084014",
+      "recommended_ta_name": "Hyundai Department Store Apgujeong Main",
+      "recommended_verdict": "unsure",
+      "reason": "Assigned Maps place is N/A for a non-place concept, so no TA place can be reliably validated."
+    },
+    {
+      "index": 98,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "553546",
+      "recommended_ta_name": "Myeongdong Shopping Street",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Myeongdong Shopping Street; this TA entry is exact."
+    },
+    {
+      "index": 117,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "1046419",
+      "recommended_ta_name": "Cheonggyecheon Stream",
+      "recommended_verdict": "wrong",
+      "reason": "Assigned Maps label is Gangnam, but no Gangnam area TA entry exists and Cheonggyecheon is a different place."
+    },
+    {
+      "index": 119,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "1958940",
+      "recommended_ta_name": "Hongik University Street",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps label is Hongdae; Hongik University Street is a better area match than the current Myeongdong store. Human review: Seoul partial verdict accepted as correct."
+    },
+    {
+      "index": 130,
+      "dataset": "seoul",
+      "current_verdict": "partial",
+      "better_match": false,
+      "recommended_ta_id": "4095685",
+      "recommended_ta_name": "Naksan Park",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Naksan Park and the current TA entry already matches it."
+    },
+    {
+      "index": 131,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": true,
+      "recommended_ta_id": "1046419",
+      "recommended_ta_name": "Cheonggyecheon Stream",
+      "recommended_verdict": "correct",
+      "reason": "Assigned Maps place is Cheonggyecheon; this TA entry matches the assigned stream."
+    },
+    {
+      "index": 139,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "2203080",
+      "recommended_ta_name": "Trickeye Museum Seoul",
+      "recommended_verdict": "wrong",
+      "reason": "No Soonsiki Hair TA entry exists; current TA is only a nearby unrelated attraction."
+    },
+    {
+      "index": 153,
+      "dataset": "seoul",
+      "current_verdict": "wrong",
+      "better_match": false,
+      "recommended_ta_id": "1958940",
+      "recommended_ta_name": "Hongik University Street",
+      "recommended_verdict": "wrong",
+      "reason": "No Geurim Ne-keot TA entry exists; Hongik University Street is nearby but not the assigned photo booth place."
+    }
+  ]
+}

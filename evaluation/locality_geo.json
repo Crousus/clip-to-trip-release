@@ -1,0 +1,38 @@
+{
+  "radius_km": 25.0,
+  "countries": {
+    "Korea": {
+      "n": 1053,
+      "counts": {
+        "Seoul": 388,
+        "Busan": 244,
+        "Jeju": 98,
+        "Other": 323
+      },
+      "collection": "places_korea_v2"
+    },
+    "Italy": {
+      "n": 1484,
+      "counts": {
+        "Rome": 192,
+        "Florence": 231,
+        "Venice": 105,
+        "Milan": 201,
+        "Other": 755
+      },
+      "collection": "places_italy"
+    },
+    "Switzerland": {
+      "n": 529,
+      "counts": {
+        "Zurich": 40,
+        "Bern": 13,
+        "Interlaken": 219,
+        "Lucerne": 44,
+        "Geneva": 14,
+        "Other": 199
+      },
+      "collection": "places_switzerland"
+    }
+  }
+}
